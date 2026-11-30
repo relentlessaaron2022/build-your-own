@@ -87,3 +87,8 @@ h2{font-family:Anton,sans-serif;font-size:clamp(32px,5vw,64px);line-height:.95;t
 .site-credit a:hover{text-decoration:underline}
 .site-ad .ad-kicker,.site-ad .ad-strip,.site-ad .ad-card,.site-ad .ad-caption,.site-ad .ad-note,.site-ad img{display:none !important}
 .hero-grid .portrait-slot figcaption{padding:10px 12px 14px}
+.feature-book{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:start;margin:8px 0 40px;padding:22px;border:3px solid #f5c542;border-radius:16px;background:#16110a;box-shadow:8px 8px 0 #8b1e3f}
+.feature-book .cover-wrap img{width:100%;height:auto;display:block;border:2px solid #f5c542;background:#111}
+.feature-book .cover-wrap figcaption{font-size:13px;color:#9a9aa3;padding-top:8px}
+.feature-book h2{margin:0 0 8px}
+@media (max-width:640px){.feature-book{grid-template-columns:1fr}}
