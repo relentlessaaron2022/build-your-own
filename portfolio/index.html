@@ -161,6 +161,29 @@ a.front-card:hover{transform:translateY(-4px);border-color:var(--gold)}
 .caf-episodes a:hover{text-decoration:underline}
 .caf-date{color:#b8ab8d;font-size:13px;margin-left:8px;white-space:nowrap}
 @media (max-width:700px){.caf-episodes{columns:1}}
+
+/* Current Events panel v2, 30 Nov 2026 */
+.hero{grid-template-columns:1.1fr .9fr;align-items:start}
+.hero-text{grid-column:1;grid-row:1}
+.current-events{grid-column:1;grid-row:2;min-width:0}
+.hero-img{grid-column:2;grid-row:1/span 2}
+.ce-embed{position:relative;aspect-ratio:16/9;background:#000;border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.ce-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ce-now{margin:8px 0 10px;font-weight:700;color:var(--bone)}
+.ce-carousel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.ce-thumb{padding:0;border:2px solid var(--line);border-radius:8px;overflow:hidden;background:#000;cursor:pointer;line-height:0}
+.ce-thumb img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9;display:block}
+.ce-thumb:hover{border-color:var(--gold)}
+.ce-thumb.is-active{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.ce-all{margin:10px 0 0;font-weight:700}
+.ce-music{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;border:2px solid var(--line);border-radius:14px;overflow:hidden;background:#121214;padding:10px}
+.ce-music:hover{border-color:var(--gold)}
+.ce-music img{width:120px;height:120px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.ce-music-txt{color:#ddd}
+.ce-music-txt strong{color:#fff;font-size:18px}
+.ce-marks{display:inline-flex;gap:6px;vertical-align:-3px;margin-left:8px;align-items:center}
+@media (max-width:560px){.ce-music img{width:84px;height:84px}}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.hero-text,.current-events,.hero-img{grid-column:auto;grid-row:auto}}
 </style>
 </head>
 <body>
@@ -174,26 +197,54 @@ a.front-card:hover{transform:translateY(-4px);border-color:var(--gold)}
     </div>
   <div class="current-events">
     <h3 class="caf-eps-head">Current Events</h3>
-    <h4 class="ce-cat">Podcasts</h4>
+    <h4 class="ce-cat">Videos</h4>
+    <div class="ce-embed">
+      <iframe id="cePlayer" src="https://www.youtube-nocookie.com/embed/jHnSyenqlFI" title="Word of the Day: Focus" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <p class="ce-now" id="ceNow">Word of the Day: Focus · 29 Nov 2026</p>
+    <div class="ce-carousel" role="group" aria-label="Latest five videos">
+      <button type="button" class="ce-thumb is-active" data-vid="jHnSyenqlFI" data-title="Word of the Day: Focus · 29 Nov 2026"><img src="https://i.ytimg.com/vi/jHnSyenqlFI/hqdefault.jpg" alt="Word of the Day: Focus" loading="lazy"></button>
+      <button type="button" class="ce-thumb" data-vid="YD89ZQnrOgg" data-title="The GitHub Report Episode 18: Ghidra MCP · 29 Nov 2026"><img src="https://i.ytimg.com/vi/YD89ZQnrOgg/hqdefault.jpg" alt="The GitHub Report Episode 18: Ghidra MCP" loading="lazy"></button>
+      <button type="button" class="ce-thumb" data-vid="AqU1vazg9RE" data-title="The Peru Hiest Details: And The Victims Lived! · 29 Nov 2026"><img src="https://i.ytimg.com/vi/AqU1vazg9RE/hqdefault.jpg" alt="The Peru Hiest Details: And The Victims Lived!" loading="lazy"></button>
+      <button type="button" class="ce-thumb" data-vid="yZplBIviCsw" data-title="The GitHub Report Episode 17: Headroom (60-Second Cut) · 29 Nov 2026"><img src="https://i.ytimg.com/vi/yZplBIviCsw/hqdefault.jpg" alt="The GitHub Report Episode 17: Headroom (60-Second Cut)" loading="lazy"></button>
+      <button type="button" class="ce-thumb" data-vid="-WFMCTX4pHQ" data-title="Passenger Window · 28 Nov 2026"><img src="https://i.ytimg.com/vi/-WFMCTX4pHQ/hqdefault.jpg" alt="Passenger Window" loading="lazy"></button>
+    </div>
+    <p class="ce-all"><a href="https://www.youtube.com/channel/UCAPqDvhzOeVsBCcADfyYyZw">Take a look at all the other Relentless YouTube uploads</a></p>
+    <h4 class="ce-cat">Latest Music</h4>
+    <a class="ce-music" href="https://www.youtube.com/watch?v=-WFMCTX4pHQ">
+      <img src="https://i.ytimg.com/vi/-WFMCTX4pHQ/maxresdefault.jpg" alt="Passenger Window artwork">
+      <span class="ce-music-txt"><strong>Passenger Window</strong><br>From the album Jazzin' As Usual Part 1. One of 2,000 plus songs, streaming everywhere you listen.</span>
+    </a>
+    <h4 class="ce-cat">Podcasts <span class="ce-marks"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 01-1.03.25c-2.82-1.72-6.37-2.11-10.56-1.16a.75.75 0 11-.33-1.46c4.57-1.04 8.47-.59 11.67 1.34.34.21.45.66.25 1.03zm1.47-3.27a.94.94 0 01-1.29.31c-3.22-1.98-8.14-2.55-11.95-1.4a.94.94 0 01-.54-1.8c4.35-1.32 9.75-.68 13.47 1.6.44.27.58.85.31 1.29zm.13-3.4C15.3 8.4 8.84 8.14 5.15 9.27a1.12 1.12 0 11-.66-2.15c4.2-1.28 11.24-1.02 15.7 1.63a1.12 1.12 0 11-1.07 1.92z"/></svg><svg viewBox="0 0 384 512" width="13" height="17" aria-hidden="true" focusable="false"><path fill="#f3ead6" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg></span></h4>
     <ul class="caf-episodes">
       <li><a href="https://open.spotify.com/episode/22Xqh2BoAjuR8udqVGeCel">Criminal AF: One Night at the SureStay</a><span class="caf-date">29 Nov 2026</span></li>
       <li><a href="https://open.spotify.com/episode/6gDUtj7j9mGHsoVIA0xW0R">Foodie Fantasies Ep. 16: The Christmas Cellar</a><span class="caf-date">29 Nov 2026</span></li>
       <li><a href="https://podcasters.spotify.com/pod/show/relentless-webfilmbooksco/episodes/Ghidra-MCP--The-GitHub-Report-Ep--18-e3t6tu3">The Git Hub Report Ep. 18: Ghidra MCP</a><span class="caf-date">29 Nov 2026</span></li>
     </ul>
-    <h4 class="ce-cat">Newsletters</h4>
-    <ul class="caf-episodes">
-      <li><a href="https://muse.ai/s/criminal-af-newsletter-nd6xkrpjs03xl/5BShEPqjN4TMzKqAIucZgxS9XivQs7juu90h5ByoP3M">Criminal AF Newsletter, Issue 5</a><span class="caf-date">29 Nov 2026</span></li>
-    </ul>
+    <p class="ce-all">Listen on <a href="https://open.spotify.com/show/2P31IxgTcqOjouCHMIJdQW">Spotify</a> and <a href="https://podcasts.apple.com/us/podcast/criminal-af-where-criminal-activity-fails/id1814845111">Apple Podcasts</a></p>
     <h4 class="ce-cat">Posts</h4>
     <ul class="caf-episodes">
       <li><a href="https://facebook.com/61596412602104/posts/pfbid026pgYz3J2nrgwUfveN7kX9CbdWix9NeYXnKbggyP2kTbVGr6K96E2b9aujnzRiAg4l/">Ricky Cool Strip #006: Rain on the Awning</a><span class="caf-date">30 Nov 2026</span></li>
       <li><a href="https://www.instagram.com/reel/DgVa7ltu5By/">Unhinged: The Black Friday Edition</a><span class="caf-date">29 Nov 2026</span></li>
     </ul>
-    <h4 class="ce-cat">Client Work</h4>
+    <h4 class="ce-cat">Newsletters</h4>
     <ul class="caf-episodes">
-      <li><a href="/build-your-own/lisa-wells/">Lisa Wells: website and micro sites, first look live</a><span class="caf-date">29 Nov 2026</span></li>
-      <li><a href="/build-your-own/latonya-holmes/">LaTonya Holmes: Featured Album panel added</a><span class="caf-date">29 Nov 2026</span></li>
-      <li><a href="/build-your-own/bill-duke/">Bill Duke: Walk of Fame star, featured event</a><span class="caf-date">29 Nov 2026</span></li>
+      <li><a href="https://muse.ai/s/criminal-af-newsletter-nd6xkrpjs03xl/5BShEPqjN4TMzKqAIucZgxS9XivQs7juu90h5ByoP3M">Criminal AF Newsletter, Issue 5</a><span class="caf-date">29 Nov 2026</span></li>
+      <li><a href="https://muse.ai/s/the-github-report-hv6xhxoxmzxnxjxnxr/wRcrvIv9Fsps4zoATqc6H3gdK73PZIciXqaGsSKsflQ">The GitHub Report newsletter</a><span class="caf-date">daily</span></li>
+      <li><a href="/build-your-own/articles/newsletters.html">Relentless Times: Issue 1 is built and staged, on its way</a></li>
+    </ul>
+    <h4 class="ce-cat">Articles</h4>
+    <ul class="caf-episodes">
+      <li><a href="https://relentlessaaron.net/build-before-you-brag/">BUILD BEFORE YOU BRAG</a><span class="caf-date">30 Nov 2026</span></li>
+      <li><a href="https://relentlessaaron.net/five-straight-southern-would-not-give-the-bayou-back/">Five straight. Southern would not give the Bayou back.</a><span class="caf-date">30 Nov 2026</span></li>
+      <li><a href="https://relentlessaaron.net/fourteen-people-one-man-with-a-knife-every-one-of-them-lived/">Fourteen people. One man with a knife. Every one of them lived.</a><span class="caf-date">30 Nov 2026</span></li>
+    </ul>
+    <p class="ce-all"><a href="https://relentlessaaron.net/">Read the blog</a></p>
+    <h4 class="ce-cat">This Month</h4>
+    <ul class="caf-episodes">
+      <li><a href="https://muse.ai/s/the-github-report-hv6xhxoxmzxnxjxnxr/wRcrvIv9Fsps4zoATqc6H3gdK73PZIciXqaGsSKsflQ">November: The GitHub Report</a></li>
+      <li><a href="#podcasts">November: Podcasts</a></li>
+      <li><a href="https://www.youtube.com/channel/UCAPqDvhzOeVsBCcADfyYyZw">November: YouTube videos</a></li>
     </ul>
   </div>
     <figure class="hero-img">
@@ -526,8 +577,11 @@ a.front-card:hover{transform:translateY(-4px);border-color:var(--gold)}
     <a href="/build-your-own/criminal-af/">Show pages</a>
   </p>
   <!-- CAF-EPISODES:START -->
-  <h3 class="caf-eps-head">All episodes, newest first (46)</h3>
+  <h3 class="caf-eps-head">All episodes, newest first (49)</h3>
   <ul class="caf-episodes">
+    <li><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf/episodes/One-Night-at-the-SureStay-e3t89e0">One Night at the SureStay</a><span class="caf-date">30 Nov 2026</span></li>
+    <li><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf/episodes/Three-Days-on-Tidwell-Road-e3t89c2">Three Days on Tidwell Road</a><span class="caf-date">30 Nov 2026</span></li>
+    <li><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf/episodes/Thirty-Million-on-Roxford-Street-e3t899l">Thirty Million on Roxford Street</a><span class="caf-date">30 Nov 2026</span></li>
     <li><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf/episodes/Thirty-Shots-on-the-Costa-Verde-e3t6p4g">Thirty Shots on the Costa Verde</a><span class="caf-date">29 Nov 2026</span></li>
     <li><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf/episodes/The-Four-Million-Students-Who-Never-Existed-e3t5q3p">The Four Million Students Who Never Existed</a><span class="caf-date">28 Nov 2026</span></li>
     <li><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf/episodes/Bad-Actors--Part-Two-e3sq5im">Bad Actors, Part Two</a><span class="caf-date">22 Nov 2026</span></li>
@@ -706,7 +760,7 @@ a.front-card:hover{transform:translateY(-4px);border-color:var(--gold)}
   <div class="pod-grid">
     <a class="pod" href="/build-your-own/articles/newsletters.html">
       <h3>Relentless Times &amp; The Git Hub Report</h3>
-      <p>Two free newsletters. Relentless Times is commentary and culture. The Git Hub Report is the build-and-ship letter.</p>
+      <p>Two free newsletters. Relentless Times is commentary and culture; Issue 1 is built and staged, on its way. The Git Hub Report is the build-and-ship letter.</p>
       <p class="links">Open the newsletters page</p>
     </a>
     <a class="pod" href="https://muse.ai/s/the-github-report-hv6xhxoxmzxnxjxnxr/wRcrvIv9Fsps4zoATqc6H3gdK73PZIciXqaGsSKsflQ">
@@ -952,5 +1006,22 @@ a.front-card:hover{transform:translateY(-4px);border-color:var(--gold)}
 
 <footer>Questions? Call <a href="tel:+14043142100">404-314-2100</a>. · Telegram <a href="https://t.me/gorelentless">@gorelentless</a> · <a href="/build-your-own/">Relentless hub</a> · <a href="/build-your-own/brand-bundle/">Brand Visibility Bundle</a> · <a href="/build-your-own/action-septic/portfolio.html">Action Septic</a> · <a href="/build-your-own/vibrant-living/portfolio.html">Vibrant Living</a> · <a href="/build-your-own/elegant-extensions/portfolio.html">Elegant Extensions</a> · <a href="/build-your-own/whiterobin-group/portfolio.html">WhiteRobin Group</a> · <a href="/build-your-own/latonya-holmes/">LaTonya Holmes</a> · <a href="#criminal-af">Criminal AF</a> · <a href="#podcasts">Podcasts</a> · <a href="#youtube">YouTube</a> · <a href="#books">Books</a> · <a href="#music">Music</a> · <a href="#food">Food</a> · <a href="/build-your-own/articles/newsletters.html">Newsletters</a> · <a href="/build-your-own/git-hub-report/">The Git Hub Report</a>.</footer>
 </div>
+<script>
+(function(){
+  var player=document.getElementById('cePlayer');
+  var now=document.getElementById('ceNow');
+  if(!player)return;
+  var thumbs=document.querySelectorAll('.ce-thumb');
+  thumbs.forEach(function(b){
+    b.addEventListener('click',function(){
+      player.src='https://www.youtube-nocookie.com/embed/'+b.dataset.vid+'?autoplay=1&rel=0';
+      player.title=b.dataset.title;
+      if(now)now.textContent=b.dataset.title;
+      thumbs.forEach(function(x){x.classList.remove('is-active')});
+      b.classList.add('is-active');
+    });
+  });
+})();
+</script>
 </body>
 </html>
