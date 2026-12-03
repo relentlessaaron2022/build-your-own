@@ -339,6 +339,63 @@
         .ba-part h3 { font-size: 20px; }
       }
 
+      /* ---------- Services ad ---------- */
+      .services-ad {
+        max-width: 760px;
+        margin: 34px auto 0;
+        padding: 0 16px;
+      }
+      .services-ad .ad-box {
+        background: var(--panel);
+        border: 1px solid var(--gold);
+        padding: 26px 22px;
+        text-align: center;
+      }
+      .services-ad .ad-eyebrow {
+        margin: 0;
+        font-family: "Oswald", sans-serif;
+        font-weight: 600;
+        font-size: 13px;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+      .services-ad h2 {
+        margin: 10px 0 0;
+        font-family: "Oswald", sans-serif;
+        font-weight: 700;
+        font-size: clamp(26px, 6vw, 36px);
+        line-height: 1.15;
+        text-transform: uppercase;
+      }
+      .services-ad h2 .price { color: var(--crimson-bright); }
+      .services-ad p {
+        margin: 14px auto 0;
+        max-width: 58ch;
+        font-size: 16px;
+        color: var(--bone);
+      }
+      .services-ad .ad-cta {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        margin-top: 20px;
+        padding: 12px 26px;
+        background: var(--gold);
+        color: #000000;
+        font-weight: 700;
+        font-size: 16px;
+        letter-spacing: 0.04em;
+        text-decoration: none;
+      }
+      .services-ad .ad-cta:hover, .services-ad .ad-cta:focus-visible { background: var(--crimson); color: #ffffff; }
+      .services-ad .ad-call {
+        margin-top: 14px;
+        font-size: 15px;
+        color: var(--bone-dim);
+      }
+      .services-ad .ad-call a { color: var(--bone); font-weight: 700; text-decoration: none; }
+
       /* ---------- Footer ---------- */
       footer {
         max-width: 760px;
@@ -1138,6 +1195,16 @@
         </ol>
       </article>
     </main>
+
+    <section class="services-ad" aria-label="WebFilmBooks services">
+      <div class="ad-box">
+        <p class="ad-eyebrow">WebFilmBooks Services</p>
+        <h2>Brand Visibility Bundle <span class="price">$1,000</span></h2>
+        <p>Your name deserves to be seen the way you built it. The Brand Visibility Bundle puts your brand on solid ground: your website, your social presence, and your story told right, for one payment of $1,000. When you are ready for more, the Full Run is $3,500, or 12 monthly payments of $347. Upgrade within 30 days and your full $1,000 comes off the Full Run. We also build social media automation, 24/7 digital clones, animations, cartoons, book publishing, and music production.</p>
+        <a class="ad-cta" href="/build-your-own/brand-bundle/">See the Bundle</a>
+        <p class="ad-call">Call or text <a href="tel:+14043142100">404-314-2100</a></p>
+      </div>
+    </section>
 
     <footer>
       <a class="show-link" href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf" target="_blank" rel="noopener">Listen to the whole show on Spotify</a>
