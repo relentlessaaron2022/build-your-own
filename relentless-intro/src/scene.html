@@ -52,6 +52,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05070f}
  <div id="words"></div><div id="cards"></div><div id="fx"></div>
  <div id="wipe"></div>
 </div>
+<div id="vig" style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)"></div><div id="flash" style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
 <div id="end"><div class="t">RELENTLESS</div><div class="s">Produced by Relentless Aaron</div></div>
 </div>
 <script>
@@ -119,9 +120,12 @@ function setT(t){
  const cam=document.getElementById('cam');
  // camera: slow push + beat pops + drift
  let pop=0;BEATS.forEach(b=>{const d=t-b;if(d>=0&&d<.35)pop+=.03*Math.pow(1-d/.35,2)});
- const sc=1.0+.055*(t/D)+pop;
- const dx=Math.sin(t*.7)*10,dy=Math.cos(t*.5)*6;
- cam.style.transform=`translate(${dx}px,${dy}px) scale(${sc})`;
+ let tilt=0;BEATS.forEach((b,k)=>{const d=t-b;if(d>=0&&d<.5)tilt+=(k%2?1:-1)*1.6*Math.pow(1-d/.5,2)});
+ let whip=0;[8.45,12.6].forEach(c=>{const d=Math.abs(t-c);if(d<.4)whip+=.16*Math.pow(1-d/.4,2)});
+ const sc=1.0+.055*(t/D)+pop*1.5+whip;
+ const dx=Math.sin(t*.7)*10+whip*-300,dy=Math.cos(t*.5)*6;
+ cam.style.transform=`translate(${dx}px,${dy}px) rotate(${tilt+whip*-6}deg) scale(${sc})`;
+ const fl=document.getElementById('flash');fl.style.opacity=Math.max(...[8.4,12.55,13.48].map(c=>Math.max(0,.55*(1-Math.abs(t-c)/.1))),0);
  // sky vs tv crossfade
  let sk=0;
  if(t>=8.4&&t<12.6)sk=1;
