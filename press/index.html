@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="The Press Stories: how Relentless Aaron got on each platform, one moment at a time. Entry No. 1: the New York Times, February 2006." />
+    <link rel="icon" href="data:," />
+    <title>The Press Stories | Relentless Aaron</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --black: #000000;
+        --ink: #0a0a0a;
+        --panel: #111111;
+        --line: #262626;
+        --bone: #f2ede3;
+        --bone-dim: #b9b2a4;
+        --crimson: #c1272d;
+        --crimson-bright: #e0323a;
+        --gold: #c9a227;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--black);
+        color: var(--bone);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+      a { color: var(--bone); }
+
+      .masthead {
+        background: var(--black);
+        border-bottom: 3px solid var(--crimson);
+        text-align: center;
+        padding: 34px 20px 26px;
+      }
+      .masthead .brand {
+        font-family: "Oswald", sans-serif;
+        font-weight: 700;
+        font-size: clamp(44px, 11vw, 76px);
+        letter-spacing: 0.01em;
+        line-height: 1;
+        margin: 0;
+        text-transform: uppercase;
+      }
+      .masthead .brand .af { color: var(--crimson-bright); }
+      .masthead .section-word {
+        font-family: "Oswald", sans-serif;
+        font-weight: 600;
+        font-size: clamp(19px, 5vw, 28px);
+        letter-spacing: 0.55em;
+        text-indent: 0.55em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin: 10px 0 0;
+      }
+      .masthead .tagline {
+        margin: 16px 0 0;
+        font-size: 16px;
+        font-style: italic;
+        color: var(--bone);
+      }
+      .masthead .issue-line {
+        margin: 18px auto 0;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        max-width: 560px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--bone-dim);
+      }
+      .masthead .issue-line .gold { color: var(--gold); }
+
+      main { max-width: 1080px; margin: 0 auto; padding: 0 16px 8px; }
+      .intro { max-width: 760px; margin: 30px auto 0; }
+      .intro p { margin: 0 0 14px; }
+
+      /* ---------- Typographic plate ---------- */
+      .plate {
+        position: relative;
+        background: linear-gradient(160deg, #171717 0%, #0a0a0a 70%);
+        border: 1px solid var(--line);
+        outline: 1px solid rgba(201,162,39,0.35);
+        outline-offset: -7px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+      }
+      .plate .mono {
+        font-family: "Oswald", sans-serif;
+        font-weight: 700;
+        color: var(--gold);
+        line-height: 1;
+        position: relative;
+      }
+      .plate .pname, .plate .pyears { display: none; }
+
+      .read-link {
+        display: inline-block; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+        font-size: 13px; color: var(--gold); text-decoration: none;
+        border-bottom: 2px solid var(--crimson); padding-bottom: 3px;
+      }
+      .read-link:hover { color: var(--bone); }
+
+      /* ---------- Entry list ---------- */
+      .archive { margin-top: 44px; }
+      .archive h2 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 30px;
+        text-transform: uppercase; margin: 0; line-height: 1.15;
+      }
+      .archive h2 .no { color: var(--crimson-bright); }
+      .archive .date { margin: 6px 0 0; color: var(--gold); font-weight: 600; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; }
+      .archive-list { list-style: none; margin: 22px 0 0; padding: 0; }
+      .archive-list li {
+        border-top: 1px solid var(--line); padding: 18px 0;
+        display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: start;
+      }
+      .archive-list .plate { aspect-ratio: 1 / 1; }
+      .archive-list .plate .mono { font-size: 26px; }
+      .archive-list h3 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 21px;
+        text-transform: uppercase; margin: 0 0 2px;
+      }
+      .archive-list .meta { color: var(--gold); font-weight: 600; font-size: 13px; letter-spacing: 0.08em; margin: 0 0 6px; }
+      .archive-list .blurb { margin: 0 0 8px; }
+      .archive-list li.coming .plate .mono { color: var(--bone-dim); }
+      .archive-list li.coming h3 { color: var(--bone-dim); }
+      .archive-list li.coming .meta { color: var(--bone-dim); }
+
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 44px;
+        padding: 26px 20px 40px;
+        text-align: center;
+      }
+      footer .show-link { font-weight: 700; color: var(--gold); text-decoration: none; }
+      footer .credit { max-width: 620px; margin: 14px auto 0; color: var(--bone-dim); font-size: 15px; }
+      footer .daily-line { margin: 12px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bone-dim); }
+    </style>
+  </head>
+  <body>
+
+    <header class="masthead">
+      <p class="brand">Relentless <span class="af">Aaron</span></p>
+      <p class="section-word">The Press Stories</p>
+      <p class="tagline">How the world found the books.</p>
+      <p class="issue-line">One moment at a time &middot; <span class="gold">Relentless Aaron</span></p>
+    </header>
+
+    <main>
+      <div class="intro">
+        <p>Every platform has a story behind it. A corner. A line of people. A reporter who was somewhere else until he saw the line. This series tells how I got on each one, one moment at a time, in the order the doors opened.</p>
+        <p>The first door was the biggest one. The New York Times.</p>
+      </div>
+
+      <section class="archive">
+        <h2>The Moments <span class="no">So Far</span></h2>
+        <p class="date">Entry No. 1 is live. The rest are on the way.</p>
+        <ul class="archive-list">
+          <li>
+            <div class="plate" aria-hidden="true"><div class="mono">NYT</div></div>
+            <div>
+              <h3>The Corner Where the Times Found Me</h3>
+              <p class="meta">No. 1 &middot; The New York Times &middot; February 2006</p>
+              <p class="blurb">Fifty-ninth Street, Manhattan. Families boarding buses to the prisons upstate, books in hand. A Times reporter on another story saw the line waiting for my autograph. A month later I was on the front of Arts and Leisure.</p>
+              <a class="read-link" href="/build-your-own/press/nyt-cellblock/">Read the story</a>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">DN</div></div>
+            <div>
+              <h3>The New York Daily News</h3>
+              <p class="meta">Coming &middot; Found on 34th Street</p>
+              <p class="blurb">The Daily News found me on 34th Street, selling until midnight. That story gets its own telling.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">NPR</div></div>
+            <div>
+              <h3>NPR Radio</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">The roundtable. Black authors in the spotlight, days after the Times front page.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">GD</div></div>
+            <div>
+              <h3>Good Day New York</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">Morning television, twice. The books went from the corner to the couch.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">HR</div></div>
+            <div>
+              <h3>The Hollywood Reporter</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">The trade paper. Street lit at the forefront, and a film deal in the air.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">EB</div></div>
+            <div>
+              <h3>Ebony Magazine</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">The pursuit of life after prison. Harlem, 125th Street, the white van with my face on the side.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">VB</div></div>
+            <div>
+              <h3>Vibe Magazine</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">Urban fiction's don. The interview that named the grind.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">ABC</div></div>
+            <div>
+              <h3>ABC World News</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">Network cameras on the corner at 34th and 7th. The one-man marketing machine.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">PW</div></div>
+            <div>
+              <h3>Publishers Weekly</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">The industry's own paper reviews the books, one after another.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">LJ</div></div>
+            <div>
+              <h3>Library Journal</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">The librarians' journal takes notice. The books reach the shelves.</p>
+            </div>
+          </li>
+          <li class="coming">
+            <div class="plate" aria-hidden="true"><div class="mono">CA</div></div>
+            <div>
+              <h3>Canadian Book Television</h3>
+              <p class="meta">Coming</p>
+              <p class="blurb">A Canadian news team came from Canada to interview me. That trip gets its own telling.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <a class="show-link" href="/build-your-own/portfolio/">The Relentless Portal</a>
+      <p class="credit">This production is brought to you by <strong>Relentless Aaron</strong>, journalist and novelist of urban fiction. Three decades of stories that move the nation. That move the world.</p>
+      <p class="daily-line">One moment at a time.</p>
+    </footer>
+  </body>
+</html>
