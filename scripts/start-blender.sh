@@ -36,7 +36,8 @@ if [ ! -f "$ADDONS/blender_mcp.py" ]; then
     "import bpy; bpy.ops.preferences.addon_enable(module='blender_mcp'); bpy.ops.wm.save_userpref()" >/dev/null 2>&1
 fi
 
-# 4. Launch (skip if already listening)
+# 4. Launch (skip if already listening, or if only installing)
+if [ "${1:-}" = "--install-only" ]; then echo "Blender + BlenderMCP installed"; exit 0; fi
 if (echo > /dev/tcp/127.0.0.1/$PORT) 2>/dev/null; then
   echo "Blender MCP already running on :$PORT"; exit 0
 fi
