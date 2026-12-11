@@ -246,6 +246,47 @@ class Reel:
             return 0.0
         return min(1.0, (n - 1 + e) / self.weeks['count'])
 
+    # --- the switch: which side is "selected" at time t (None = both lit)
+    def focus(self, t):
+        sw = self.p.get('switch')
+        if not sw or not (sw['from'] <= t < sw['to']):
+            return None, 0.0
+        sel, tf = sw.get('initial', 0), -9.0
+        for f in sw.get('flips', []):
+            if t >= f['t']:
+                sel, tf = f['to'], f['t']
+        k = ease_out((t - tf) / 0.25) if tf > -9 else 1.0
+        return sel, k
+
+    def draw_switch(self, fr, t):
+        sw = self.p.get('switch')
+        if not sw:
+            return
+        a = fade(t, sw['from'], sw['to'], 0.3)
+        if a <= 0:
+            return
+        sel, _ = self.focus(t)
+        if sel is None:
+            sel = sw.get('initial', 0)
+        # knob position eases between sides
+        pos = float(sel)
+        for f in sw.get('flips', []):
+            if f['t'] <= t < f['t'] + 0.25:
+                u = ease_out((t - f['t']) / 0.25)
+                pos = (1 - u) * (1 - f['to']) + u * f['to']
+        y, cx, tw, th = sw.get('y', 1118), W / 2, 190, 62
+        x0 = cx - tw / 2
+        pill(fr, x0, y, tw, th, 'track', a)
+        ca, cb = rgb(self.sides[0].get('color', 'w')), rgb(self.sides[1].get('color', 'w'))
+        mix = tuple(int(ca[k] * (1 - pos) + cb[k] * pos) for k in range(3))
+        pill(fr, x0 + 6 + pos * (tw - th), y + 6, th - 12 + (0), th - 12, '#%02X%02X%02X' % mix, a)
+        for i, s_ in enumerate(self.sides):
+            on = (sel == i)
+            col = s_.get('color', 'w') if on else 'dim'
+            lx = x0 - 28 if i == 0 else x0 + tw + 28
+            text(fr, '{%s:%s}' % (col, s_['label'].upper()), lx, y + th / 2 + 11, 32, 300,
+                 align='right' if i == 0 else 'left', alpha=a, track=0.08)
+
     # --- the frame
     def frame(self, t, figures=None):
         T, p = self.T, self.p
@@ -256,19 +297,39 @@ class Reel:
                 a = fade(t, g['from'], g.get('to'), g.get('fade', 0.4))
                 if a > 0:
                     put(fr, self.tinted[i], 0, 0, a)
+        _o = T.get('outro')
+        if figures is not None and p.get('endcard') and _o and t >= _o:
+            figures = None
         if figures is not None:
+            sel, k = self.focus(t)
+            if sel is not None:
+                arr = np.array(figures, dtype=np.float32)
+                lo = 1.0 - 0.68 * k          # unselected side fades to 32 %
+                cut = W // 2
+                if sel == 0:
+                    arr[:, cut:, 3] *= lo
+                else:
+                    arr[:, :cut, 3] *= lo
+                figures = Image.fromarray(arr.astype(np.uint8), 'RGBA')
             fr.alpha_composite(figures)
         outro = T.get('outro')
         end_a = 1 - fade(t, outro) if outro else 1.0       # everything but the labels goes at the outro
 
         # title block (start + outro)
-        a_title = (1 - fade(t, T['title_out'])) if t < (outro or 1e9) else fade(t, outro, d=0.35)
+        ec = p.get('endcard')
+        a_title = (1 - fade(t, T['title_out'])) if t < (outro or 1e9) else (0.0 if ec else fade(t, outro, d=0.35))
         a_sub = fade(t, T.get('subtitle_at', 0.0)) * (1 - fade(t, T['title_out'])) if t < (outro or 1e9) else \
             fade(t, outro + 0.15, d=0.35)
         if a_title > 0:
             text(fr, p['title'], W / 2, LAY['title_y'], LAY['title_size'], LAY['title_w'], alpha=a_title,
                  track=LAY['title_track'])
-        if p.get('subtitle') and a_sub > 0:
+        if ec and outro and t >= outro:
+            for k_, ln in enumerate(ec['lines']):
+                a_e = fade(t, outro + 0.12 * k_, d=0.4)
+                dy = 14 * (1 - ease_out((t - outro - 0.12 * k_) / 0.4))
+                text(fr, ln['text'], W / 2, ec.get('y', 820) + ln.get('dy', 0) + dy, ln.get('size', 60), ln.get('w', 900),
+                     alpha=a_e, track=ln.get('track', -0.03), default=ln.get('default', 'w'))
+        if p.get('subtitle') and a_sub > 0 and not (ec and outro and t >= outro):
             text(fr, p['subtitle'], W / 2, LAY['sub_y'], LAY['sub_size'], LAY['sub_w'], alpha=a_sub, track=-0.01,
                  default=LAY['sub_col'])
 
@@ -278,11 +339,14 @@ class Reel:
             a_lab *= 1 - fade(t, outro)
         for i, s in enumerate(self.sides):
             x = s.get('label_x', self.xs[i])
+            sel, k = self.focus(t)
+            dm = 1.0 if sel is None or sel == i else 1.0 - 0.68 * k
             text(fr, '{%s:%s}' % (s.get('color', 'w'), s['label']), x, LAY['label_y'], LAY['label_size'],
-                 LAY['label_w'], track=-0.04, alpha=a_lab)
+                 LAY['label_w'], track=-0.04, alpha=a_lab * dm)
             if s.get('sub'):
                 text(fr, s['sub'], x, LAY['labsub_y'], LAY['labsub_size'], 420, track=-0.005, default='g',
-                     alpha=a_lab)
+                     alpha=a_lab * dm)
+        self.draw_switch(fr, t)
 
         # week counter
         if self.weeks:

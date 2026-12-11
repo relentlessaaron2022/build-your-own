@@ -1,0 +1,159 @@
+{
+ "name": "fast-vs-slow",
+ "style": "toon",
+ "fps": 30,
+ "duration": 18.0,
+ "colors": {
+  "a": "#E5304A",
+  "b": "#7CCFFC"
+ },
+ "title": "{a:Fast} vs {b:slow} reps.",
+ "subtitle": "Which builds more muscle?",
+ "sides": [
+  {
+   "label": "Fast",
+   "sub": "about 1 s per rep",
+   "color": "a",
+   "exercise": "curl",
+   "plate_color": "#8E1B2E",
+   "params": {},
+   "tempo": [
+    0.4,
+    0.0,
+    0.4,
+    0.1
+   ]
+  },
+  {
+   "label": "Slow",
+   "sub": "about 6 s per rep",
+   "color": "b",
+   "exercise": "curl",
+   "plate_color": "#1F6F9E",
+   "params": {},
+   "tempo": [
+    2.6,
+    0.2,
+    2.6,
+    0.2
+   ]
+  }
+ ],
+ "camera_moves": [
+  {
+   "t": 0.0,
+   "px_per_m": 272,
+   "target_z": 0.82
+  },
+  {
+   "t": 2.75,
+   "dur": 0.8,
+   "px_per_m": 238,
+   "target_z": 0.55
+  }
+ ],
+ "timeline": {
+  "subtitle_at": 0.0,
+  "title_out": 2.8,
+  "labels_at": 3.0,
+  "verdict": 10.4,
+  "outro": 15.4
+ },
+ "weeks": {
+  "start": 3.0,
+  "each": 0.7,
+  "count": 10
+ },
+ "metrics": [
+  {
+   "name": "Muscle growth",
+   "values": [
+    1,
+    1
+   ],
+   "labels": [
+    "Same",
+    " "
+   ],
+   "chip": "Tie",
+   "chip_color": "w",
+   "at": 10.7
+  }
+ ],
+ "verdict": {
+  "title": "Same muscle.",
+  "lines": [
+   {
+    "text": "Fast or slow, growth matches.",
+    "color": "w",
+    "at": 11.6
+   },
+   {
+    "text": "Just don\u2019t crawl past 10 s.",
+    "color": "g",
+    "at": 13.0
+   }
+  ]
+ },
+ "glow": [
+  {
+   "side": 0,
+   "muscles": [
+    "biceps"
+   ],
+   "from": 10.4,
+   "to": 16.0
+  },
+  {
+   "side": 1,
+   "muscles": [
+    "biceps"
+   ],
+   "from": 10.4,
+   "to": 16.0
+  }
+ ],
+ "source": {
+  "text": "Schoenfeld, Ogborn & Krieger, 2015 \u00b7 meta-analysis of 8 studies",
+  "at": 11.6
+ },
+ "cover_t": 0.35,
+ "music": {
+  "bpm": 96,
+  "seed": 5
+ },
+ "switch": {
+  "from": 3.0,
+  "to": 10.2,
+  "initial": 0,
+  "y": 1118,
+  "flips": [
+   {
+    "t": 5.4,
+    "to": 1
+   },
+   {
+    "t": 7.8,
+    "to": 0
+   }
+  ]
+ },
+ "endcard": {
+  "y": 780,
+  "lines": [
+   {
+    "text": "{a:Relentless}",
+    "size": 120,
+    "dy": 0
+   },
+   {
+    "text": "Produced by Relentless Aaron",
+    "size": 40,
+    "dy": 110,
+    "default": "g",
+    "w": 800,
+    "track": 0.0
+   }
+  ]
+ }
+}

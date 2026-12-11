@@ -277,6 +277,8 @@ def events(plan):
     for m in plan.get('metrics', []):
         if m.get('chip_at', m.get('at')) is not None:
             ev.append({'t': m.get('chip_at', m.get('at')), 'type': 'pop', 'gain': 0.6})
+    for f in (plan.get('switch') or {}).get('flips', []):
+        ev.append({'t': f['t'], 'type': 'pop', 'gain': 0.8})
     if T.get('outro'):
         ev.append({'t': T['outro'] - 0.15, 'type': 'whoosh', 'gain': 0.7})
     return ev
