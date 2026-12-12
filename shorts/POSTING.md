@@ -9,7 +9,7 @@ Nothing here has been published. Every upload waits for your approval.
   - Set "altered or synthetic content" to Yes. The narrator is a synthetic voice and the scenes are illustrated reconstructions.
   - Pin the first comment: "Charges are allegations. She has pleaded not guilty and disputes them. Full documentary on the channel."
   - Get legal review before posting.
-- **Money shorts (m01–m18):** the end card says "not financial advice". Leave it in.
+- **Money shorts (m01–m26):** the end card says "not financial advice". Leave it in.
 - Post 1–2 a day, not all at once. Watch the first 60-minute retention, then double down on whatever hook style wins.
 - Cross-post the same file to YouTube Shorts, TikTok and Instagram Reels. Swap the hashtags per platform.
 
@@ -51,6 +51,14 @@ Nothing here has been published. Every upload waits for your approval.
 | m16_a_dollar_a_day | What $1 a day becomes | $14,400 in, $104,730 out. #investing #smallsteps |
 | m17_the_car_loan_rate | Same car, $6,072 more | The rate is the real price. #carbuying #credit |
 | m18_waiting_one_year | The cost of "I'll start next year" | Skipping $6,000 cost $139,521. #investing #startnow |
+| m19_one_hundred_extra | $100 extra on your mortgage does this | 50 months sooner, $69,338 kept. #mortgage #debtfree |
+| m20_the_25_dollar_card | $1,000 on a card, $25 a month | 82 months. More interest than you borrowed. #creditcard #debt |
+| m21_how_long_a_million_lasts | How long does $1 million last? | 16.7 years, or 35.9. Same spending. #retirement #money |
+| m22_hours_not_dollars | Price it in hours, not dollars | A $1,200 phone is 41.6 hours of your life. #mindset #money |
+| m23_the_raise_rule | Got a raise? Do this with it. | Half now, half later = $245K. #personalfinance #career |
+| m24_ten_vs_twenty_percent | Saving 10% vs 20% of your pay | $621K vs $1.24M. Same salary. #saving #investing |
+| m25_the_subscription_leak | The $50 a month you forgot about | $74,518 over 30 years. #budgeting #subscriptions |
+| m26_nine_dollars_a_day | $9.42 a day to become a millionaire | Less than lunch, plus forty years. #millionaire #investing |
 
 ## Pinned-comment prompts (for engagement)
 
