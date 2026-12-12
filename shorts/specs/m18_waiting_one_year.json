@@ -1,0 +1,122 @@
+{
+ "name": "m18_waiting_one_year",
+ "series": "Relentless Money",
+ "music": {
+  "root": 39,
+  "bpm": 90
+ },
+ "say_as": [
+  [
+   "$500",
+   "five hundred dollars"
+  ],
+  [
+   "$6,000",
+   "six thousand dollars"
+  ],
+  [
+   "$139,521",
+   "one hundred thirty-nine thousand dollars"
+  ],
+  [
+   "$1.75M",
+   "one point seven five million dollars"
+  ],
+  [
+   "$1.61M",
+   "one point six one million dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Waiting one year to start investing feels harmless. Here's what it can cost.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "I'LL START",
+      "ink",
+      140
+     ],
+     [
+      "NEXT YEAR.",
+      "gold",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Invest $500 a month from 25 to 65 at an assumed 8%. You end near $1.75M.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 1745504,
+    "kicker": "Start at 25",
+    "label": "$500 a month to age 65",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Wait one year. Start at 26 instead. You end near $1.61M.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 1605983,
+    "kicker": "Start at 26",
+    "label": "same $500 a month",
+    "color": "steel"
+   }
+  },
+  {
+   "say": "You skipped $6,000 in deposits. It cost you about $139,521 at the finish line.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 139521,
+    "kicker": "Cost of waiting one year",
+    "label": "from skipping $6,000",
+    "color": "red",
+    "stamp": "23x what you skipped"
+   }
+  },
+  {
+   "say": "The first year is the one that grows the longest. Don't give it away.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THE FIRST",
+      "ink",
+      140
+     ],
+     [
+      "YEAR",
+      "gold",
+      180
+     ],
+     [
+      "GROWS LONGEST.",
+      "ink",
+      110
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

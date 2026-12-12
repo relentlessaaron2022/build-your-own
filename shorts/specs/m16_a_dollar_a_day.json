@@ -1,0 +1,127 @@
+{
+ "name": "m16_a_dollar_a_day",
+ "series": "Relentless Money",
+ "music": {
+  "root": 42,
+  "bpm": 94
+ },
+ "say_as": [
+  [
+   "$1",
+   "one dollar"
+  ],
+  [
+   "$30",
+   "thirty dollars"
+  ],
+  [
+   "$14,400",
+   "fourteen thousand four hundred dollars"
+  ],
+  [
+   "$104,730",
+   "one hundred four thousand dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "What can one dollar a day really do? More than you think.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1",
+      "gold",
+      260
+     ],
+     [
+      "A DAY.",
+      "ink",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Call it $30 a month. For forty years, that's $14,400 out of your pocket.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 14400,
+    "kicker": "You put in",
+    "label": "$30 a month for 40 years",
+    "color": "steel"
+   }
+  },
+  {
+   "say": "Invest it, and assume 8% a year. It grows to about $104,730.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 104730,
+    "kicker": "It becomes",
+    "label": "at an assumed 8% a year",
+    "color": "gold",
+    "stamp": "7x what you put in"
+   }
+  },
+  {
+   "say": "Same dollar. One version you spent and forgot. The other one kept working while you slept.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "$1 a day, 40 years",
+    "items": [
+     [
+      "What you put in",
+      14400,
+      "steel"
+     ],
+     [
+      "What it grew to",
+      104730,
+      "gold"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "You don't need a lot to start. You need to start.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "START",
+      "ink",
+      170
+     ],
+     [
+      "SMALL.",
+      "gold",
+      170
+     ],
+     [
+      "START NOW.",
+      "ink",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

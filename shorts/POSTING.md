@@ -1,0 +1,60 @@
+# Shorts posting kit
+
+Nothing here has been published. Every upload waits for your approval.
+
+## Rules for every upload
+
+- Upload the matching `.srt` file as well. The captions are already burned in, but the SRT gives search something to read.
+- **Fawn Weaver shorts (fw01–fw06):**
+  - Set "altered or synthetic content" to Yes. The narrator is a synthetic voice and the scenes are illustrated reconstructions.
+  - Pin the first comment: "Charges are allegations. She has pleaded not guilty and disputes them. Full documentary on the channel."
+  - Get legal review before posting.
+- **Money shorts (m01–m18):** the end card says "not financial advice". Leave it in.
+- Post 1–2 a day, not all at once. Watch the first 60-minute retention, then double down on whatever hook style wins.
+- Cross-post the same file to YouTube Shorts, TikTok and Instagram Reels. Swap the hashtags per platform.
+
+## Order to test (hook strength first)
+
+1. m11 The Penny: the oldest viral question there is. The answer surprises people.
+2. m12 15 vs 30 mortgage: "$233,160 difference" in the first second.
+3. fw01 The Gap: "$77M vs $25M", the strongest documentary hook.
+4. m09 Tax bracket myth: corrects a belief people hold. Comment bait.
+5. m02 Start at 20 vs 30.
+6. fw05 Nearest Green: history people share.
+7. Everything else, in any order.
+
+## Titles and captions
+
+| File | Title (under 60 characters) | Caption / first line |
+|---|---|---|
+| fw01_the_gap | $77 million told. $25 million real. | What investors heard vs. what the records said. #truecrime #whiskey #business |
+| fw02_the_text | The text message prosecutors point to | One message. Prosecutors say it shows how the numbers were made. These are allegations. #fraudcase #business |
+| fw03_twenty_million | Where did the $20 million go? | Prosecutors say it was gone almost as soon as it landed. #money #truecrime |
+| fw04_the_judge | What the judge wrote about her testimony | Read it slowly. #court #business #documentary |
+| fw05_nearest_green | The man who taught Jack Daniel | His name was Nearest Green. #blackhistory #whiskey #history |
+| fw06_new_years_eve | The New Year's Eve document | Prosecutors say it was forged. She disputes the charges. #documentary #business |
+| m01_minimum_wage_million | How long to earn $1M at minimum wage? | 137,931 hours. Do the math with me. #money #personalfinance |
+| m02_start_at_20_vs_30 | Same $200. Start at 20 vs 30. | A ten-year head start is worth $596K. #investing #compoundinterest |
+| m03_rule_of_72 | The rule of 72 in 30 seconds | One number tells you how fast money doubles. #moneytips #investing |
+| m04_coffee_math | Your coffee habit, in real numbers | $150 a month for 30 years. #budgeting #personalfinance |
+| m05_minimum_payment_trap | The minimum payment trap | 19.5 years to pay off $5,000. #creditcard #debtfree |
+| m06_million_by_60 | What it takes to hit $1M by 60 | Start at 25, 35 or 45. The monthly number changes everything. #retirement |
+| m07_ten_thousand_left_alone | $10,000. Leave it alone for 40 years. | $217,245. Patience is the strategy. #investing |
+| m08_the_car_payment | What your car payment really costs | $43,200 today. $350K at retirement. #money #cars |
+| m09_tax_bracket_myth | Don't turn down a raise over taxes | That's not how brackets work. #taxes #moneymyths |
+| m10_four_percent_rule | How much do you need to retire? | The 4% rule in 40 seconds. #retirement #FIRE |
+| m11_the_penny | A penny doubled for 30 days vs $1M | Day 30: $5,368,709.12. #compoundinterest #mindset |
+| m12_15_vs_30_mortgage | 15 vs 30 year mortgage: the real cost | Same house. $233,160 difference. #mortgage #homebuying |
+| m13_inflation_thief | The thief in your savings account | $100 today buys $41.20 in 30 years at 3%. #inflation #money |
+| m14_the_one_percent_fee | The 1% fee that costs $186K | Ask what it costs before you invest. #investing #fees |
+| m15_free_money_match | You might be skipping free money | The employer match, over 30 years. #401k #retirement |
+| m16_a_dollar_a_day | What $1 a day becomes | $14,400 in, $104,730 out. #investing #smallsteps |
+| m17_the_car_loan_rate | Same car, $6,072 more | The rate is the real price. #carbuying #credit |
+| m18_waiting_one_year | The cost of "I'll start next year" | Skipping $6,000 cost $139,521. #investing #startnow |
+
+## Pinned-comment prompts (for engagement)
+
+- Money shorts: "What would you do with the extra money? Tell me below."
+- m11: "Be honest. Penny or the million?"
+- m09: "Who told you a raise could lose you money?"
+- fw shorts: "Full documentary is on the channel. What should every investor ask before wiring money?"

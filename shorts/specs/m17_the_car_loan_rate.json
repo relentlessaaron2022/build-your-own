@@ -1,0 +1,132 @@
+{
+ "name": "m17_the_car_loan_rate",
+ "series": "Relentless Money",
+ "music": {
+  "root": 37,
+  "bpm": 88
+ },
+ "say_as": [
+  [
+   "$30,000",
+   "thirty thousand dollars"
+  ],
+  [
+   "$3,968",
+   "three thousand nine hundred sixty-eight dollars"
+  ],
+  [
+   "$10,040",
+   "ten thousand and forty dollars"
+  ],
+  [
+   "$6,072",
+   "six thousand seventy-two dollars"
+  ],
+  [
+   "5%",
+   "five percent"
+  ],
+  [
+   "12%",
+   "twelve percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Two people buy the exact same car. One pays $6,072 more. The difference is a number they never looked at.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "SAME CAR.",
+      "ink",
+      140
+     ],
+     [
+      "$6,072",
+      "red",
+      180
+     ],
+     [
+      "MORE.",
+      "ink",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Borrow $30,000 for five years at 5%. Total interest, about $3,968.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 3968,
+    "kicker": "Interest at 5%",
+    "label": "$30,000 over 60 months",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Same loan at 12%. Total interest, about $10,040.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 10040,
+    "kicker": "Interest at 12%",
+    "label": "same car, same 60 months",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The rate you qualify for often comes down to your credit. Same car, different price.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "Interest on a $30,000 loan",
+    "items": [
+     [
+      "5% rate",
+      3968,
+      "gold"
+     ],
+     [
+      "12% rate",
+      10040,
+      "red"
+     ]
+    ],
+    "gap": "$6,072 MORE"
+   }
+  },
+  {
+   "say": "Shop the rate like you shop the car. Get pre-approved before you walk on the lot.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "SHOP THE",
+      "ink",
+      140
+     ],
+     [
+      "RATE.",
+      "gold",
+      180
+     ]
+    ],
+    "sub": "Compare lenders before you sign"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}
