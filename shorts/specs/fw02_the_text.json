@@ -1,0 +1,23 @@
+{
+ "name": "fw02_the_text",
+ "series": "The Price of the Promise",
+ "music": {"root": 36, "bpm": 96},
+ "say_as": [["7/1 and 7/2 into Q2", "seven one and seven two into Q two"], ["June 30", "June thirtieth"], ["July 1", "July first"],
+            ["2020", "twenty twenty"], ["100%", "one hundred percent"], ["Q2", "Q two"], ["didn't", "did not"]],
+ "scenes": [
+  {"say": "Prosecutors say one text message shows how the numbers were made.", "tag": "Alleged",
+   "vis": {"type": "msg", "text": "add[] 7/1 and 7/2 into Q2", "head": "TEXT MESSAGE · JUNE 30, 2020"}},
+  {"say": "The second quarter ends June 30. The indictment says Fawn Weaver told her finance chief to add July 1 and July 2 into Q2.", "tag": "Alleged",
+   "vis": {"type": "list", "title": "Q2 ends June 30", "items": ["June 29 · Q2", "June 30 · Q2", "July 1 · moved into Q2", "July 2 · moved into Q2"]}},
+  {"say": "Why? To get to 100% growth over the same time last year.",
+   "vis": {"type": "number", "value": 100, "fmt": "pct", "kicker": "The target", "label": "growth over the same time last year", "color": "gold"}},
+  {"say": "It's right there, on page four.",
+   "vis": {"type": "doc", "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind-04.png", "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind_bbox.html", "page": 4, "phrase": "directed Senzaki to \"add[] 7/1 and 7/2 into Q2\"", "label": "Federal indictment · p. 4"}},
+  {"say": "Two days doesn't sound like much. But prosecutors say it was one of three methods, used for years, to keep the growth story alive.", "tag": "Alleged",
+   "vis": {"type": "list", "title": "Three methods, per the indictment", "items": ["Open orders booked as revenue", "Barrel loans booked as sales", "Days moved between quarters"]}},
+  {"say": "The finance chief has pleaded guilty and is cooperating. Her lawyer says she is absolutely not guilty. She is presumed innocent.",
+   "vis": {"type": "text", "lines": [["HE PLEADED GUILTY.", "red", 110], ["SHE SAYS", "ink", 110], ["NOT GUILTY.", "gold", 120]], "sub": "Allegations, not a verdict"}},
+  {"say": "The full documentary is on Relentless Times.", "hold": 1.2,
+   "vis": {"type": "end", "title": "THE PRICE OF THE PROMISE", "kicker": "FULL DOCUMENTARY", "sub": "Fawn Weaver and the Uncle Nearest case · 10 minutes", "fine": "The charges are allegations. The defendants are presumed innocent unless and until proven guilty."}}
+ ]
+}

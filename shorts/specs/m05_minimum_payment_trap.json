@@ -1,0 +1,134 @@
+{
+ "name": "m05_minimum_payment_trap",
+ "series": "Relentless Money",
+ "music": {
+  "root": 34,
+  "bpm": 98
+ },
+ "say_as": [
+  [
+   "$5,000",
+   "five thousand dollars"
+  ],
+  [
+   "24%",
+   "twenty-four percent"
+  ],
+  [
+   "$8,887",
+   "eight thousand, eight hundred eighty-seven dollars"
+  ],
+  [
+   "$200",
+   "two hundred dollars"
+  ],
+  [
+   "$2,001",
+   "two thousand and one dollars"
+  ],
+  [
+   "19.5",
+   "nineteen and a half"
+  ],
+  [
+   "1%",
+   "one percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "You owe $5,000 on a credit card at 24%. You pay the minimum every month. When are you free?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$5,000",
+      "red",
+      190
+     ],
+     [
+      "AT 24% APR",
+      "ink",
+      120
+     ]
+    ],
+    "sub": "Paying only the minimum"
+   }
+  },
+  {
+   "say": "Say the minimum is the interest plus 1% of the balance. You'd be paying for about 19.5 years.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 19.5,
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " YRS",
+    "kicker": "Time to pay it off",
+    "label": "minimum = interest + 1% of balance",
+    "color": "red"
+   }
+  },
+  {
+   "say": "And you'd hand the bank $8,887 in interest. More than the original debt.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 8887,
+    "kicker": "Interest paid",
+    "label": "on a $5,000 balance",
+    "color": "red",
+    "stamp": "More than you owed"
+   }
+  },
+  {
+   "say": "Now pay a flat $200 a month instead. Gone in three years. About $2,001 in interest.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "Interest paid on $5,000",
+    "items": [
+     [
+      "Minimum payments",
+      8887,
+      "red"
+     ],
+     [
+      "$200 a month",
+      2001,
+      "gold"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The minimum payment is designed to keep you paying. Pay a fixed amount, and pay it on purpose.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THE MINIMUM",
+      "ink",
+      130
+     ],
+     [
+      "IS A TRAP.",
+      "red",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

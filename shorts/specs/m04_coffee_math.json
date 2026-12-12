@@ -1,0 +1,127 @@
+{
+ "name": "m04_coffee_math",
+ "series": "Relentless Money",
+ "music": {
+  "root": 39,
+  "bpm": 90
+ },
+ "say_as": [
+  [
+   "$5",
+   "five dollars"
+  ],
+  [
+   "$150",
+   "one hundred fifty dollars"
+  ],
+  [
+   "$54,000",
+   "fifty-four thousand dollars"
+  ],
+  [
+   "$223,000",
+   "two hundred twenty-three thousand dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Five dollars a day. It feels like nothing. Watch what it turns into.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$5",
+      "gold",
+      220
+     ],
+     [
+      "A DAY",
+      "ink",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "That's about $150 a month. Over thirty years, you'd spend $54,000.",
+   "vis": {
+    "type": "number",
+    "value": 54000,
+    "kicker": "Spent over 30 years",
+    "label": "$150 a month",
+    "color": "ink"
+   }
+  },
+  {
+   "say": "Invest that same $150 a month at an 8% average return, and it grows to about $223,000.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "After 30 years",
+    "items": [
+     [
+      "Invested at 8%",
+      223554,
+      "gold"
+     ],
+     [
+      "Just spent",
+      54000,
+      "steel"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "This isn't about coffee. Enjoy your coffee. It's about knowing what every small, automatic habit really costs.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "IT'S NOT",
+      "ink",
+      130
+     ],
+     [
+      "THE COFFEE.",
+      "ink",
+      130
+     ],
+     [
+      "IT'S THE HABIT.",
+      "gold",
+      110
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Pick one leak. Automate the same amount into an investment. Let thirty years do the rest.",
+   "vis": {
+    "type": "list",
+    "title": "The move",
+    "items": [
+     "Find one small leak",
+     "Automate that amount",
+     "Invest it monthly",
+     "Don't touch it"
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

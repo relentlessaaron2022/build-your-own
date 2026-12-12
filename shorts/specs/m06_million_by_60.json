@@ -1,0 +1,125 @@
+{
+ "name": "m06_million_by_60",
+ "series": "Relentless Money",
+ "music": {
+  "root": 38,
+  "bpm": 94
+ },
+ "say_as": [
+  [
+   "$436",
+   "four hundred thirty-six dollars"
+  ],
+  [
+   "$1,051",
+   "one thousand fifty-one dollars"
+  ],
+  [
+   "$2,890",
+   "two thousand eight hundred ninety dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ],
+  [
+   "$1 million",
+   "one million dollars"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "How much do you need to save each month to have $1 million by 60? It depends on one thing.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1,000,000",
+      "gold",
+      150
+     ],
+     [
+      "BY AGE 60",
+      "ink",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Start at 25, with an 8% average return, and it's about $436 a month.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 436,
+    "kicker": "Start at 25",
+    "label": "per month, 8% a year, to age 60",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Start at 35, and it's about $1,051 a month.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 1051,
+    "kicker": "Start at 35",
+    "label": "per month for the same million",
+    "color": "ink"
+   }
+  },
+  {
+   "say": "Start at 45, and it's $2,890 a month. Same million. Six and a half times the cost.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 2890,
+    "kicker": "Start at 45",
+    "label": "per month for the same million",
+    "color": "red",
+    "stamp": "6.6x the cost"
+   }
+  },
+  {
+   "say": "The one thing is time. Every ten years you wait, the bill more than doubles.",
+   "vis": {
+    "type": "list",
+    "title": "Monthly cost of $1M by 60",
+    "items": [
+     "Age 25 · $436",
+     "Age 35 · $1,051",
+     "Age 45 · $2,890"
+    ]
+   }
+  },
+  {
+   "say": "If you're older, don't panic. Start anyway. Smaller numbers still beat zero.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "STARTED",
+      "ink",
+      140
+     ],
+     [
+      "BEATS PERFECT.",
+      "gold",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

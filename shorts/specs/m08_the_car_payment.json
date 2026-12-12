@@ -1,0 +1,107 @@
+{
+ "name": "m08_the_car_payment",
+ "series": "Relentless Money",
+ "music": {
+  "root": 36,
+  "bpm": 96
+ },
+ "say_as": [
+  [
+   "$600",
+   "six hundred dollars"
+  ],
+  [
+   "$43,200",
+   "forty-three thousand two hundred dollars"
+  ],
+  [
+   "$55,000",
+   "fifty-five thousand dollars"
+  ],
+  [
+   "$350,000",
+   "three hundred fifty thousand dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "A $600 car payment for six years. You know what that really costs?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$600/MONTH",
+      "gold",
+      140
+     ],
+     [
+      "x 72 MONTHS",
+      "ink",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "First, the obvious. Seventy-two payments of $600 is $43,200.",
+   "vis": {
+    "type": "number",
+    "value": 43200,
+    "kicker": "Total payments",
+    "label": "$600 x 72 months",
+    "color": "ink"
+   }
+  },
+  {
+   "say": "Now say you invested that $600 a month instead, at an 8% average return. After six years, about $55,000.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 55215,
+    "kicker": "Invested instead",
+    "label": "after 6 years at 8%",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Leave it alone for 24 more years, adding nothing, and it's about $350,000.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 350130,
+    "kicker": "30 years later",
+    "label": "no new money added after year 6",
+    "color": "gold",
+    "stamp": "Same $600"
+   }
+  },
+  {
+   "say": "You need a car. Buy the car you need, pay it off fast, and keep making the payment, to yourself.",
+   "vis": {
+    "type": "list",
+    "title": "The move",
+    "items": [
+     "Buy what you need",
+     "Pay it off fast",
+     "Keep the payment going",
+     "Pay it to yourself"
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

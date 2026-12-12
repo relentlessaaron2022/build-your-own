@@ -1,0 +1,23 @@
+{
+ "name": "fw01_the_gap",
+ "series": "The Price of the Promise",
+ "music": {"root": 38, "bpm": 92},
+ "say_as": [["$77 million", "seventy-seven million dollars"], ["$25 million", "twenty-five million dollars"],
+            ["$250 million", "two hundred fifty million dollars"], ["2023", "twenty twenty-three"], ["didn't", "did not"]],
+ "scenes": [
+  {"say": "Investors were told $77 million. The company's own records said about $25 million.", "tag": "Alleged",
+   "vis": {"type": "vs", "title": "Uncle Nearest · 2023 sales", "items": [["Told to investors", 77000000, "gold"], ["Internal records", 25000000, "steel"]], "gap": "$52M GAP"}},
+  {"say": "That's not my number. It's in a federal indictment unsealed this month.",
+   "vis": {"type": "doc", "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind-04.png", "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind_bbox.html", "page": 4, "phrase": "(approximately $25 million)", "label": "Federal indictment · p. 4"}},
+  {"say": "When employees asked about the gap, prosecutors say she blamed barrel sales. They say the difference was receivables that didn't exist.", "tag": "Alleged",
+   "vis": {"type": "doc", "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind-05.png", "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind_bbox.html", "page": 5, "phrase": "rather than fabricated receivables, made up the difference.", "label": "Federal indictment · p. 5"}},
+  {"say": "Here's what makes it hurt. The story behind Uncle Nearest is real. Nearest Green taught Jack Daniel to make whiskey.",
+   "vis": {"type": "still", "png": "productions/fawn-weaver-price-of-the-promise/04_images/generated/ledger_name.png", "cx": 0.42, "dim": 0.7, "label": "Illustration", "lines": [["THE STORY", "ink", 130], ["WAS REAL.", "ink", 130], ["THE NUMBERS?", "gold", 110]]}},
+  {"say": "And on that story, the company raised more than $250 million.",
+   "vis": {"type": "number", "value": 250000000, "kicker": "Raised from investors", "label": "2017 to 2024, per the indictment", "color": "gold"}},
+  {"say": "Her lawyer says she is absolutely not guilty. These are allegations, and she is presumed innocent.",
+   "vis": {"type": "quote", "text": "We say absolutely not guilty.", "attr": "Russell Wilson, attorney for Fawn Weaver · via FOX 4", "size": 96}},
+  {"say": "The full story is ten minutes long. Watch it on Relentless Times.", "hold": 1.2,
+   "vis": {"type": "end", "title": "THE PRICE OF THE PROMISE", "kicker": "FULL DOCUMENTARY", "sub": "Fawn Weaver and the Uncle Nearest case · 10 minutes", "fine": "The charges are allegations. The defendants are presumed innocent unless and until proven guilty."}}
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "name": "m07_ten_thousand_left_alone",
+ "series": "Relentless Money",
+ "music": {
+  "root": 40,
+  "bpm": 88
+ },
+ "say_as": [
+  [
+   "$10,000",
+   "ten thousand dollars"
+  ],
+  [
+   "$21,600",
+   "twenty-one thousand six hundred dollars"
+  ],
+  [
+   "$46,600",
+   "forty-six thousand six hundred dollars"
+  ],
+  [
+   "$100,600",
+   "one hundred thousand six hundred dollars"
+  ],
+  [
+   "$217,000",
+   "two hundred seventeen thousand dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Put $10,000 away and never touch it. Here's what happens.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$10,000",
+      "gold",
+      190
+     ],
+     [
+      "DON'T TOUCH IT.",
+      "ink",
+      110
+     ]
+    ]
+   }
+  },
+  {
+   "say": "At 8% a year, after ten years it's about $21,600.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 21589,
+    "kicker": "Year 10",
+    "label": "$10,000 at 8% a year",
+    "color": "ink"
+   }
+  },
+  {
+   "say": "After twenty years, about $46,600.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 46610,
+    "kicker": "Year 20",
+    "label": "same $10,000, nothing added",
+    "color": "ink"
+   }
+  },
+  {
+   "say": "After thirty years, about $100,600. Ten times what you put in.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 100627,
+    "kicker": "Year 30",
+    "label": "ten times the original deposit",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "And after forty years, about $217,000. The last ten years add more than the first thirty combined.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 217245,
+    "kicker": "Year 40",
+    "label": "the last decade adds more than $116,000",
+    "color": "gold",
+    "stamp": "The back half"
+   }
+  },
+  {
+   "say": "That's compounding. It's boring for decades, then it's everything. The hard part is leaving it alone.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "BORING",
+      "ink",
+      150
+     ],
+     [
+      "THEN",
+      "dim",
+      100
+     ],
+     [
+      "EVERYTHING.",
+      "gold",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "name": "m11_the_penny",
+ "series": "Relentless Money",
+ "music": {
+  "root": 41,
+  "bpm": 96
+ },
+ "say_as": [
+  [
+   "$5,368,709.12",
+   "five million, three hundred sixty-eight thousand, seven hundred and nine dollars, and twelve cents"
+  ],
+  [
+   "$5,242.88",
+   "five thousand, two hundred forty-two dollars and eighty-eight cents"
+  ],
+  [
+   "$10.24",
+   "ten dollars and twenty-four cents"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "One penny. Doubled every day for thirty days. Or a million dollars today. Which one do you take?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "1 PENNY",
+      "ink",
+      170
+     ],
+     [
+      "OR $1,000,000?",
+      "gold",
+      110
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Day ten, the penny is worth $10.24. You feel stupid.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 10.24,
+    "kicker": "Day 10",
+    "label": "one penny, doubled daily",
+    "color": "red",
+    "fmt": "money",
+    "dec": 2
+   }
+  },
+  {
+   "say": "Day twenty. $5,242.88. Still nowhere close to a million.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 5242.88,
+    "kicker": "Day 20",
+    "label": "still way behind",
+    "color": "red",
+    "dec": 2
+   }
+  },
+  {
+   "say": "Day thirty. $5,368,709.12. On that single day.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 5368709.12,
+    "kicker": "Day 30",
+    "label": "the penny, doubled 29 times",
+    "color": "gold",
+    "stamp": "Patience paid"
+   }
+  },
+  {
+   "say": "Most of the growth came in the last few days. That's how compounding feels. Boring, boring, boring, then everything.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "BORING.",
+      "dim",
+      130
+     ],
+     [
+      "BORING.",
+      "steel",
+      130
+     ],
+     [
+      "EVERYTHING.",
+      "gold",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

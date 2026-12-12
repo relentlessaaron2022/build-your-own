@@ -1,0 +1,145 @@
+{
+ "name": "fw06_new_years_eve",
+ "series": "The Price of the Promise",
+ "music": {
+  "root": 37,
+  "bpm": 88
+ },
+ "say_as": [
+  [
+   "2023",
+   "twenty twenty-three"
+  ],
+  [
+   "2024",
+   "twenty twenty-four"
+  ],
+  [
+   "2022",
+   "twenty twenty-two"
+  ],
+  [
+   "$100 million",
+   "one hundred million dollars"
+  ],
+  [
+   "December 31",
+   "December thirty-first"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "On New Year's Eve, a document landed on a lender's desk. Prosecutors say it was forged.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "still",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/generated/clock.png",
+    "cx": 0.52,
+    "dim": 0.75,
+    "label": "Illustration",
+    "lines": [
+     [
+      "NEW YEAR'S EVE",
+      "gold",
+      110
+     ],
+     [
+      "2023",
+      "ink",
+      140
+     ]
+    ],
+    "y": 470
+   }
+  },
+  {
+   "say": "Uncle Nearest had borrowed more than $100 million from its biggest lender. The lender wanted an independent review of the books.",
+   "vis": {
+    "type": "number",
+    "value": 100000000,
+    "kicker": "Borrowed from the lender",
+    "label": "more than this by the end of 2023",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "The deadline was December 31. According to the indictment, the company still did not have one.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "DEADLINE:",
+      "dim",
+      100
+     ],
+     [
+      "DEC. 31, 2023",
+      "ink",
+      120
+     ]
+    ],
+    "sub": "Per the indictment"
+   }
+  },
+  {
+   "say": "So the finance chief made one, prosecutors say, at Keith Weaver's direction, bearing the name of an internationally recognized accounting firm.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "doc",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind-06.png",
+    "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind_bbox.html",
+    "page": 6,
+    "phrase": "prepared a forged balance sheet that purported to be from an internationally recognized accounting firm,",
+    "label": "Federal indictment · p. 6"
+   }
+  },
+  {
+   "say": "Weeks later, in January 2024, the company missed another payment, and the lender declared default.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "JANUARY 2024",
+      "gold",
+      100
+     ],
+     [
+      "DEFAULT.",
+      "red",
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The finance chief has pleaded guilty. The Weavers deny the charges and are presumed innocent.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "HE PLEADED GUILTY.",
+      "red",
+      110
+     ],
+     [
+      "THEY DENY IT.",
+      "ink",
+      120
+     ]
+    ],
+    "sub": "Allegations, not a verdict"
+   }
+  },
+  {
+   "say": "The full documentary is on Relentless Times.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "THE PRICE OF THE PROMISE",
+    "kicker": "FULL DOCUMENTARY",
+    "sub": "Fawn Weaver and the Uncle Nearest case · 10 minutes",
+    "fine": "The charges are allegations. The defendants are presumed innocent unless and until proven guilty."
+   }
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "name": "m09_tax_bracket_myth",
+ "series": "Relentless Money",
+ "music": {
+  "root": 39,
+  "bpm": 92
+ },
+ "say_as": [
+  [
+   "$49,000",
+   "forty-nine thousand dollars"
+  ],
+  [
+   "$51,000",
+   "fifty-one thousand dollars"
+  ],
+  [
+   "$50,000",
+   "fifty thousand dollars"
+  ],
+  [
+   "$1,000",
+   "one thousand dollars"
+  ],
+  [
+   "$200",
+   "two hundred dollars"
+  ],
+  [
+   "10%",
+   "ten percent"
+  ],
+  [
+   "20%",
+   "twenty percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Ever turned down a raise because it would put you in a higher tax bracket? That's not how it works.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THE TAX",
+      "ink",
+      150
+     ],
+     [
+      "BRACKET MYTH",
+      "gold",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Picture a simple made-up system. 10% on income up to $50,000. 20% on every dollar above $50,000.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "list",
+    "title": "Made-up example brackets",
+    "items": [
+     "Up to $50,000 \u00b7 10%",
+     "Above $50,000 \u00b7 20%"
+    ]
+   }
+  },
+  {
+   "say": "You get a raise from $49,000 to $51,000. You did not just get taxed 20% on everything.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "Your income",
+    "items": [
+     [
+      "Before the raise",
+      49000,
+      "steel"
+     ],
+     [
+      "After the raise",
+      51000,
+      "gold"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Only the $1,000 above the line is taxed at 20%. That's $200. Everything below it is taxed exactly like before.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 200,
+    "kicker": "Extra tax from the higher bracket",
+    "label": "20% of only the $1,000 above $50,000",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Real brackets work the same way. Each rate only touches the dollars inside its band. On income tax alone, a raise leaves you with more.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "A RAISE",
+      "ink",
+      140
+     ],
+     [
+      "IS A RAISE.",
+      "gold",
+      140
+     ]
+    ],
+    "sub": "Each rate applies only to the dollars inside its band"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

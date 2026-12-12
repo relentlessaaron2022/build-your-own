@@ -1,0 +1,127 @@
+{
+ "name": "m15_free_money_match",
+ "series": "Relentless Money",
+ "music": {
+  "root": 43,
+  "bpm": 98
+ },
+ "say_as": [
+  [
+   "$50,000",
+   "fifty thousand dollars"
+  ],
+  [
+   "$2,500",
+   "twenty-five hundred dollars"
+  ],
+  [
+   "$75,000",
+   "seventy-five thousand dollars"
+  ],
+  [
+   "$310,492",
+   "three hundred ten thousand dollars"
+  ],
+  [
+   "5%",
+   "five percent"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Some people turn down free money every single paycheck. Without knowing it.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "FREE",
+      "gold",
+      200
+     ],
+     [
+      "MONEY.",
+      "ink",
+      170
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Say you earn $50,000 and your job matches up to 5% into your retirement plan. That's $2,500 a year they add.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 2500,
+    "kicker": "Employer match per year",
+    "label": "5% match on a $50,000 salary",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Over thirty years that's $75,000 from your employer. If it grows 8% a year, it becomes about $310,492.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "The match alone, 30 years",
+    "items": [
+     [
+      "Match deposited",
+      75000,
+      "steel"
+     ],
+     [
+      "Grown at 8%",
+      310492,
+      "gold"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Skip the match, and that's the money you leave on the table.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 310492,
+    "kicker": "Left on the table",
+    "label": "if you never claim the match",
+    "color": "red",
+    "stamp": "Don't skip it"
+   }
+  },
+  {
+   "say": "Check your plan's rules. Find out the match. Contribute at least enough to get all of it.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "GET THE",
+      "ink",
+      140
+     ],
+     [
+      "FULL MATCH.",
+      "gold",
+      150
+     ]
+    ],
+    "sub": "Match rules and vesting vary by employer"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

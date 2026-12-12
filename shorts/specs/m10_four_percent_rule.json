@@ -1,0 +1,146 @@
+{
+ "name": "m10_four_percent_rule",
+ "series": "Relentless Money",
+ "music": {
+  "root": 37,
+  "bpm": 90
+ },
+ "say_as": [
+  [
+   "4%",
+   "four percent"
+  ],
+  [
+   "$1 million",
+   "one million dollars"
+  ],
+  [
+   "$40,000",
+   "forty thousand dollars"
+  ],
+  [
+   "$500,000",
+   "five hundred thousand dollars"
+  ],
+  [
+   "$20,000",
+   "twenty thousand dollars"
+  ],
+  [
+   "$2 million",
+   "two million dollars"
+  ],
+  [
+   "$80,000",
+   "eighty thousand dollars"
+  ],
+  [
+   "$60,000",
+   "sixty thousand dollars"
+  ],
+  [
+   "$1.5 million",
+   "one point five million dollars"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "How much money do you need to stop working? There's a rule of thumb for that.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "HOW MUCH",
+      "ink",
+      140
+     ],
+     [
+      "IS ENOUGH?",
+      "gold",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "It's called the 4% rule. The idea: take out about 4% of your savings in the first year, and adjust for inflation after that.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THE",
+      "dim",
+      100
+     ],
+     [
+      "4% RULE",
+      "gold",
+      170
+     ]
+    ],
+    "sub": "A common rule of thumb from retirement research, not a guarantee"
+   }
+  },
+  {
+   "say": "So $1 million supports about $40,000 a year. $500,000 supports about $20,000.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "First-year income at 4%",
+    "items": [
+     [
+      "$1,000,000 saved",
+      40000,
+      "gold"
+     ],
+     [
+      "$500,000 saved",
+      20000,
+      "steel"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Flip it around. Multiply the yearly income you want by 25. Want $60,000 a year? You need about $1.5 million.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 1500000,
+    "dec": 1,
+    "kicker": "$60,000 a year x 25",
+    "label": "rough target to retire on $60K a year",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "It's a starting point, not a promise. Markets, taxes, and how long you live all change the math. But now you have a number.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "NOW YOU",
+      "ink",
+      140
+     ],
+     [
+      "HAVE A NUMBER.",
+      "gold",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

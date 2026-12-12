@@ -1,0 +1,145 @@
+{
+ "name": "fw05_nearest_green",
+ "series": "The Price of the Promise",
+ "music": {
+  "root": 40,
+  "bpm": 76
+ },
+ "say_as": [
+  [
+   "2016",
+   "twenty sixteen"
+  ],
+  [
+   "10,000",
+   "ten thousand"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Jack Daniel learned to make whiskey from an enslaved man. His name was Nearest Green.",
+   "vis": {
+    "type": "still",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/generated/archive.png",
+    "cx": 0.36,
+    "dim": 0.6,
+    "label": "Illustration",
+    "lines": [
+     [
+      "NEAREST GREEN",
+      "gold",
+      130
+     ]
+    ],
+    "y": 420
+   }
+  },
+  {
+   "say": "For more than a century, the official story left him out.",
+   "vis": {
+    "type": "still",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/generated/ledger_blank.png",
+    "cx": 0.42,
+    "dim": 0.4,
+    "label": "Illustration",
+    "lines": [
+     [
+      "LEFT OUT",
+      "ink",
+      140
+     ],
+     [
+      "FOR 100+ YEARS",
+      "gold",
+      100
+     ]
+    ],
+    "y": 560
+   }
+  },
+  {
+   "say": "Then, in June 2016, his story made the front page of the New York Times.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "JUNE 2016",
+      "gold",
+      110
+     ],
+     [
+      "FRONT PAGE.",
+      "ink",
+      140
+     ]
+    ],
+    "sub": "The New York Times, as reported by Imbibe"
+   }
+  },
+  {
+   "say": "A woman named Fawn Weaver read it, went to Lynchburg, Tennessee, and says she gathered more than 10,000 documents and artifacts.",
+   "vis": {
+    "type": "number",
+    "value": 10000,
+    "fmt": "int",
+    "suffix": "+",
+    "kicker": "Her count",
+    "label": "documents and artifacts she says she gathered",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "She put his name on a bottle. Uncle Nearest became one of the most talked-about whiskey brands in the country.",
+   "vis": {
+    "type": "still",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/generated/bottle.png",
+    "dim": 0.9,
+    "label": "Illustration",
+    "lines": [
+     [
+      "UNCLE NEAREST",
+      "ink",
+      104
+     ]
+    ],
+    "y": 290
+   }
+  },
+  {
+   "say": "This month, federal prosecutors charged her with fraud. Not over the history. Over the numbers. She says she is not guilty.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THE HISTORY",
+      "ink",
+      120
+     ],
+     [
+      "IS NOT ON TRIAL.",
+      "ink",
+      110
+     ],
+     [
+      "THE MONEY IS.",
+      "gold",
+      130
+     ]
+    ],
+    "sub": "Allegations · presumed innocent"
+   }
+  },
+  {
+   "say": "The whole story is on Relentless Times.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "THE PRICE OF THE PROMISE",
+    "kicker": "FULL DOCUMENTARY",
+    "sub": "Fawn Weaver and the Uncle Nearest case · 10 minutes",
+    "fine": "The charges are allegations. The defendants are presumed innocent unless and until proven guilty."
+   }
+  }
+ ]
+}

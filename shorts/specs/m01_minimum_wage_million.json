@@ -1,0 +1,125 @@
+{
+ "name": "m01_minimum_wage_million",
+ "series": "Relentless Money",
+ "music": {
+  "root": 38,
+  "bpm": 96
+ },
+ "say_as": [
+  [
+   "$7.25",
+   "seven twenty-five"
+  ],
+  [
+   "$1,000,000",
+   "one million dollars"
+  ],
+  [
+   "137,931",
+   "one hundred thirty-seven thousand, nine hundred thirty-one"
+  ],
+  [
+   "2,080",
+   "two thousand eighty"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "At $7.25 an hour, how long does it take to earn a million dollars?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$7.25/HR",
+      "gold",
+      150
+     ],
+     [
+      "TO $1,000,000",
+      "ink",
+      120
+     ]
+    ],
+    "sub": "Federal minimum wage"
+   }
+  },
+  {
+   "say": "Do the math. One million divided by seven twenty-five is 137,931 hours.",
+   "vis": {
+    "type": "number",
+    "value": 137931,
+    "fmt": "int",
+    "kicker": "Hours of work",
+    "label": "$1,000,000 ÷ $7.25",
+    "color": "ink"
+   }
+  },
+  {
+   "say": "A full-time year is about 2,080 hours. That's 66 years of work.",
+   "vis": {
+    "type": "number",
+    "value": 66.3,
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " YRS",
+    "kicker": "Full-time years",
+    "label": "at 2,080 hours a year",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "And that's before taxes, before rent, before a single dollar spent.",
+   "vis": {
+    "type": "list",
+    "title": "Before",
+    "items": [
+     "Taxes",
+     "Rent",
+     "Food",
+     "Anything at all"
+    ]
+   }
+  },
+  {
+   "say": "Start at eighteen, and you finish at eighty-four. The lesson is not work harder. Hourly pay alone will not get you there.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "START AT 18",
+      "ink",
+      120
+     ],
+     [
+      "FINISH AT 84",
+      "red",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Ownership, skills that pay more per hour, and money that works while you sleep. That's the game.",
+   "vis": {
+    "type": "list",
+    "title": "What actually moves it",
+    "items": [
+     "Skills that raise your rate",
+     "Something you own",
+     "Money that compounds"
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for the next one.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

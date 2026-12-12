@@ -1,0 +1,131 @@
+{
+ "name": "m14_the_one_percent_fee",
+ "series": "Relentless Money",
+ "music": {
+  "root": 40,
+  "bpm": 92
+ },
+ "say_as": [
+  [
+   "$100,000",
+   "one hundred thousand dollars"
+  ],
+  [
+   "$761,226",
+   "seven hundred sixty-one thousand dollars"
+  ],
+  [
+   "$574,349",
+   "five hundred seventy-four thousand dollars"
+  ],
+  [
+   "$186,876",
+   "one hundred eighty-six thousand dollars"
+  ],
+  [
+   "1%",
+   "one percent"
+  ],
+  [
+   "7%",
+   "seven percent"
+  ],
+  [
+   "6%",
+   "six percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "One percent sounds like nothing. Over thirty years, it can cost you $186,876.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "1%",
+      "gold",
+      240
+     ],
+     [
+      "SOUNDS SMALL.",
+      "ink",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Put $100,000 away. Assume it grows 7% a year for thirty years. You end with $761,226.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 761226,
+    "kicker": "No fee",
+    "label": "$100,000 at 7% for 30 years",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Now pay a 1% yearly fee. Your return drops to 6%. You end with $574,349.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 574349,
+    "kicker": "With a 1% fee",
+    "label": "same money, 6% net",
+    "color": "red"
+   }
+  },
+  {
+   "say": "The fee took $186,876. Nearly twice what you put in.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "After 30 years",
+    "items": [
+     [
+      "No fee",
+      761226,
+      "gold"
+     ],
+     [
+      "1% fee",
+      574349,
+      "red"
+     ]
+    ],
+    "gap": "$186,876 GONE"
+   }
+  },
+  {
+   "say": "Before you invest, ask one question. What does this cost me every year?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "ASK WHAT",
+      "ink",
+      140
+     ],
+     [
+      "IT COSTS.",
+      "gold",
+      160
+     ]
+    ],
+    "sub": "Fees compound too, just in the wrong direction"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

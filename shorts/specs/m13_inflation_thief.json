@@ -1,0 +1,119 @@
+{
+ "name": "m13_inflation_thief",
+ "series": "Relentless Money",
+ "music": {
+  "root": 36,
+  "bpm": 84
+ },
+ "say_as": [
+  [
+   "$100",
+   "one hundred dollars"
+  ],
+  [
+   "$41.20",
+   "forty-one dollars and twenty cents"
+  ],
+  [
+   "3%",
+   "three percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "There's a thief in your savings account. It never breaks in. It just waits.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THE QUIET",
+      "ink",
+      140
+     ],
+     [
+      "THIEF",
+      "red",
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Say prices rise 3% a year. That's a modest assumption.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 3,
+    "kicker": "Assumed yearly inflation",
+    "color": "steel",
+    "fmt": "pct"
+   }
+  },
+  {
+   "say": "After thirty years, $100 in cash buys what about $41.20 buys today.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 41.2,
+    "kicker": "What $100 buys in 30 years",
+    "label": "at 3% inflation, in today's money",
+    "color": "red",
+    "fmt": "money",
+    "dec": 2
+   }
+  },
+  {
+   "say": "You didn't spend it. You didn't lose it. It shrank while you held it.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "YOU DIDN'T",
+      "ink",
+      130
+     ],
+     [
+      "SPEND IT.",
+      "ink",
+      130
+     ],
+     [
+      "IT SHRANK.",
+      "red",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Cash is for safety and short-term needs. Long-term money has to grow faster than prices, or it's slowly leaving.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "CASH IS",
+      "ink",
+      140
+     ],
+     [
+      "FOR SAFETY.",
+      "gold",
+      140
+     ]
+    ],
+    "sub": "Long-term money needs to outgrow inflation"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

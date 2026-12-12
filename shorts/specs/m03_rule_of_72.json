@@ -1,0 +1,128 @@
+{
+ "name": "m03_rule_of_72",
+ "series": "Relentless Money",
+ "music": {
+  "root": 41,
+  "bpm": 100
+ },
+ "say_as": [
+  [
+   "72",
+   "seventy-two"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ],
+  [
+   "12%",
+   "twelve percent"
+  ],
+  [
+   "24%",
+   "twenty-four percent"
+  ],
+  [
+   "3%",
+   "three percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "There's a trick that tells you how fast your money doubles. It takes two seconds.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THE RULE",
+      "ink",
+      140
+     ],
+     [
+      "OF 72",
+      "gold",
+      190
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Divide 72 by your yearly return. At 8%, your money doubles in about nine years.",
+   "vis": {
+    "type": "number",
+    "value": 9,
+    "fmt": "int",
+    "suffix": " YRS",
+    "kicker": "72 ÷ 8",
+    "label": "to double your money at 8% a year",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "At 12%, about six years.",
+   "vis": {
+    "type": "number",
+    "value": 6,
+    "fmt": "int",
+    "suffix": " YRS",
+    "kicker": "72 ÷ 12",
+    "label": "to double at 12% a year",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Now flip it. A credit card at 24% doubles what you owe in about three years.",
+   "vis": {
+    "type": "number",
+    "value": 3,
+    "fmt": "int",
+    "suffix": " YRS",
+    "kicker": "72 ÷ 24",
+    "label": "for unpaid card debt to double at 24%",
+    "color": "red",
+    "stamp": "Against you"
+   }
+  },
+  {
+   "say": "And 3% inflation cuts what your cash can buy in half in about twenty-four years.",
+   "vis": {
+    "type": "number",
+    "value": 24,
+    "fmt": "int",
+    "suffix": " YRS",
+    "kicker": "72 ÷ 3",
+    "label": "for cash to lose half its buying power at 3% inflation",
+    "color": "steel"
+   }
+  },
+  {
+   "say": "Same math, both directions. The only question is which side of it you're on.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "WHICH SIDE",
+      "ink",
+      130
+     ],
+     [
+      "ARE YOU ON?",
+      "gold",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

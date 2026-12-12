@@ -1,0 +1,129 @@
+{
+ "name": "fw03_twenty_million",
+ "series": "The Price of the Promise",
+ "music": {
+  "root": 33,
+  "bpm": 100
+ },
+ "say_as": [
+  [
+   "$20 million",
+   "twenty million dollars"
+  ],
+  [
+   "$7.5 million",
+   "seven and a half million dollars"
+  ],
+  [
+   "$10 million",
+   "ten million dollars"
+  ],
+  [
+   "January 30, 2025",
+   "January thirtieth, twenty twenty-five"
+  ],
+  [
+   "2025",
+   "twenty twenty-five"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "An investor wired $20 million. Prosecutors say it was gone almost as soon as it landed.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "number",
+    "value": 20000000,
+    "kicker": "February 2025",
+    "label": "wired by one investor for convertible notes",
+    "color": "gold",
+    "stamp": "Moved"
+   }
+  },
+  {
+   "say": "The pitch, according to the indictment: the money was needed to buy glass from Mexican suppliers, before tariffs hit.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "doc",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind-08.png",
+    "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind_bbox.html",
+    "page": 8,
+    "phrase": "glass from Mexican suppliers ahead",
+    "label": "Federal indictment · p. 8"
+   }
+  },
+  {
+   "say": "On January 30, 2025, the Weavers opened a new company bank account and cut off their own finance executive.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "list",
+    "title": "January 30, 2025",
+    "items": [
+     "New 'Uncle Nearest, Inc.' account",
+     "Finance SVP cut off",
+     "$20 million wired in",
+     "Nearly all of it moved out"
+    ]
+   }
+  },
+  {
+   "say": "Nearly all of the twenty million went to Grant Sidney, their personal holding company.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "doc",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind-09.png",
+    "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ind_bbox.html",
+    "page": 9,
+    "phrase": "nearly all of which was then transferred",
+    "label": "Federal indictment · p. 9"
+   }
+  },
+  {
+   "say": "Weeks later, they offered the lender $7.5 million, plus $10 million every sixty days, and said the money was their own.",
+   "tag": "Alleged",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$7.5M NOW",
+      "gold",
+      130
+     ],
+     [
+      "+ $10M",
+      "gold",
+      120
+     ],
+     [
+      "EVERY 60 DAYS",
+      "ink",
+      100
+     ]
+    ],
+    "sub": "\"Their own funds,\" the lender was told, per the indictment"
+   }
+  },
+  {
+   "say": "In court, she said she moved the money so the lender would not snatch it, and to keep the company running. She is presumed innocent.",
+   "vis": {
+    "type": "doc",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ord-28.png",
+    "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ord_bbox.html",
+    "page": 28,
+    "phrase": "she did not want the funds to be “snatched” by Farm Credit",
+    "label": "Court order · E.D. Tenn. · May 26, 2026"
+   }
+  },
+  {
+   "say": "The full documentary is on Relentless Times.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "THE PRICE OF THE PROMISE",
+    "kicker": "FULL DOCUMENTARY",
+    "sub": "Fawn Weaver and the Uncle Nearest case · 10 minutes",
+    "fine": "The charges are allegations. The defendants are presumed innocent unless and until proven guilty."
+   }
+  }
+ ]
+}

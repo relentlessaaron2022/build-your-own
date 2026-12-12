@@ -1,0 +1,137 @@
+{
+ "name": "m12_15_vs_30_mortgage",
+ "series": "Relentless Money",
+ "music": {
+  "root": 38,
+  "bpm": 90
+ },
+ "say_as": [
+  [
+   "$300,000",
+   "three hundred thousand dollars"
+  ],
+  [
+   "$1,996",
+   "one thousand nine hundred ninety-six dollars"
+  ],
+  [
+   "$2,696",
+   "two thousand six hundred ninety-six dollars"
+  ],
+  [
+   "$418,527",
+   "four hundred eighteen thousand dollars"
+  ],
+  [
+   "$185,367",
+   "one hundred eighty-five thousand dollars"
+  ],
+  [
+   "$233,160",
+   "two hundred thirty-three thousand dollars"
+  ],
+  [
+   "7%",
+   "seven percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Same house. Same rate. One choice costs you an extra $233,160.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "SAME HOUSE.",
+      "ink",
+      130
+     ],
+     [
+      "$233,160",
+      "red",
+      170
+     ],
+     [
+      "DIFFERENCE",
+      "ink",
+      100
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Borrow $300,000 at 7%. Thirty years, the payment is about $1,996 a month.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 1996,
+    "kicker": "30-year payment",
+    "label": "per month, $300,000 at 7%",
+    "color": "steel"
+   }
+  },
+  {
+   "say": "Over thirty years, you pay $418,527 in interest. More than the house.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 418527,
+    "kicker": "Interest over 30 years",
+    "label": "on a $300,000 loan",
+    "color": "red",
+    "stamp": "More than the house"
+   }
+  },
+  {
+   "say": "Fifteen years, the payment rises to about $2,696. But interest drops to $185,367.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "Total interest paid",
+    "items": [
+     [
+      "30-year loan",
+      418527,
+      "red"
+     ],
+     [
+      "15-year loan",
+      185367,
+      "gold"
+     ]
+    ],
+    "gap": "$233,160 SAVED"
+   }
+  },
+  {
+   "say": "Seven hundred more a month buys back fifteen years of your life. Run your own numbers before you sign.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "RUN THE",
+      "ink",
+      140
+     ],
+     [
+      "NUMBERS.",
+      "gold",
+      160
+     ]
+    ],
+    "sub": "Payments exclude taxes and insurance"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

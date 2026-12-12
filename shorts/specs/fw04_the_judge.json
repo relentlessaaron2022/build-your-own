@@ -1,0 +1,124 @@
+{
+ "name": "fw04_the_judge",
+ "series": "The Price of the Promise",
+ "music": {
+  "root": 35,
+  "bpm": 84
+ },
+ "say_as": [
+  [
+   "2026",
+   "twenty twenty-six"
+  ],
+  [
+   "May 26",
+   "May twenty-sixth"
+  ],
+  [
+   "$20 million",
+   "twenty million dollars"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "A federal judge wrote this about her testimony. Read it slowly.",
+   "vis": {
+    "type": "quote",
+    "text": "guided by the story she believes best serves her personal interests, irrespective of its relation to the truth.",
+    "attr": "Judge Charles E. Atchley Jr. · E.D. Tenn. · May 26, 2026",
+    "size": 76
+   }
+  },
+  {
+   "say": "That's from a civil case. Her company's biggest lender sued, and the court put Uncle Nearest in receivership.",
+   "vis": {
+    "type": "doc",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ord-24.png",
+    "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ord_bbox.html",
+    "page": 24,
+    "phrase": "guided by the story she believes best serves her personal interests, irrespective of its relation to the truth.",
+    "label": "Court order · May 26, 2026"
+   }
+  },
+  {
+   "say": "The question was $20 million an investor had wired in. Where did it go, and why?",
+   "vis": {
+    "type": "number",
+    "value": 20000000,
+    "kicker": "The money in question",
+    "label": "moved to Grant Sidney, the Weavers' holding company",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Her answer, under oath: she did not want the lender to snatch it, and the company needed to keep operating.",
+   "tag": "Her account",
+   "vis": {
+    "type": "doc",
+    "png": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ord-28.png",
+    "bbox": "productions/fawn-weaver-price-of-the-promise/04_images/documents/ord_bbox.html",
+    "page": 28,
+    "phrase": "she did not want the funds to be “snatched” by Farm Credit",
+    "label": "Court order · citing her testimony"
+   }
+  },
+  {
+   "say": "The judge was not persuaded. The court expanded the receivership to take in her holding company.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "NOT",
+      "ink",
+      150
+     ],
+     [
+      "PERSUADED.",
+      "red",
+      150
+     ]
+    ],
+    "sub": "Receivership expanded to Grant Sidney"
+   }
+  },
+  {
+   "say": "Now there is a federal criminal case. She says she is absolutely not guilty, and she is presumed innocent.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "CIVIL CASE:",
+      "dim",
+      90
+     ],
+     [
+      "LOST CONTROL.",
+      "ink",
+      110
+     ],
+     [
+      "CRIMINAL CASE:",
+      "dim",
+      90
+     ],
+     [
+      "PENDING.",
+      "gold",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Watch the full documentary on Relentless Times.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "THE PRICE OF THE PROMISE",
+    "kicker": "FULL DOCUMENTARY",
+    "sub": "Fawn Weaver and the Uncle Nearest case · 10 minutes",
+    "fine": "The charges are allegations. The defendants are presumed innocent unless and until proven guilty."
+   }
+  }
+ ]
+}

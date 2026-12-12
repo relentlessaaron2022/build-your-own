@@ -1,0 +1,158 @@
+{
+ "name": "m02_start_at_20_vs_30",
+ "series": "Relentless Money",
+ "music": {
+  "root": 36,
+  "bpm": 92
+ },
+ "say_as": [
+  [
+   "$200",
+   "two hundred dollars"
+  ],
+  [
+   "$1.05 million",
+   "one point oh five million dollars"
+  ],
+  [
+   "$459,000",
+   "four hundred fifty-nine thousand dollars"
+  ],
+  [
+   "$108,000",
+   "one hundred eight thousand dollars"
+  ],
+  [
+   "$84,000",
+   "eighty-four thousand dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Two people invest $200 a month. One starts at 20. One starts at 30. The gap at 65 is wild.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$200 A MONTH",
+      "gold",
+      130
+     ],
+     [
+      "AGE 20 vs 30",
+      "ink",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Assume an 8% average yearly return. The one who starts at 20 ends up with about $1.05 million.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 1054908,
+    "dec": 2,
+    "kicker": "Started at 20",
+    "label": "$200 a month to age 65 at 8%",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "The one who starts at 30 ends up with about $459,000.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "At age 65",
+    "items": [
+     [
+      "Started at 20",
+      1054908,
+      "gold"
+     ],
+     [
+      "Started at 30",
+      458776,
+      "steel"
+     ]
+    ],
+    "gap": "-$596K"
+   }
+  },
+  {
+   "say": "Here's the part that hurts. The early starter only put in $108,000. The late starter put in $84,000.",
+   "vis": {
+    "type": "vs",
+    "title": "What they actually put in",
+    "items": [
+     [
+      "Started at 20",
+      108000,
+      "gold"
+     ],
+     [
+      "Started at 30",
+      84000,
+      "steel"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Ten extra years cost the late starter almost six hundred thousand dollars. Time does the heavy lifting, not the deposit.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "TIME",
+      "gold",
+      170
+     ],
+     [
+      "IS THE",
+      "ink",
+      110
+     ],
+     [
+      "MULTIPLIER.",
+      "ink",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The best day to start was ten years ago. The second best day is today.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "START",
+      "ink",
+      150
+     ],
+     [
+      "TODAY.",
+      "gold",
+      170
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}
