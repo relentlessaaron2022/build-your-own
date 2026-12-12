@@ -25,6 +25,10 @@ Accessed 2026-12-12. Tier 1 is a primary record. Tier 2 is established news repo
 - TheGrio, 2026-02-28, $20M accusation https://thegrio.com/2026/02/28/uncle-nearest-20-million-accusation-receivership/
 - VinePair, Weavers sue former CFO https://vinepair.com/booze-news/uncle-nearest-founders-sue-former-cfo
 - Distillery Trail, Farm Credit $100M suit https://www.distillerytrail.com/blog/farm-credit-mid-america-files-100m-suit-against-nearest-green-distillery-requests-receivership/
+- Imbibe, Clay Risen on the 2016 NYT Nearest Green story https://imbibemagazine.com/clay-risen-on-working-whiskey-beat/
+- BlackPast, Nathan "Nearest" Green https://blackpast.org/aah/green-nathan-nearest-c-1820
+- Bloomberg, 2023-08-02, honoring Nearest Green https://www.bloomberg.com/news/articles/2023-08-02/uncle-nearest-whiskey-honors-man-who-taught-jack-daniel-how-to-distill
+- Distillery Trail, Nearest Green Distillery opening https://www.distillerytrail.com/blog/a-day-on-the-trail-nearest-green-distillery-grand-opening-a-story-of-love-honor-respect/
 
 ## Tier 3: leads and the defense's own words
 - Pocket Watching with JT (the transcript) https://www.youtube.com/watch?v=Tsosj5EdvPQ
