@@ -1,0 +1,122 @@
+{
+ "name": "m26_nine_dollars_a_day",
+ "series": "Relentless Money",
+ "music": {
+  "root": 43,
+  "bpm": 98
+ },
+ "say_as": [
+  [
+   "$9.42",
+   "nine dollars and forty-two cents"
+  ],
+  [
+   "$286",
+   "two hundred eighty-six dollars"
+  ],
+  [
+   "$1,000,000",
+   "one million dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "How much a day does it take to become a millionaire? Less than lunch.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1,000,000",
+      "gold",
+      150
+     ],
+     [
+      "PER DAY?",
+      "ink",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Start at 25. Invest about $286 a month until 65, at an assumed 8%.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 286,
+    "kicker": "Per month",
+    "label": "from age 25 to 65 at 8%",
+    "color": "steel"
+   }
+  },
+  {
+   "say": "That's about $9.42 a day.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 9.42,
+    "kicker": "Per day",
+    "label": "to reach $1,000,000 by 65",
+    "color": "gold",
+    "dec": 2,
+    "stamp": "Less than lunch"
+   }
+  },
+  {
+   "say": "The secret isn't the amount. It's the forty years.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "NOT THE",
+      "ink",
+      140
+     ],
+     [
+      "AMOUNT.",
+      "ink",
+      140
+     ],
+     [
+      "THE TIME.",
+      "gold",
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Start with whatever you have. Time does the heavy lifting.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "START",
+      "ink",
+      170
+     ],
+     [
+      "TODAY.",
+      "gold",
+      180
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

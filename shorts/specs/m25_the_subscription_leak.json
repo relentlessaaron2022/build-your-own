@@ -1,0 +1,114 @@
+{
+ "name": "m25_the_subscription_leak",
+ "series": "Relentless Money",
+ "music": {
+  "root": 36,
+  "bpm": 86
+ },
+ "say_as": [
+  [
+   "$50",
+   "fifty dollars"
+  ],
+  [
+   "$6,000",
+   "six thousand dollars"
+  ],
+  [
+   "$9,147",
+   "nine thousand one hundred forty-seven dollars"
+  ],
+  [
+   "$74,518",
+   "seventy-four thousand dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Fifty dollars a month in subscriptions you forgot you had. Here's the real price.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$50",
+      "red",
+      240
+     ],
+     [
+      "A MONTH.",
+      "ink",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Over ten years, that's $6,000 straight out of your account.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 6000,
+    "kicker": "Ten years of subscriptions",
+    "label": "$50 a month",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Invested at an assumed 8% instead, it would be about $9,147.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 9147,
+    "kicker": "If invested instead",
+    "label": "ten years at 8%",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Give it thirty years, and that forgotten $50 becomes about $74,518.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 74518,
+    "kicker": "Thirty years invested",
+    "label": "same $50 a month",
+    "color": "gold",
+    "stamp": "From forgotten apps"
+   }
+  },
+  {
+   "say": "Open your statement tonight. Cancel what you don't use.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "CHECK YOUR",
+      "ink",
+      140
+     ],
+     [
+      "STATEMENT.",
+      "gold",
+      160
+     ]
+    ],
+    "sub": "Cancel what you don't use"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

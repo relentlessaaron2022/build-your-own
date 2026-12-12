@@ -1,0 +1,128 @@
+{
+ "name": "m23_the_raise_rule",
+ "series": "Relentless Money",
+ "music": {
+  "root": 42,
+  "bpm": 94
+ },
+ "say_as": [
+  [
+   "$10,000",
+   "ten thousand dollars"
+  ],
+  [
+   "$5,000",
+   "five thousand dollars"
+  ],
+  [
+   "$100,000",
+   "one hundred thousand dollars"
+  ],
+  [
+   "$245,425",
+   "two hundred forty-five thousand dollars"
+  ],
+  [
+   "8%",
+   "eight percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "You got a $10,000 raise. Most people spend all of it. Try this instead.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "+$10,000",
+      "gold",
+      190
+     ],
+     [
+      "RAISE.",
+      "ink",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Spend half. Enjoy it. Invest the other $5,000 a year.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 5000,
+    "kicker": "Invest half the raise",
+    "label": "per year, the other half is yours to spend",
+    "color": "steel"
+   }
+  },
+  {
+   "say": "Over twenty years you put in $100,000. At an assumed 8%, it grows to about $245,425.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "vs",
+    "title": "Half a raise, 20 years",
+    "items": [
+     [
+      "You put in",
+      100000,
+      "steel"
+     ],
+     [
+      "It grew to",
+      245425,
+      "gold"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "And you still lived better. You just didn't let the raise disappear.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "LIVE BETTER.",
+      "ink",
+      130
+     ],
+     [
+      "BUILD MORE.",
+      "gold",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Next raise, split it. Half for now, half for later.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "SPLIT",
+      "gold",
+      180
+     ],
+     [
+      "THE RAISE.",
+      "ink",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}
