@@ -1,0 +1,6 @@
+# rendered intermediates: rebuild with 05_animation/beats.py and bl_scenes.py
+05_animation/clips/
+05_animation/*_log*.txt
+05_animation/bl_log.txt
+04_images/generated/preview_*.png
+09_exports/*_master.mp4

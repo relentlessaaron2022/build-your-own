@@ -3,7 +3,7 @@ python3 beats.py [beat numbers...]  -> renders 05_animation/clips/bNNN.mp4 (all 
 import csv, os, sys
 from concurrent.futures import ProcessPoolExecutor
 import rt
-from rt import W, H, Title, Chapter, Quote, Kinetic, Counter, Bars, Doc, DocIndex, Flow, Timeline, Tiles, Route, Message, Columns, Calendar, Pie, Quarters, EndCard
+from rt import W, H, Title, Chapter, Quote, Kinetic, Counter, Bars, Doc, DocIndex, Flow, Timeline, Tiles, Route, Message, Columns, Calendar, Pie, Quarters, EndCard, Still
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 DOCS = os.path.join(ROOT, '04_images', 'documents')
@@ -108,6 +108,32 @@ S = {
                           'CBS News Texas · FOX 4 · Moore County Observer · TheGrio · CFO.com',
                           'The New York Times (June 25, 2016), as reported by Imbibe'])),
 }
+
+# ---------- illustration beats (Blender stills from bl_scenes.py, each tagged ILLUSTRATION) ----------
+GEN = os.path.join(ROOT, '04_images', 'generated')
+def g(n): return os.path.join(GEN, n + '.png')
+IL = 'Illustration'
+S.update({
+ 2: (Still, dict(keys=[(0, g('airport'))], z=(1.0, 1.09), pan=(.02, 0)), IL),
+ 3: (Still, dict(keys=[(0, g('board_on')), (2.0, g('board_off')), (2.12, g('board_on')), (2.3, g('board_off')), (2.62, g('board_on')), (2.74, g('board_off'))], xf=.04, z=(1.04, 1.08)), IL),
+ 5: (Still, dict(keys=[(0, g('courthouse_night'))], z=(1.0, 1.06), pan=(-.02, 0)), IL),
+ 12: (Still, dict(keys=[(0, g('hills'))], z=(1.02, 1.08), pan=(.04, 0)), IL),
+ 13: (Still, dict(keys=[(0, g('town'))], z=(1.0, 1.07), pan=(.03, 0)), IL),
+ 14: (Still, dict(keys=[(0, g('archive'))], z=(1.0, 1.1)), IL),
+ 17: (Still, dict(keys=[(0, g('bottle'))], z=(1.0, 1.12)), IL),
+ 18: (Still, dict(keys=[(0, g('ledger_blank')), (2.8, g('ledger_name'))], xf=1.4, z=(1.0, 1.08)), IL),
+ 23: (Still, dict(keys=[(0, g('stage_crowd'))], z=(1.0, 1.08)), IL),
+ 24: (Still, dict(keys=[(0, g('rickhouse'))], z=(1.0, 1.12)), IL),
+ 45: (Still, dict(keys=[(0, g('tags'))], z=(1.02, 1.06), pan=(.06, 0)), IL),
+ 48: (Still, dict(keys=[(0, g('conference'))], z=(1.0, 1.08)), IL),
+ 50: (Still, dict(keys=[(0, g('clock'))], z=(1.0, 1.1), pan=(0, -.02)), IL),
+ 63: (Still, dict(keys=[(0, g('bottles'))], z=(1.02, 1.06), pan=(.05, 0)), IL),
+ 72: (Still, dict(keys=[(0, g('courthouse_day'))], z=(1.0, 1.06), pan=(.02, 0)), IL),
+ 78: (Still, dict(keys=[(0, g('door'))], z=(1.0, 1.07)), IL),
+ 90: (Still, dict(keys=[(0, g('rickhouse_gold'))], z=(1.0, 1.1)), IL),
+ 95: (Still, dict(keys=[(0, g('stage_4')), (2.2, g('stage_2')), (4.4, g('stage_0'))], xf=.5, z=(1.0, 1.05)), IL),
+ 96: (Still, dict(keys=[(0, g('scales'))], z=(1.0, 1.05)), IL),
+})
 
 def rows():
     return {int(r['beat']): r for r in csv.DictReader(open(os.path.join(ROOT, '03_storyboard', 'storyboard.csv')))}

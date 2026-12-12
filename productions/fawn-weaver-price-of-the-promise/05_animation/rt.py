@@ -60,6 +60,7 @@ def T(d, xy, s, font, fill=INK, a=1.0, anchor='la', spacing=10, track=0, align='
         d.multiline_text(xy, s, font=font, fill=col, anchor=anchor, spacing=spacing, align=align)
 
 def wrap(d, s, font, width):
+    if '\n' in s: return [ln for para in s.split('\n') for ln in wrap(d, para, font, width)]
     out, line = [], ''
     for w in s.split(' '):
         tst = (line + ' ' + w).strip()
@@ -466,6 +467,29 @@ class EndCard(Tpl):
         T(d, (W / 2, 610), '\n'.join(self.sources), F('med', 24), DIM, seg(t, .9, 1.6), anchor='ma', align='center', spacing=12)
         T(d, (W / 2, H - 130), 'The charges are allegations. The defendants are presumed innocent unless and until proven guilty.', F('med', 24), INK, seg(t, 1.2, 1.8), anchor='mm')
         return Image.alpha_composite(img, L)
+
+class Still(Tpl):
+    """Illustration still(s) with a slow push. keys: [(t, png)] — each new png crossfades in over xf seconds.
+    z: (start, end) zoom; pan: (dx, dy) drift as a fraction of the frame; grade: darken factor."""
+    def setup(self, keys, z=(1.0, 1.07), pan=(0, 0), xf=.6, grade=1.0):
+        self.keys, self.z, self.pan, self.xf, self.grade = keys, z, pan, xf, grade
+        self.ims = {}
+        for _, p in keys:
+            if p not in self.ims: self.ims[p] = Image.open(p).convert('RGB')
+    def _view(self, im, t):
+        u = ease(t / max(self.dur + .5, 1e-6)); z = lerp(self.z[0], self.z[1], u)
+        sw, sh = im.size; s = (sw / z) / W
+        cx = sw / 2 + self.pan[0] * sw * (u - .5); cy = sh / 2 + self.pan[1] * sh * (u - .5)
+        return im.transform((W, H), Image.AFFINE, (s, 0, cx - W * s / 2, 0, s, cy - H * s / 2), Image.BICUBIC)
+    def draw(self, t):
+        cur = None
+        for i, (tk, p) in enumerate(self.keys):
+            if t < tk: break
+            fr = self._view(self.ims[p], t)
+            a = 1.0 if (cur is None or self.xf <= 0) else clamp((t - tk) / self.xf)
+            cur = fr if cur is None else Image.blend(cur, fr, a)
+        if self.grade != 1.0: cur = Image.eval(cur, lambda v: int(v * self.grade))
+        return cur.convert('RGBA')
 
 def render(tpl, out, extra=0.5):
     n = int(round((tpl.dur + extra) * FPS))
