@@ -19,9 +19,10 @@ Nothing here has been published. Every upload waits for your approval.
 2. m12 15 vs 30 mortgage: "$233,160 difference" in the first second.
 3. fw01 The Gap: "$77M vs $25M", the strongest documentary hook.
 4. m09 Tax bracket myth: corrects a belief people hold. Comment bait.
-5. m02 Start at 20 vs 30.
-6. fw05 Nearest Green: history people share.
-7. Everything else, in any order.
+5. s01 Million vs billion: pure curiosity, made to share.
+6. m02 Start at 20 vs 30.
+7. fw05 Nearest Green: history people share.
+8. Everything else, in any order.
 
 ## Titles and captions
 
@@ -59,6 +60,10 @@ Nothing here has been published. Every upload waits for your approval.
 | m24_ten_vs_twenty_percent | Saving 10% vs 20% of your pay | $621K vs $1.24M. Same salary. #saving #investing |
 | m25_the_subscription_leak | The $50 a month you forgot about | $74,518 over 30 years. #budgeting #subscriptions |
 | m26_nine_dollars_a_day | $9.42 a day to become a millionaire | Less than lunch, plus forty years. #millionaire #investing |
+| s01_million_vs_billion | A million seconds vs a billion seconds | 11.6 days vs 31.7 years. #mindblown #numbers |
+| s02_a_thousand_a_day | $1,000 a day since the year 1 | Still not a billionaire. #money #wealth |
+| s03_counting_to_a_billion | Could you count to a billion? | 31.7 years, nonstop. #facts #numbers |
+| s04_stack_of_hundreds | $1 billion in $100 bills, stacked | Taller than any building on Earth. #money #scale |
 
 ## Pinned-comment prompts (for engagement)
 
