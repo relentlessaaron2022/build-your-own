@@ -4,7 +4,8 @@ import csv, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 name = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else 'rough_cut_v1'
 audio = sys.argv[sys.argv.index('--audio') + 1] if '--audio' in sys.argv else None
-rows = list(csv.DictReader(open(os.path.join(ROOT, '03_storyboard', 'storyboard.csv'))))
+SB = 'storyboard_timed.csv' if os.path.exists(os.path.join(ROOT, '03_storyboard', 'storyboard_timed.csv')) else 'storyboard.csv'
+rows = list(csv.DictReader(open(os.path.join(ROOT, '03_storyboard', SB))))
 lst = os.path.join(HERE, 'clips', 'concat.txt'); missing = []
 with open(lst, 'w') as f:
     for r in rows:

@@ -87,12 +87,13 @@ def finish(img, t, chapter=None, tag=None, ga=0.045, fade_in=0.35, fade_out=0.0,
     return out
 
 class Tpl:
-    chapter = None; tag = None; fade_out = 0.0
+    chapter = None; tag = None; fade_out = 0.0; speedup = True
     def __init__(self, dur, chapter=None, tag=None, **kw):
         self.dur, self.chapter, self.tag, self.kw = dur, chapter, tag, kw; self.setup(**kw)
     def setup(self, **kw): pass
     def frame(self, t):
-        img = self.draw(t)
+        k = max(1.0, 3.0 / max(self.dur, .5)) if self.speedup else 1.0   # short beats: play the build faster so every reveal lands
+        img = self.draw(t * k)
         return finish(img, t, self.chapter, self.tag, fade_out=self.fade_out, dur=self.dur)
 
 # ---------- templates ----------
@@ -469,9 +470,11 @@ class EndCard(Tpl):
         return Image.alpha_composite(img, L)
 
 class Still(Tpl):
+    speedup = False
     """Illustration still(s) with a slow push. keys: [(t, png)] — each new png crossfades in over xf seconds.
     z: (start, end) zoom; pan: (dx, dy) drift as a fraction of the frame; grade: darken factor."""
-    def setup(self, keys, z=(1.0, 1.07), pan=(0, 0), xf=.6, grade=1.0):
+    def setup(self, keys, z=(1.0, 1.07), pan=(0, 0), xf=.6, grade=1.0, rel=False):
+        if rel: keys = [(t * self.dur, p) for t, p in keys]   # key times as fractions of the beat
         self.keys, self.z, self.pan, self.xf, self.grade = keys, z, pan, xf, grade
         self.ims = {}
         for _, p in keys:

@@ -115,13 +115,13 @@ def g(n): return os.path.join(GEN, n + '.png')
 IL = 'Illustration'
 S.update({
  2: (Still, dict(keys=[(0, g('airport'))], z=(1.0, 1.09), pan=(.02, 0)), IL),
- 3: (Still, dict(keys=[(0, g('board_on')), (2.0, g('board_off')), (2.12, g('board_on')), (2.3, g('board_off')), (2.62, g('board_on')), (2.74, g('board_off'))], xf=.04, z=(1.04, 1.08)), IL),
+ 3: (Still, dict(keys=[(0, g('board_on')), (.3, g('board_off')), (.36, g('board_on')), (.46, g('board_off')), (.58, g('board_on')), (.64, g('board_off'))], rel=True, xf=.03, z=(1.04, 1.08)), IL),
  5: (Still, dict(keys=[(0, g('courthouse_night'))], z=(1.0, 1.06), pan=(-.02, 0)), IL),
  12: (Still, dict(keys=[(0, g('hills'))], z=(1.02, 1.08), pan=(.04, 0)), IL),
  13: (Still, dict(keys=[(0, g('town'))], z=(1.0, 1.07), pan=(.03, 0)), IL),
  14: (Still, dict(keys=[(0, g('archive'))], z=(1.0, 1.1)), IL),
  17: (Still, dict(keys=[(0, g('bottle'))], z=(1.0, 1.12)), IL),
- 18: (Still, dict(keys=[(0, g('ledger_blank')), (2.8, g('ledger_name'))], xf=1.4, z=(1.0, 1.08)), IL),
+ 18: (Still, dict(keys=[(0, g('ledger_blank')), (.4, g('ledger_name'))], rel=True, xf=1.6, z=(1.0, 1.08)), IL),
  23: (Still, dict(keys=[(0, g('stage_crowd'))], z=(1.0, 1.08)), IL),
  24: (Still, dict(keys=[(0, g('rickhouse'))], z=(1.0, 1.12)), IL),
  45: (Still, dict(keys=[(0, g('tags'))], z=(1.02, 1.06), pan=(.06, 0)), IL),
@@ -131,12 +131,13 @@ S.update({
  72: (Still, dict(keys=[(0, g('courthouse_day'))], z=(1.0, 1.06), pan=(.02, 0)), IL),
  78: (Still, dict(keys=[(0, g('door'))], z=(1.0, 1.07)), IL),
  90: (Still, dict(keys=[(0, g('rickhouse_gold'))], z=(1.0, 1.1)), IL),
- 95: (Still, dict(keys=[(0, g('stage_4')), (2.2, g('stage_2')), (4.4, g('stage_0'))], xf=.5, z=(1.0, 1.05)), IL),
+ 95: (Still, dict(keys=[(0, g('stage_4')), (.33, g('stage_2')), (.66, g('stage_0'))], rel=True, xf=.5, z=(1.0, 1.05)), IL),
  96: (Still, dict(keys=[(0, g('scales'))], z=(1.0, 1.05)), IL),
 })
 
 def rows():
-    return {int(r['beat']): r for r in csv.DictReader(open(os.path.join(ROOT, '03_storyboard', 'storyboard.csv')))}
+    SB = 'storyboard_timed.csv' if os.path.exists(os.path.join(ROOT, '03_storyboard', 'storyboard_timed.csv')) else 'storyboard.csv'
+    return {int(r['beat']): r for r in csv.DictReader(open(os.path.join(ROOT, '03_storyboard', SB)))}
 
 def build(b):
     r = rows()[b]; spec = S[b]; cls, kw = spec[0], dict(spec[1]); tag = spec[2] if len(spec) > 2 else None

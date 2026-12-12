@@ -4,3 +4,5 @@
 05_animation/bl_log.txt
 04_images/generated/preview_*.png
 09_exports/*_master.mp4
+06_audio/models/
+06_audio/*.wav
