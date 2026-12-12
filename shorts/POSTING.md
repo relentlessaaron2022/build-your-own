@@ -64,6 +64,10 @@ Nothing here has been published. Every upload waits for your approval.
 | s02_a_thousand_a_day | $1,000 a day since the year 1 | Still not a billionaire. #money #wealth |
 | s03_counting_to_a_billion | Could you count to a billion? | 31.7 years, nonstop. #facts #numbers |
 | s04_stack_of_hundreds | $1 billion in $100 bills, stacked | Taller than any building on Earth. #money #scale |
+| s05_spend_a_trillion | Spend $1M a day. When do you hit $1T? | About 2,738 years. #money #scale |
+| s06_paper_to_the_moon | Fold paper 42 times and it reaches the Moon | Doubling is that powerful. #science #mindset |
+| s07_earth_in_one_day | Earth's history in one day | Humans show up 5.7 seconds before midnight. #science #history |
+| s08_a_trillion_split | Split $1 trillion across America | About $2,941 each. #economics #money |
 
 ## Pinned-comment prompts (for engagement)
 
