@@ -1,0 +1,861 @@
+UNITED STATES DISTRICT COURT
+SOUTHERN DISTRICT OF NEW YORK
+
+  UNITED STATES OF AMERICA                             SEALED INDICTMENT
+
+                         v.                            26 Cr.
+
+ FAWN WEAVER and                                                26cr586
+ KEITH WEAVER,
+
+        Defendants.
+
+
+
+                                           COUNT ONE
+                  (Conspiracy to Commit Securities Fraud and Wire Fraud)
+
+        The Grand Jury charges:
+
+        1.      From at least in or about 2018 up to and including in or about June 2026, FAWN
+
+WEA VER and KEITH WEA VER, the defendants, engaged in a scheme to defraud the investors
+and lenders of Uncle Nearest, Inc. ("Uncle Nearest"), the start-up whiskey company they founded
+
+and operated. FAWN WEA VER, the chief executive officer of Uncle Nearest, and KEITH
+
+WEA VER, its president and chief operating officer, along with another acting at their direction,
+
+made false and misleading statements and prepared fabricated financial documents to present
+
+Uncle Nearest as a high-growth company with rapidly increasing revenue and to secure over $250
+
+million in investor and lender capital. In truth, and unbeknownst to its investors and lenders, the
+
+company was growing nowhere near as rapidly and began facing significant financial distress only
+
+a couple of years into its existence. As part of their scheme, the defendants also misappropriated
+
+investor proceeds for personal use, laundered investor proceeds, and sold bogus equity units in
+
+Uncle Nearest to would-be investors. The scheme began to unravel in 2025: After defaulting with
+
+its largest lender, Uncle Nearest was placed in receivership, which left investors facing losses that,
+
+in many cases, wiped out the full value of their investments.
+  The Defendants Raised Capital Through False Representations About Uncle Nearest's
+                         Growth and Financial Performance
+
+       2.      In late 2016, FAWN WEAVER and KEITH WEAVER, the defendants, founded
+
+Uncle Nearest, a Tennessee-based spirits company. The defendants marketed Uncle Nearest as the
+
+"fastest-growing American whiskey brand in U.S. history" and quickly turned to outside investors
+
+to finance the company's expansion. In late 2016, Uncle Nearest raised a seed financing round,
+
+and between 2017 and 2024, Uncle Nearest undertook five additional equity raises. In connection
+
+with those fundraising efforts, Uncle Nearest represented that it would provide investors with
+
+financial statements prepared in accordance with generally accepted accounting principles or
+
+"GAAP."
+
+       3.      To attract investment capital, FAWN WEAVER and KEITH WEAVER, the
+
+defendants, disseminated quarterly and annual reports touting the company's purported historical
+
+growth and projected increasingly ambitious future sales and revenue. Beginning in 2018, FAWN
+
+WEAVER placed increasing pressure on company executives to achieve those ambitious sales
+
+targets and demonstrate the continued rapid growth that she believed was necessary to satisfy
+
+existing investors and attract new capital. In June 2018, for example, FAWN WEAVER wrote to
+
+the head of sales and marketing at Uncle Nearest that she was "concerned about where we landed
+
+for Q2 with no clear plan for success for Q3 that I have seen ... One of my least favorite things to
+
+do is explaining poor sales figures to investors." Three months later, FAWN WEAVER
+
+emphasized her desire to show investors triple-digit growth, writing that she wanted to set "a goal
+
+of 100% increase (which, if you do the research on all the breakout independent [spirits] brands,
+
+you will find the YOY [year-over-year] increase to be between 100-167%)."
+
+       4.      But as Uncle Nearest struggled to meet the aggressive growth targets that FAWN
+
+WEA VER, the defendant, promoted to investors, FAWN WEA VER and KEITH WEA VER, the
+
+
+                                                 2
+defendants, directed employees to manipulate the company's financial results to preserve the
+
+appearance of continued success. By late 2018, after the Series A funding round had closed, the
+
+defendants realized that the company's actual performance would fall short of the ambitious
+
+forecasts that FAWN WEAVER had promised, and that missing those metrics would compromise
+
+Uncle Nearest's supposed growth trajectory and its ability to attract investor money and secure
+
+loans. As a result, FAWN WEA VER and KEITH WEAVER directed Michael Senzaki, a co-
+
+conspirator, who served as Chief Financial Officer up until 2024, to manipulate Uncle Nearest's
+
+financial statements to show "triple digit[]" growth. The defendants inflated the company's
+
+financials in the following ways:
+
+               a.     First, FAWN WEAVER and KEITH WEAVER directed Senzaki to
+
+recognize revenue for customer orders that were not commitments to purchase. These "open
+
+orders" were an important pipeline management tool for the business but did not represent real
+
+revenue, as they could be canceled, modified, or simply not filled. Senzaki told FAWN WEAVER
+
+and KEITH WEAVER that it would be improper to recognize revenue for these "open orders,"
+
+but FAWN WEAVER and KEITH WEA VER directed Senzaki to do so anyway.
+
+               b.     Second, beginning in 2021, FAWN WEAVER and KEITH WEAVER
+
+directed Senzaki to improperly record as revenue the proceeds of barrel sales that had been
+
+structured as short-term loans. Under this loan structure, customers purchased barrels from Uncle
+
+Nearest with an implied guarantee that Uncle Nearest would later repurchase the barrels plus
+
+. interest. The resulting buyback would thus more than cancel out the initial barrel sales. FAWN
+
+WEA VER understood that barrel sales should therefore not be recorded as revenue but insisted
+
+that Senzaki include barrel sales to meet the ambitious revenue targets she had set. At FAWN
+
+WEAVER' s direction, Uncle Nearest also disguised the nature of the barrel sales on financials
+
+
+
+                                                3
+disseminated to investors by converting the barrel-sales revenue into case-equivalents revenue,
+
+which falsely inflated retail sales numbers and misled investors about Uncle Nearest's
+
+performance.
+
+               c.      Third, FAWN WEAVER shifted revenue between financial reporting
+
+quarters to make it appear that Uncle Nearest was hitting the aggressive revenue targets she had
+
+set. For instance, in a text message with Senzaki about the financials for Q2 2020, which ended on
+
+June 30, 2020, FAWN WEAVER directed Senzaki to "add[] 7/1 and 7/2 into Q2" to get to "100%
+
+[growth] over STL Y [same time last year]." Similarly, in April 2023, FAWN WEAVER instructed
+
+Senzaki and a sales executive that "cases and the revenue$$ from 1/1 - 1/15 ... need to move out
+
+of Ql [2023]" and into the 2022 year-end financials to boost the company's year-end revenue
+
+metrics.
+
+       5.      These techniques vastly distorted Uncle Nearest's performance. For instance, in
+
+May 2021, FAWN WEA VER, the defendant, represented that "for the 10th quarter in a row" the
+
+"Uncle Nearest family has once again delivered triple digit growth." In truth, FAWN WEAVER
+
+and KEITH WEAVER, the defendants, had been manipulating financials to achieve "triple digit
+
+growth." In her 2022 year-end report to investors, FAWN WEAVER falsely claimed that Uncle
+
+Nearest had reached "$100 million in revenue" in the first five years of its existence, and she set a
+
+new revenue target of $100 million for 2023.
+
+       6.      The $100-million target set by FAWN WEAVER, the defendant, was a pipe dream.
+
+To meet FAWN WEAVER's $100-million goal, however, KEITH WEAVER, the defendant,
+
+directed Senzaki to record tens of millions of dollars of bogus accounts receivable in Uncle
+
+Nearest's financials. When questioned by Uncle Nearest employees about the discrepancy between
+
+sales revenue reported internally (approximately $25 million) and the number reported to investors
+
+
+
+                                                  4
+for 2023 (approximately $77 million), FAWN WEAVER falsely claimed that barrel sales, rather
+
+than fabricated receivables, made up the difference.
+
+       7.      By the summer of 2023, as a result of lagging sales and rising expenses, Uncle
+
+Nearest's cash reserves were nearly depleted, and the company turned to investors to raise
+
+additional funds. Rather than tell its investors that Uncle Nearest needed cash to stay afloat, FAWN
+
+WEA VER and KEITH WEAVER, the defendants, together with Senzaki, told investors that the
+
+proceeds of the equity raise would be used to operate Uncle Nearest's new cognac business.
+
+FAWN WEAVER and KEITH WEAVER raised nearly $45 million as part ofthis financing round,
+
+but only a fraction of the funds went toward establishing a cognac business. Instead, most of the
+
+funds were used to pay Uncle Nearest's operating expenses. Amid this financial instability, FAWN
+
+WEAVER and KEITH WEAVER also siphoned off approximately $1.6 million to pay off
+
+personal debts, including an old Small Business Administration loan and back taxes.
+
+  FAWN WEAVER and KEITH WEAVER Defrauded Uncle Nearest's Primary Lender
+
+       8.      FAWN WEAVER and KEITH WEAVER, the defendants, also defrauded Uncle
+
+Nearest's primary lender, a customer-owned financial cooperative (the "Lender"). In or about July
+
+2022, Uncle Nearest entered into agreements with the Lender whereby the Lender would provide
+
+up to $55 million in loans. Some of the loans extended by the Lender were purportedly secured by
+
+barrels of whiskey, which served as collateral. By the end of 2023, the amount of the available
+
+loans had nearly doubled to over $100 million. FAWN WEAVER signed the operative agreement,
+
+which guaranteed the Lender the right to receive financials "prepared in accordance with GAAP"
+
+and required Uncle Nearest to obtain an independent review of its 2022 year-end balance sheet.
+
+       9.      KEITH WEAVER, the defendant, working with Senzaki, lied to the Lender about
+
+the collateral-i.e., the barrels of whiskey-that helped secure the funds the Lender provided to
+
+
+
+                                                 5
+Uncle Nearest. KEITH WEAVER also misrepresented to the Lender that loan funds would go to
+
+purchasing collateral when, in fact, they did not. For instance, between 2022 and March 2023,
+
+KEITH WEAVER, working with Senzaki, secured several loan upsizes, some of which Uncle
+
+Nearest represented would be used to purchase at least $16 million of whiskey barrels that would
+
+in turn serve as collateral for the Lender. Uncle Nearest purchased only a fraction of that, yet
+
+KEITH WEAVER directed that Uncle Nearest represent that it could post as collateral the full
+
+value of the barrels.
+
+        10.     By the summer of 2023 , Uncle Nearest missed an initial deadline to deliver its 2022
+
+balance sheet review to the Lender. In or about December 2023 , after Uncle Nearest had missed a
+
+loan payment and still failed to deliver an independent balance sheet review, the Lender called an
+
+in-person meeting with FAWN WEAVER and KEITH WEAVER, the defendants, as well as
+
+Senzaki. At that meeting, FAWN WEAVER falsely claimed that she had a commitment from
+
+Uncle Nearest's lead distributor to purchase over 250,000 cases of whiskey, which would have
+
+represented upward of $80 million in revenue. In reality, the cases reflected a goal that FAWN
+
+WEAVER had set for the distributor and one that the distributor never came close to attaining.
+
+FAWN WEAVER also signed a formal amendment to the loan agreement extending the deadline
+
+for delivery of the balance sheet to December 31 , 2023. By December 31 , 2023, however, FAWN
+
+WEAVER and KEITH WEAVER still did not have an auditor-reviewed balance sheet to provide
+
+to the Lender. At the direction of KEITH WEAVER, Senzaki prepared a forged balance sheet that
+
+purported to be from an internationally recognized accounting firm, and which represented that no
+
+"material modifications" needed to be made to Uncle Nearest' s 2022 balance sheet. In
+
+approximately January 2024, Uncle Nearest missed yet another loan payment, and the Lender
+
+declared Uncle Nearest in default.
+
+
+
+                                                  6
+       FAWN WEAVER and KEITH WEAVER Sold Fake Equity in Uncle Nearest
+
+       11.     By mid-2024, Uncle Nearest was facing a revenue shortfall of over $37 million. To
+
+make up that amount, FAWN WEAVER and KEITH WEAVER, the defendants, inflated Uncle
+
+Nearest's revenue with sham barrel sales and sold fake equity in Uncle Nearest to several investors.
+
+       12.     Beginning in mid-2024, FAWN WEAVER and KEITH WEAVER, the defendants,
+
+pressured their new Senior Vice President of Finance and Planning (the "Finance SVP") to record
+
+revenue reflecting supposed barrel sales to Quill and Cask ("Q&C"), an entity FAWN WEA VER
+
+and KEITH WEAVER controlled. The barrel sales were fake; there was no actual revenue. When
+
+the Finance SVP requested proof of the sales to Q&C, KEITH WEAVER provided the Finance
+
+SVP with a signed contract allegedly executed between Uncle Nearest and Q&C. Thereafter, the
+
+Finance SVP recorded approximately $23 .4 million in fake barrel sales to Q&C between April and
+
+September 2024.
+
+        13.    Before the end of 2024, FAWN WEA VER and KEITH WEA VER, the defendants,
+
+attempted to find an investor to fund the multi-million-dollar Q&C contract and inject desperately
+
+needed funds into Uncle Nearest. Unable to do so, FAWN WEA VER and KEITH WEAVER
+
+instead induced four investors to purchase bogus equity units in Uncle Nearest. FAWN WEA VER
+
+and KEITH WEA VER, the defendants, sent the four investors sham contracts for the sale of
+
+common stock or options in Uncle Nearest by an alleged secondary seller called "Quill and Cask,
+
+LLC." That legal entity did not exist; nor was it listed as an investor on Uncle Nearest's
+
+capitalization table. FAWN WEAVER and KEITH WEAVER then falsely claimed that at least a
+
+portion of the investors' funds were proceeds from the sale of Uncle Nearest barrels to Q&C,
+
+which had been recorded as Uncle Nearest's revenue.
+
+
+
+
+                                                 7
+   FAWN WEA VER and KEITH WEAVER Lied to an Investor and Laundered Funds
+
+       14.     By early 2025, FAWN WEAVER and KEITH WEAVER, the defendants, were
+
+under mounting pressure to generate revenue and service the existing debt to the Lender. Uncle
+
+Nearest had generated approximately $35 million in sales the prior year and had negative adjusted
+
+earnings (EBITDA). Nonetheless, FAWN WEAVER and KEITH WEAVER distributed an annual
+
+update to investors which falsely reported that Uncle Nearest had earned over $81 million in
+
+revenue.
+
+       15.     To stave off Uncle Nearest's collapse, FAWN WEAVER and KEITH WEAVER,
+
+the defendants, solicited a new $20 million investment from an investor ("Investor-I") based on
+
+misrepresentations regarding Uncle Nearest's financial condition. In or about December 2024,
+
+FAWN WEAVER sent an email to a principal at Investor- I ("Principal- I"), copying KEITH
+
+WEAVER, and attaching Uncle Nearest's financials for the third quarter of 2024. Those financials
+
+reflected, among other things, the approximately $23 million in sham barrel sales to Q&C, which
+
+FAWN WEAVER and KEITH WEA VER had improperly recorded as revenue. FAWN WEAVER
+
+insisted to Principal-I that the funds were needed to purchase glass from Mexican suppliers ahead
+
+of expected tariffs and that any investment by the Investor- I had to progress quickly.
+
+       16.     In or about February 2025, Uncle Nearest issued Investor-I notes totaling $20
+
+million that were convertible into equity shares of Uncle Nearest (the "Convertible Notes").
+
+FAWN WEAVER and KEITH WEAVER, the defendants, delivered to Investor-I Uncle Nearest's
+
+unaudited financial statements (including its balance sheet, income statement, and statement of
+
+cash flows) as of September 30, 2024 and falsely represented, among other things, that the financial
+
+statements had been prepared in accordance with GAAP.
+
+
+
+
+                                                 8
+        17.    FAWN WEAVER and KEITH WEAVER, the defendants, then moved to their own
+
+account the proceeds from the sale of the Convertible Notes. On or about January 30, 2025, FAWN
+
+WEAVER and KEITH WEAVER opened a new bank account in the name of "Uncle Nearest,
+
+Inc." and cut off account access to the Finance SVP. Shortly thereafter, Investor-I wired $20
+
+million to the new Uncle Nearest, Inc. account, nearly all of which was then transferred to another
+
+account at the same bank held in the name of "Grant Sidney," a personal holding company of
+
+FAWN WEAVER and KEITH WEA VER (the "Grant Sidney Account").
+
+        18.    FAWN WEA VER and KEITH WEAVER, the defendants, then attempted to use
+
+the Convertible Notes proceeds to keep the Lender from filing for a receivership, without
+
+disclosing the origin of those proceeds. Specifically, in March 2025, FAWN WEAVER proposed
+
+to pay the Lender $7 .5 million on the signing of a forbearance agreement followed by $10 million
+
+every 60 days. When the Lender demanded proof of funds, FAWN WEAVER and KEITH
+
+WEAVER procured a letter from a representative at the bank holding the Grant Sidney Account
+
+confirming that the account held funds in excess of $7 .5 million. Rather than disclose the true
+
+source of the funds, FAWN WEAVER and KEITH WEAVER falsely claimed to the Lender that
+
+the funds in the Grant Sidney Account were their own funds.
+
+        19.     FAWN WEAVER, the defendant, also used the Convertible Notes sale to inflate
+
+Uncle Nearest's 2025 revenue. FAWN WEAVER falsely represented that "Grant Sidney assumed
+
+the original $40 million barrel contract"-a reference to the purported contract between Uncle
+
+Nearest and Q&C-and was prepared to purchase $40 million worth of barrels in 2025. In a July
+
+2025 email, FAWN WEAVER further misrepresented that she had "personally purchased $20
+
+million worth [of] barrels" to justify inflated financials that she directed to be prepared for the first
+
+two quarters of 2025 .
+
+
+
+                                                    9
+       20.     By late July 2025, FAWN WEAVER and KEITH WEAVER, the defendants, failed
+
+to service the debt to the Lender, and negotiations deteriorated. In or about August 2025, after the
+
+Lender filed a lawsuit, Uncle Nearest was placed in receivership. Uncle Nearest owed
+
+approximately $128 million to the Lender, and the vast majority of its equity investors lost the full
+
+value of their investments. In June 2026, FAWN WEAVER and KEITH WEAVER were terminated
+
+from Uncle Nearest.
+
+                                       Statutory Allegations
+
+       21.     From at least in or about 2018 up to and including in or about June 2026, in the
+
+Southern District of New York and elsewhere, FAWN WEAVER and KEITH WEAVER, the
+
+defendants, and others known and unknown, willfully and knowingly combined, conspired,
+
+confederated, and agreed together and with each other to commit offenses against the United
+
+States, to wit, (i) securities fraud, in violation of Title 15, United States Code, Sections 78j(b) and
+
+78ff, and Title 17, Code of Federal Regulations, Section 240. l0b-5; and (ii) wire fraud affecting a
+
+financial institution, in violation of Title 18, United States Code, Section 1343.
+
+       22.     It was a part and an object of the conspiracy that FAWN WEA VER and KEITH
+
+WEAVER, the defendants, and others known and unknown, willfully and knowingly, directly and
+
+indirectly, by the use of a means and an instrumentality of interstate commerce and of the mails,
+
+and of a facility of a national securities exchange, would and did use and employ, in connection
+
+with the purchase and sale of a security, a manipulative and deceptive device and contrivance, in
+
+violation of Title 17, Code of Federal Regulations, Section 240. l0b-5 by: (a) employing a device,
+
+scheme, and artifice to defraud; (b) making an untrue statement of a material fact and omitting to
+
+state a material fact necessary in order to make the statements made, in light of the circumstances
+
+under which they were made, not misleading; and (c) engaging in an act, practice, and course of
+
+
+
+                                                  10
+business which operated and would operate as a fraud and deceit upon a person, in violation of
+
+Title 15, United States Code, Sections 78j(b) and 78ff, to wit: (i) to induce investors to purchase
+
+equity interests in Uncle Nearest, FAWN WEAVER and KEITH WEA VER agreed and did engage
+
+in a scheme to defraud prospective and current investors about the financial condition of Uncle
+
+Nearest and the use of investor funds; (ii) to induce prospective investors into believing they were
+
+purchasing Uncle Nearest equity when they were not, FAWN WEAVER and KEITH WEAVER
+
+agreed to and did make false and misleading statements and agreed to and did create and cause to
+
+be created sham contracts purportedly for the sale of Uncle Nearest equity interests that in fact did
+
+not exist; and (iii) to induce Investor-I into making a $20 million loan that would be convertible
+
+into equity shares of Uncle Nearest, FAWN WEA VER and KEITH WEA VER agreed to and did
+
+make false and misleading statements to Investor-I about Uncle Nearest's financial condition and
+
+performance.
+
+       23 .    It was further a part and an object of the conspiracy that FAWN WEAVER and
+
+KEITH WEAVER, the defendants, and others known and unknown, knowingly having devised
+
+and intending to devise a scheme and artifice to defraud, and for obtaining money and property by
+
+means of false and fraudulent pretenses, representations, and promises, would and did transmit
+
+and cause to be transmitted by means of wire, radio, and television communication in interstate
+
+and foreign commerce, writings, signs, signals, pictures, and sounds for the purpose of executing
+
+such scheme and artifice, which affected a financial institution, in violation of Title 18, United
+
+States Code, Section 1343, to wit, FAWN WEAVER and KEITH WEAVER agreed to and did
+
+engage in a fraudulent scheme, which affected a financial institution, to obtain money from Uncle
+
+Nearest's lenders through fraudulent representations and promises regarding Uncle Nearest's
+
+financial condition and regarding the existence, nature, and value of collateral that Uncle Nearest
+
+
+
+                                                 11
+pledged to its lenders and financers, including using interstate wires, at least one of which was
+
+transmitted through the Southern District of New York.
+
+                                            Overt Acts
+
+        24.    In furtherance of the conspiracy and to effect the illegal objects thereof, the
+
+following overt acts, among others, were committed in the Southern District of New York and
+
+elsewhere:
+
+               a.      On or about May 11, 2021, FAWN WEA VER, the defendant, sent an email
+
+to investors, including at least one investor in the Southern District of New York, falsely stating
+
+that Uncle Nearest had ten straight quarters of "triple digit growth."
+
+               b.      On or about May 8, 2023, FAWN WEA VER and KEITH WEA VER, the
+
+defendants, sent investors, including at least one investor in the Southern District of New York, a
+
+Ql 2023 Investor Report for Uncle Nearest that included revenue calculations based on sham
+
+receivables, which KEITH WEAVER approved for Michael Senzaki to use in Uncle Nearest's
+
+financials.
+
+               c.      On or about December 27, 2023, FAWN WEAVER, the defendant,
+
+executed a waiver with the Lender extending the period oftime to deliver an independent balance
+
+sheet review of Uncle Nearest's 2022 balance sheet to December 31, 2023.
+
+               d.      On or about December 31, 2023, Senzaki, at the direction of KEITH
+
+WEAVER, the defendant, sent a forged independent balance sheet review to the Lender.
+
+               e.      On or about December 27, 2024, KEITH WEAVER, the defendant, opened
+
+a bank account for Quill & Cask, LLC at a financial institution in Tennessee (the "Quill & Cask,
+
+LLC Bank Account").
+
+
+
+
+                                                 12
+               f.      On or about January 27, 2025, FAWN WEAVER, the defendant, emailed
+
+an investor a sham equity agreement to purportedly sell Uncle Nearest equity from "Quill and
+
+Cask, LLC" as well as wire instructions for the Quill & Cask, LLC Bank Account.
+
+               g.      On or about January 31, 2025, FAWN WEAVER, the defendant, while in
+
+the Southern District ofN ew York, sent an email to a representative of Investor- I, copying KEITH
+
+WEAVER, the defendant, falsely stating that Uncle Nearest's financials were presented in
+
+compliance with GAAP.
+
+                            (Title 18, United States Code, Section 371.)
+
+                                           COUNT TWO
+                                         (Securities Fraud)
+
+       The Grand Jury further charges:
+
+       25.     The allegations contained in paragraphs 1 through 20 of this Indictment are
+
+repeated and realleged as if fully set forth herein.
+
+        26.     From at least in or about 2018 up to and including in or about June 2026, in the
+
+Southern District of New York and elsewhere, FAWN WEAVER and KEITH WEAVER, the
+
+defendants, willfully and knowingly, directly and indirectly, by the use of a means and
+
+instrumentality of interstate commerce and of the mails, and of a facility of a national securities
+
+exchange, used and employed, in connection with the purchase and sale of a security, a
+
+manipulative and deceptive device and contrivance, in violation of Title 17, Code of Federal
+
+Regulations, Section 240.l0b-5, by: (a) employing a device, scheme, and artifice to defraud;
+
+(b) making an untrue statement of material fact and omitting to state a material fact necessary in
+
+order to make the statements made, in light of the circumstances under which they were made, not
+
+misleading; and (c) engaging in an act, practice, and course of business which operated and would
+
+operate as a fraud and deceit upon a person, to wit, to induce investors to purchase equity interests
+
+                                                  13
+in Uncle Nearest, FAWN WEAVER and KEITH WEAVER engaged in a scheme to defraud
+
+prospective and current investors about the financial condition of Uncle Nearest and the use of
+
+investor funds.
+
+  (Title 15, United States Code, Sections 78j(b) & 78ff; Title 17, Code of Federal Regulations,
+                 Section 240.l0b-5; and Title 18, United States Code, Section 2.)
+
+                                          COUNT THREE
+                          (Wire Fraud Affecting a Financial Institution)
+
+       27.        The allegations contained in paragraphs 1 through 20 of this Indictment are
+
+repeated and realleged as if fully set forth herein.
+
+       28.        From at least in or about 2018 up to and including in or about June 2026, in the
+
+Southern District of New York and elsewhere, FAWN WEAVER and KEITH WEAVER, the
+
+defendants, knowingly having devised and intending to devise a scheme and artifice to defraud,
+
+and for obtaining money and property by means of false and fraudulent pretenses, representations,
+
+and promises, transmitted and caused to be transmitted by means of wire, radio, and television
+
+communication in interstate and foreign commerce, writings, signs, signals, pictures, and sounds,
+
+for the purpose of executing such scheme and artifice, which affected a financial institution, to wit,
+
+FAWN WEAVER and KEITH WEAVER engaged in a fraudulent scheme, which affected a
+
+financial institution, to obtain money from Uncle Nearest's lenders through fraudulent
+
+representations and promises regarding Uncle Nearest's financial condition and regarding the
+
+existence, nature, and value of collateral that Uncle Nearest pledged to its lenders and financers,
+
+including using interstate wires, at least one of which was transmitted through the Southern District
+
+ofNewYork.
+
+                             (Title 18, United States Code, Sections 1343 and 2.)
+
+
+
+
+                                                   14
+                                           COUNT FOUR
+                                         (Securities Fraud)
+
+       The Grand Jury further charges:
+
+       29.      The allegations contained in paragraphs 1 through 20 of this Indictment are
+
+repeated and realleged as if fully set forth herein.
+
+        30.     From at least in or about 2024 up to and including in or about 2025, in the Southern
+
+District of New York and elsewhere, FAWN WEAVER and KEITH WEA VER, the defendants,
+
+willfully and knowingly, directly and indirectly, by the use of a means and instrumentality of
+
+interstate commerce and of the mails, and of a facility of a national securities exchange, used and
+
+employed, in connection with the purchase and sale of a security, a manipulative and deceptive
+
+device and contrivance, in violation of Title 17, Code of Federal Regulations, Section 240. lOb-5,
+
+by: (a) employing a device, scheme, and artifice to defraud; (b) making an untrue statement of
+
+material fact and omitting to state a material fact necessary in order to make the statements made,
+
+in light of the circumstances under which they were made, not misleading; and (c) engaging in an
+
+act, practice, and course of business which operated and would operate as a fraud and deceit upon
+
+a person, to wit, to induce prospective investors into believing they were purchasing Uncle Nearest
+
+equity when they were not, FAWN WEAVER and KEITH WEAVER made false and misleading
+
+statements and created and caused to be created sham contracts purportedly for the sale of Uncle
+
+Nearest equity interests that in fact did not exist.
+
+  (Title 15, United States Code, Sections 78j(b) & 78ff; Title 17, Code of Federal Regulations,
+                 Section 240.1 0b-5; and Title 18, United States Code, Section 2.)
+                                            COUNT FIVE
+                                          (Securities Fraud)
+
+        The Grand Jury further charges:
+
+        31.     The allegations contained in paragraphs 1 through 20 of this Indictment are
+
+                                                   15
+repeated and realleged as if fully set forth herein.
+
+        32.    From at least in or about 2024 up to and including in or about 2025, in the Southern
+
+District of New York and elsewhere, FAWN WEAVER and KEITH WEAVER, the defendants,
+
+willfully and knowingly, directly and indirectly, by the use of a means and instrumentality of
+
+interstate commerce and of the mails, and of a facility of a national securities exchange, used and
+
+employed, in connection with the purchase and sale of a security, a manipulative and deceptive
+
+device and contrivance, in violation of Title 17, Code of Federal Regulations, ~ection 240.1 0b-5,
+
+by: (a) employing a device, scheme, and artifice to defraud; (b) making an untrue statement of
+
+material fact and omitting to state a material fact necessary in order to make the statements made,
+
+in light of the circumstances under which they were made, not misleading; and (c) engaging in an
+
+act, practice, and course of business which operated and would operate as a fraud and deceit upon
+
+a person, to wit, to induce Investor-I into making a $20 million loan that would be convertible into
+
+equity shares of Uncle Nearest, FAWN WEA VER and KEITH WEAVER made false and
+
+misleading statements to Investor-I about Uncle Nearest's financial condition and performance.
+
+  (Title 15, United States Code, Sections 78j(b) & 78ff; Title 17, Code of Federal Regulations,
+                 Section 240.1 0b-5; and Title 18, United States Code, Section 2.)
+
+                                                COUNT SIX
+                              (Conspiracy to Commit Money Laundering)
+
+        The Grand Jury further charges:
+
+        33.     The allegations contained in paragraphs 1 through 20 of this Indictment are
+
+repeated and realleged as if fully set forth herein.
+
+        34.     From at least in or about 2024 up to and including in or about 2025, in the Southern
+
+District of New York and elsewhere, FAWN WEAVER and KEITH WEAVER, the defendants, and
+
+others known and unknown, willfully and knowingly combined, conspired, confederated, and
+
+
+                                                   16
+agreed together and with each other to commit money laundering, in violation of Title 18, United
+
+States Code, Section 1956(a)(l )(B)(i).
+
+       35.     It was a part and an object of the conspiracy that FAWN WEAVER and KEITH
+
+WEAVER, the defendants, and others known and unknown, knowing that the property involved
+
+in a financial transaction represented the proceeds of some form of unlawful activity, would and
+
+did conduct and attempt to conduct such a financial transaction, which transaction affected
+
+interstate and foreign commerce and involved the use of a financial institution which was engaged
+
+in, and the activities of which affected, interstate and foreign commerce, and which in fact involved
+
+the proceeds of specified unlawful activity, to wit, FAWN WEAVER and KEITH WEAVER agreed
+
+to and did disguise proceeds obtained through fraudulent representations to Investor-I at least in
+
+part to conceal and disguise the nature, the location, the source, the ownership, and the control of
+
+the proceeds of the securities fraud alleged in Count Five, in violation of Title 18, United States
+
+Code, Section 1956(a)(l)(B)(i).
+
+                             (Title 18, United States Code, Section 1956(h).)
+
+                                FORFEITURE ALLEGATIONS
+
+       36.     As a result of committing the offenses alleged in Counts One through Five of this
+
+Indictment, FAWN WEAVER and KEITH WEAVER, the defendants, shall forfeit to the United
+
+States, pursuant to Title 18, United States Code, Section 982(a)(2)(A), any and all property, real
+
+and personal, that constitutes or is derived from proceeds traceable to the commission of the
+
+offenses alleged in Counts One through Five, including but not limited to a sum of money in United
+
+States currency representing the amount of proceeds traceable to the commission of said offenses
+
+that the defendants personally obtained.
+
+       37.     As a result of committing the offense alleged in Count Six of this Indictment,
+
+
+
+                                                 17
+FAWN WEAVER and KEITH WEAVER, the defendants, shall forfeit to the United States,
+
+pursuant to Title 18, United States Code, Section 982( a)(l ), any and all property, real and personal,
+
+involved in said offense, or any property traceable to such property, including but not limited to a
+
+sum of money in United States currency representing the amount of property involved in said
+
+offense.
+
+                                         Substitute Assets Provision
+
+        38.    If any of the above-described forfeitable property, as a result of any act or omission
+
+by the defendants:
+
+               a.      cannot be located upon the exercise of due diligence;
+
+                b.     has been transferred or sold to, or deposited with, a third party;
+
+               c.      has been placed beyond the jurisdiction of the court;
+
+               d.      has been substantially diminished in value; or
+
+                e.     has been commingled with other property which cannot be divided
+
+without difficulty; it is the intent of the United States, pursuant to Title 21 , United States Code,
+
+Section 853(p), and Title 28, United States Code, Section 2461(c), to seek forfeiture of any other
+
+property of the defendants up to the value of the forfeitable property.
+
+    (Title 18, United States Code, Section 981 ; Title 21 , United States Code, Section 853; and
+                            Title 28, United States Code, Section 2461.)
+
+
+
+
+                                                  18
+
