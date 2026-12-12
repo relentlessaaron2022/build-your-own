@@ -1,0 +1,96 @@
+{
+ "name": "s06_paper_to_the_moon",
+ "series": "Relentless Scale",
+ "music": {
+  "root": 37,
+  "bpm": 90
+ },
+ "say_as": [],
+ "scenes": [
+  {
+   "say": "Fold a sheet of paper in half 42 times. Where does it reach?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "FOLD IT",
+      "ink",
+      160
+     ],
+     [
+      "42 TIMES.",
+      "gold",
+      170
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Paper is about a tenth of a millimeter thick. Every fold doubles it.",
+   "vis": {
+    "type": "number",
+    "value": 0.1,
+    "kicker": "Starting thickness",
+    "label": "one sheet of paper",
+    "color": "steel",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " MM"
+   }
+  },
+  {
+   "say": "By fold 41, the stack is about 219,902 kilometers tall.",
+   "vis": {
+    "type": "number",
+    "value": 219902,
+    "kicker": "After 41 folds",
+    "color": "steel",
+    "fmt": "int",
+    "suffix": " KM"
+   }
+  },
+  {
+   "say": "Fold 42 doubles it to about 439,805 kilometers. Past the Moon.",
+   "vis": {
+    "type": "number",
+    "value": 439805,
+    "kicker": "After 42 folds",
+    "label": "the Moon is about 384,400 km away",
+    "color": "gold",
+    "fmt": "int",
+    "suffix": " KM",
+    "stamp": "Past the Moon"
+   }
+  },
+  {
+   "say": "You can't actually fold paper that many times. But doubling is that powerful. Your habits double too.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "DOUBLING",
+      "gold",
+      160
+     ],
+     [
+      "IS POWER.",
+      "ink",
+      150
+     ]
+    ],
+    "sub": "A thought experiment. Real paper stops at about 7 folds."
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more numbers that change how you see the world.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE SCALE",
+    "sub": "Follow for the next one",
+    "fine": "Figures are rounded calculations."
+   }
+  }
+ ]
+}

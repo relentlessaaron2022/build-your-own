@@ -1,0 +1,102 @@
+{
+ "name": "s07_earth_in_one_day",
+ "series": "Relentless Scale",
+ "music": {
+  "root": 36,
+  "bpm": 84
+ },
+ "say_as": [],
+ "scenes": [
+  {
+   "say": "Squeeze the entire history of Earth into one 24-hour day. When do humans show up?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "EARTH'S",
+      "ink",
+      150
+     ],
+     [
+      "HISTORY",
+      "ink",
+      150
+     ],
+     [
+      "IN 1 DAY",
+      "gold",
+      170
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Earth is about 4.54 billion years old. Midnight is its birth. The next midnight is right now.",
+   "vis": {
+    "type": "number",
+    "value": 4.54,
+    "kicker": "Age of Earth",
+    "label": "billion years",
+    "color": "steel",
+    "fmt": "int",
+    "dec": 2,
+    "suffix": "B YRS"
+   }
+  },
+  {
+   "say": "Modern humans have been around for roughly 300,000 years.",
+   "vis": {
+    "type": "number",
+    "value": 300000,
+    "kicker": "Modern humans",
+    "label": "years, roughly",
+    "color": "steel",
+    "fmt": "int",
+    "suffix": " YRS"
+   }
+  },
+  {
+   "say": "On that clock, we arrive about 5.7 seconds before midnight.",
+   "vis": {
+    "type": "number",
+    "value": 5.7,
+    "kicker": "Humans arrive",
+    "label": "before midnight on Earth's clock",
+    "color": "gold",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " SEC",
+    "stamp": "The last 6 seconds"
+   }
+  },
+  {
+   "say": "Every empire, every war, every invention. All of it fits inside those last few seconds.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "ALL OF IT",
+      "ink",
+      150
+     ],
+     [
+      "IN 6 SECONDS.",
+      "gold",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more numbers that change how you see the world.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE SCALE",
+    "sub": "Follow for the next one",
+    "fine": "Figures are rounded calculations."
+   }
+  }
+ ]
+}

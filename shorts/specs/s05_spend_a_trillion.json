@@ -1,0 +1,115 @@
+{
+ "name": "s05_spend_a_trillion",
+ "series": "Relentless Scale",
+ "music": {
+  "root": 41,
+  "bpm": 92
+ },
+ "say_as": [
+  [
+   "$1 million",
+   "one million dollars"
+  ],
+  [
+   "$1 trillion",
+   "one trillion dollars"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Spend $1 million every single day. How long until you burn through $1 trillion?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1 MILLION",
+      "gold",
+      150
+     ],
+     [
+      "EVERY DAY.",
+      "ink",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "A thousand days gets you through your first billion. About two years and nine months.",
+   "vis": {
+    "type": "number",
+    "value": 1000,
+    "kicker": "Days to spend $1 billion",
+    "label": "at $1 million a day",
+    "color": "steel",
+    "fmt": "int",
+    "suffix": " DAYS"
+   }
+  },
+  {
+   "say": "A trillion takes a million days. That's about 2,738 years.",
+   "vis": {
+    "type": "number",
+    "value": 2738,
+    "kicker": "Years to spend $1 trillion",
+    "label": "at $1 million a day",
+    "color": "red",
+    "fmt": "int",
+    "suffix": " YRS",
+    "stamp": "Since ancient Rome"
+   }
+  },
+  {
+   "say": "Start in the days of ancient Rome, spend a million every day, and you'd still be spending.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "ANCIENT ROME",
+      "steel",
+      120
+     ],
+     [
+      "TO TODAY.",
+      "ink",
+      140
+     ],
+     [
+      "STILL SPENDING.",
+      "gold",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "When you hear the word trillion, that's what it means.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "THAT'S A",
+      "ink",
+      150
+     ],
+     [
+      "TRILLION.",
+      "gold",
+      170
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more numbers that change how you see the world.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE SCALE",
+    "sub": "Follow for the next one",
+    "fine": "Figures are rounded calculations."
+   }
+  }
+ ]
+}

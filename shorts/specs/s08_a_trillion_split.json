@@ -1,0 +1,108 @@
+{
+ "name": "s08_a_trillion_split",
+ "series": "Relentless Scale",
+ "music": {
+  "root": 44,
+  "bpm": 96
+ },
+ "say_as": [
+  [
+   "$1 trillion",
+   "one trillion dollars"
+  ],
+  [
+   "$2,941",
+   "two thousand nine hundred forty-one dollars"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "A trillion dollars sounds like enough to make everyone rich. Let's split it.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1 TRILLION",
+      "gold",
+      150
+     ],
+     [
+      "SPLIT IT.",
+      "ink",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The United States has roughly 340 million people.",
+   "vis": {
+    "type": "number",
+    "value": 340,
+    "kicker": "U.S. population",
+    "label": "million people, roughly",
+    "color": "steel",
+    "fmt": "int",
+    "suffix": "M"
+   }
+  },
+  {
+   "say": "Split one trillion dollars evenly. Each person gets about $2,941.",
+   "vis": {
+    "type": "number",
+    "value": 2941,
+    "kicker": "Per person",
+    "label": "$1 trillion / 340 million",
+    "color": "gold",
+    "stamp": "One time"
+   }
+  },
+  {
+   "say": "A trillion is enormous. So is a country. Big numbers shrink fast when you divide them by people.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "BIG NUMBERS",
+      "ink",
+      130
+     ],
+     [
+      "SHRINK FAST.",
+      "gold",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Next time a headline says trillion, divide it by people. The real story is in that number.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "DIVIDE",
+      "gold",
+      170
+     ],
+     [
+      "BY PEOPLE.",
+      "ink",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more numbers that change how you see the world.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE SCALE",
+    "sub": "Follow for the next one",
+    "fine": "Figures are rounded calculations."
+   }
+  }
+ ]
+}
