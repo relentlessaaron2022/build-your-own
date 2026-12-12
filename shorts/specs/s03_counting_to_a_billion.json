@@ -1,0 +1,102 @@
+{
+ "name": "s03_counting_to_a_billion",
+ "series": "Relentless Scale",
+ "music": {
+  "root": 38,
+  "bpm": 88
+ },
+ "say_as": [],
+ "scenes": [
+  {
+   "say": "Could you count to a billion? Out loud, one number every second?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "COUNT TO",
+      "ink",
+      150
+     ],
+     [
+      "1,000,000,000",
+      "gold",
+      110
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Counting to a million takes about eleven and a half days. No sleep.",
+   "vis": {
+    "type": "number",
+    "value": 11.6,
+    "kicker": "Counting to a million",
+    "label": "one number per second, nonstop",
+    "color": "steel",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " DAYS"
+   }
+  },
+  {
+   "say": "Counting to a billion takes about 31.7 years. Nonstop. No food, no sleep.",
+   "vis": {
+    "type": "number",
+    "value": 31.7,
+    "kicker": "Counting to a billion",
+    "label": "nonstop, every second",
+    "color": "red",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " YRS"
+   }
+  },
+  {
+   "say": "And the big numbers take longer than one second each to say. So really, much longer.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "REALLY,",
+      "ink",
+      150
+     ],
+     [
+      "MUCH LONGER.",
+      "gold",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Next time someone throws around the word billion, picture three decades of counting.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "3 DECADES",
+      "gold",
+      160
+     ],
+     [
+      "OF COUNTING.",
+      "ink",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more numbers that change how you see the world.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE SCALE",
+    "sub": "Follow for the next one",
+    "fine": "Figures are rounded calculations."
+   }
+  }
+ ]
+}

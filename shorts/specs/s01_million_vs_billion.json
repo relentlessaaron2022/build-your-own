@@ -1,0 +1,105 @@
+{
+ "name": "s01_million_vs_billion",
+ "series": "Relentless Scale",
+ "music": {
+  "root": 40,
+  "bpm": 92
+ },
+ "say_as": [],
+ "scenes": [
+  {
+   "say": "Most people think a billion is just a bigger million. It's not even close.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "MILLION",
+      "steel",
+      160
+     ],
+     [
+      "VS",
+      "ink",
+      110
+     ],
+     [
+      "BILLION",
+      "gold",
+      170
+     ]
+    ]
+   }
+  },
+  {
+   "say": "A million seconds from now is about eleven and a half days away.",
+   "vis": {
+    "type": "number",
+    "value": 11.6,
+    "kicker": "One million seconds",
+    "color": "steel",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " DAYS"
+   }
+  },
+  {
+   "say": "A billion seconds from now? About 31.7 years.",
+   "vis": {
+    "type": "number",
+    "value": 31.7,
+    "kicker": "One billion seconds",
+    "color": "gold",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " YRS",
+    "stamp": "Not a typo"
+   }
+  },
+  {
+   "say": "A trillion seconds is more than 31,000 years. Longer than written history.",
+   "vis": {
+    "type": "number",
+    "value": 31688,
+    "kicker": "One trillion seconds",
+    "label": "longer than recorded history",
+    "color": "red",
+    "fmt": "int",
+    "suffix": " YRS"
+   }
+  },
+  {
+   "say": "So when you hear million and billion in the same sentence, remember. One is a vacation. The other is half a lifetime.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "A VACATION",
+      "steel",
+      120
+     ],
+     [
+      "VS",
+      "ink",
+      100
+     ],
+     [
+      "HALF A LIFE.",
+      "gold",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more numbers that change how you see the world.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE SCALE",
+    "sub": "Follow for the next one",
+    "fine": "Figures are rounded calculations."
+   }
+  }
+ ]
+}

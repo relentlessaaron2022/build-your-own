@@ -1,0 +1,105 @@
+{
+ "name": "s02_a_thousand_a_day",
+ "series": "Relentless Scale",
+ "music": {
+  "root": 42,
+  "bpm": 94
+ },
+ "say_as": [
+  [
+   "$1,000",
+   "one thousand dollars"
+  ],
+  [
+   "$740 million",
+   "seven hundred forty million dollars"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "If you earned $1,000 every single day since the year one, would you be a billionaire today?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1,000 A DAY",
+      "gold",
+      130
+     ],
+     [
+      "SINCE YEAR 1",
+      "ink",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "That's about 739,631 days. No weekends off. No vacations.",
+   "vis": {
+    "type": "number",
+    "value": 739631,
+    "kicker": "Days since the year 1",
+    "color": "steel",
+    "fmt": "int"
+   }
+  },
+  {
+   "say": "You'd have about $740 million.",
+   "vis": {
+    "type": "number",
+    "value": 739631250,
+    "kicker": "Total earned",
+    "label": "$1,000 a day for 2,025 years",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Two thousand years of work. Still not a billion.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "STILL NOT",
+      "ink",
+      150
+     ],
+     [
+      "A BILLION.",
+      "red",
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Fortunes that big aren't earned by the hour. They're built by owning things that grow.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "OWN THINGS",
+      "ink",
+      140
+     ],
+     [
+      "THAT GROW.",
+      "gold",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more numbers that change how you see the world.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE SCALE",
+    "sub": "Follow for the next one",
+    "fine": "Figures are rounded calculations."
+   }
+  }
+ ]
+}
