@@ -123,7 +123,7 @@ They sued Michael Senzaki, accusing him of fraud and forgery. They say they disc
 
 The receiver's own filing accuses Senzaki of falsifying reports and placing Fawn Weaver's signature without her consent. Those are allegations in a civil case.
 
-Prosecutors answer with two facts. Senzaki pleaded guilty on November 30 and is cooperating. And the fake stock, the barrel buyer and the twenty million all came after he was gone.
+Prosecutors answer with two facts. Senzaki pleaded guilty on November 30 and is cooperating. And the fake stock sales and the twenty million came after he was gone.
 
 Her attorney's answer is simple. "We say absolutely not guilty."
 
