@@ -40,7 +40,7 @@
     "type": "number",
     "value": 340,
     "kicker": "U.S. population",
-    "label": "million people, roughly",
+    "label": "people, roughly",
     "color": "steel",
     "fmt": "int",
     "suffix": "M"

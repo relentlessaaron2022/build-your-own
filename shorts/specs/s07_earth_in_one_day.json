@@ -36,7 +36,7 @@
     "type": "number",
     "value": 4.54,
     "kicker": "Age of Earth",
-    "label": "billion years",
+    "label": "midnight to midnight on our clock",
     "color": "steel",
     "fmt": "int",
     "dec": 2,
