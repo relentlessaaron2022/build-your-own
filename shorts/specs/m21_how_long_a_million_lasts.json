@@ -1,0 +1,119 @@
+{
+ "name": "m21_how_long_a_million_lasts",
+ "series": "Relentless Money",
+ "music": {
+  "root": 44,
+  "bpm": 94
+ },
+ "say_as": [
+  [
+   "$1,000,000",
+   "one million dollars"
+  ],
+  [
+   "$5,000",
+   "five thousand dollars"
+  ],
+  [
+   "4%",
+   "four percent"
+  ],
+  [
+   "5%",
+   "five percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "You have one million dollars. You spend $5,000 a month. How long does it last?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1,000,000",
+      "gold",
+      150
+     ],
+     [
+      "HOW LONG?",
+      "ink",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Under the mattress, earning nothing, it's gone in about 16.7 years.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 16.7,
+    "kicker": "Earning 0%",
+    "label": "$5,000 a month",
+    "color": "red",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " YRS"
+   }
+  },
+  {
+   "say": "Let it earn 4% a year while you spend. It lasts about 27.6 years.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 27.6,
+    "kicker": "Earning 4%",
+    "label": "same $5,000 a month",
+    "color": "steel",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " YRS"
+   }
+  },
+  {
+   "say": "At 5%, almost 36 years. Same million. Same spending. More than twice as long.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 35.9,
+    "kicker": "Earning 5%",
+    "label": "same million, same spending",
+    "color": "gold",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " YRS",
+    "stamp": "Over twice as long"
+   }
+  },
+  {
+   "say": "A million is not a finish line. What it earns while you spend decides how far it goes.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "NOT A",
+      "ink",
+      150
+     ],
+     [
+      "FINISH LINE.",
+      "gold",
+      140
+     ]
+    ],
+    "sub": "Ignores taxes and inflation for simplicity"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

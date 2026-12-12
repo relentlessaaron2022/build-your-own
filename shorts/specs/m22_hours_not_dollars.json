@@ -1,0 +1,117 @@
+{
+ "name": "m22_hours_not_dollars",
+ "series": "Relentless Money",
+ "music": {
+  "root": 41,
+  "bpm": 96
+ },
+ "say_as": [
+  [
+   "$60,000",
+   "sixty thousand dollars"
+  ],
+  [
+   "$28.85",
+   "twenty-eight dollars and eighty-five cents"
+  ],
+  [
+   "$1,200",
+   "twelve hundred dollars"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "Stop pricing things in dollars. Price them in hours of your life.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "PRICE IT",
+      "ink",
+      150
+     ],
+     [
+      "IN HOURS.",
+      "gold",
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Earn $60,000 a year, full time. That's about $28.85 an hour before taxes.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 28.85,
+    "kicker": "Your hourly rate",
+    "label": "$60,000 / 2,080 hours, before tax",
+    "color": "steel",
+    "fmt": "money",
+    "dec": 2
+   }
+  },
+  {
+   "say": "A $1,200 phone costs you about 41.6 hours of work. A full week, plus a little.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 41.6,
+    "kicker": "Hours of work",
+    "label": "for a $1,200 phone",
+    "color": "red",
+    "fmt": "int",
+    "dec": 1,
+    "suffix": " HRS",
+    "stamp": "More than a work week"
+   }
+  },
+  {
+   "say": "After taxes, it's even more hours.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "AFTER TAX,",
+      "ink",
+      140
+     ],
+     [
+      "EVEN MORE.",
+      "red",
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Buy what you love. Just know what you're trading for it.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "KNOW THE",
+      "ink",
+      140
+     ],
+     [
+      "TRADE.",
+      "gold",
+      180
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

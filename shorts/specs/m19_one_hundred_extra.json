@@ -1,0 +1,111 @@
+{
+ "name": "m19_one_hundred_extra",
+ "series": "Relentless Money",
+ "music": {
+  "root": 40,
+  "bpm": 90
+ },
+ "say_as": [
+  [
+   "$100",
+   "one hundred dollars"
+  ],
+  [
+   "$300,000",
+   "three hundred thousand dollars"
+  ],
+  [
+   "$69,338",
+   "sixty-nine thousand dollars"
+  ],
+  [
+   "7%",
+   "seven percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "One extra $100 a month on your mortgage. Watch what it does.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "+$100",
+      "gold",
+      220
+     ],
+     [
+      "A MONTH.",
+      "ink",
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Take a $300,000 loan at 7% for thirty years. Pay $100 extra every month, straight to principal.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 100,
+    "kicker": "Extra each month",
+    "label": "on a $300,000 loan at 7%",
+    "color": "steel"
+   }
+  },
+  {
+   "say": "You finish fifty months early. That's over four years with no house payment.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 50,
+    "kicker": "Months sooner",
+    "color": "gold",
+    "fmt": "int",
+    "suffix": " MO",
+    "stamp": "4+ years free"
+   }
+  },
+  {
+   "say": "And you keep about $69,338 that would have gone to interest.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 69338,
+    "kicker": "Interest you never pay",
+    "label": "from $100 a month",
+    "color": "gold"
+   }
+  },
+  {
+   "say": "Check that your lender applies extra payments to principal. Then let the math work.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "SMALL",
+      "ink",
+      160
+     ],
+     [
+      "EXTRA.",
+      "gold",
+      170
+     ]
+    ],
+    "sub": "Confirm extra payments go to principal"
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}

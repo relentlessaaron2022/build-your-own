@@ -1,0 +1,123 @@
+{
+ "name": "m20_the_25_dollar_card",
+ "series": "Relentless Money",
+ "music": {
+  "root": 35,
+  "bpm": 88
+ },
+ "say_as": [
+  [
+   "$1,000",
+   "one thousand dollars"
+  ],
+  [
+   "$25",
+   "twenty-five dollars"
+  ],
+  [
+   "$1,032",
+   "one thousand thirty-two dollars"
+  ],
+  [
+   "24%",
+   "twenty-four percent"
+  ]
+ ],
+ "scenes": [
+  {
+   "say": "A $1,000 credit card balance. $25 a month. How long until it's gone?",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "$1,000",
+      "red",
+      200
+     ],
+     [
+      "$25 A MONTH.",
+      "ink",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "say": "At 24% interest, it takes 82 months. Almost seven years.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 82,
+    "kicker": "Months to pay it off",
+    "label": "$25 a month at 24%",
+    "color": "red",
+    "fmt": "int",
+    "suffix": " MO"
+   }
+  },
+  {
+   "say": "You'd pay about $1,032 in interest. More than you borrowed.",
+   "tag": "Illustration",
+   "vis": {
+    "type": "number",
+    "value": 1032,
+    "kicker": "Interest paid",
+    "label": "on a $1,000 balance",
+    "color": "red",
+    "stamp": "More than you borrowed"
+   }
+  },
+  {
+   "say": "Seven years of payments for one thousand dollars of stuff you probably can't remember.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "7 YEARS",
+      "red",
+      170
+     ],
+     [
+      "FOR $1,000.",
+      "ink",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Pay more than the minimum. Every extra dollar cuts the time and the interest.",
+   "vis": {
+    "type": "text",
+    "lines": [
+     [
+      "PAY MORE",
+      "ink",
+      140
+     ],
+     [
+      "THAN THE",
+      "ink",
+      140
+     ],
+     [
+      "MINIMUM.",
+      "gold",
+      160
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Follow Relentless Times for more money math.",
+   "hold": 1.2,
+   "vis": {
+    "type": "end",
+    "title": "RELENTLESS TIMES",
+    "kicker": "MORE MONEY MATH",
+    "sub": "Follow for the next one",
+    "fine": "Illustrations for education, not financial advice. Returns are assumptions, not guarantees."
+   }
+  }
+ ]
+}
