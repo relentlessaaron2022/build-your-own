@@ -1,0 +1,51 @@
+/* Relentless motion system — gold / crimson / bone. Held preview, 13 Dec 2026. */
+:root{--m-gold:#d4a437;--m-crimson:#a51c2c;--m-bone:#ece3d1}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+#m-stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.85}
+body>*{position:relative;z-index:1}
+#m-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,var(--m-crimson),var(--m-gold),var(--m-bone));box-shadow:0 0 12px rgba(212,164,55,.8)}
+/* kinetic headline words */
+.m-word{display:inline-block;opacity:0;transform:translateY(.55em) rotate(2deg);animation:m-rise .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes m-rise{to{opacity:1;transform:none}}
+h1 em,.gold{background:linear-gradient(100deg,var(--m-gold) 20%,#ffe9b8 45%,var(--m-gold) 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:m-shine 5s ease-in-out infinite}
+@keyframes m-shine{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+/* scroll reveal */
+.m-reveal{opacity:0;transform:translateY(34px) scale(.985);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0ms);will-change:opacity,transform}
+.m-reveal.m-in{opacity:1;transform:none}
+/* living cards */
+.card,.offer{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease,border-color .45s ease;transform-style:preserve-3d}
+.card:hover,.offer:hover{transform:translateY(-8px);border-color:rgba(212,164,55,.75)!important;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(212,164,55,.35),0 0 42px rgba(165,28,44,.28)}
+.card img{transition:transform 1.4s cubic-bezier(.2,.8,.2,1),opacity .6s ease}
+.card:hover img{transform:scale(1.07)}
+.card .tag,.tag{animation:m-tag 3.6s ease-in-out infinite}
+@keyframes m-tag{0%,100%{letter-spacing:.25em}50%{letter-spacing:.34em}}
+/* hero breathing + parallax */
+.hero{overflow:hidden;border-radius:14px}
+.hero img{animation:m-ken 18s ease-in-out infinite alternate;transform:translateY(var(--py,0)) scale(1.06)}
+@keyframes m-ken{from{scale:1.02}to{scale:1.1}}
+/* orbiting nucleus injected by motion.js */
+.m-orbit{position:relative;width:min(340px,72vw);aspect-ratio:1;margin:26px auto 4px;pointer-events:none}
+.m-orbit .ring{position:absolute;inset:0;border:1px solid rgba(212,164,55,.4);border-radius:50%;animation:m-spin 26s linear infinite}
+.m-orbit .ring.r2{inset:17%;border-color:rgba(165,28,44,.55);animation-duration:17s;animation-direction:reverse}
+.m-orbit .ring.r3{inset:34%;border-color:rgba(236,227,209,.35);animation-duration:11s}
+.m-orbit .core{position:absolute;left:50%;top:50%;width:16%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe9b8,var(--m-gold) 55%,var(--m-crimson));box-shadow:0 0 34px rgba(212,164,55,.85);animation:m-pulse 2.8s ease-in-out infinite}
+.m-orbit .node{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--m-bone);box-shadow:0 0 14px rgba(212,164,55,.95);animation:m-pulse 2.2s ease-in-out infinite}
+.m-orbit .n1{left:50%;top:-5px}.m-orbit .n2{right:-5px;top:50%;background:var(--m-gold)}
+.m-orbit .n3{left:50%;bottom:-5px;background:#e0455a}.m-orbit .n4{left:-5px;top:50%}
+@keyframes m-spin{to{transform:rotate(360deg)}}
+@keyframes m-pulse{0%,100%{scale:1;opacity:.85}50%{scale:1.35;opacity:1}}
+/* buttons breathe */
+.btn,.button{position:relative;transition:transform .3s ease,box-shadow .3s ease}
+.btn:hover,.button:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 14px 36px rgba(212,164,55,.35)}
+.btn::after,.button::after{content:"";position:absolute;inset:-4px;border-radius:inherit;border:1px solid rgba(212,164,55,.55);animation:m-ring 2.6s ease-out infinite;pointer-events:none}
+@keyframes m-ring{0%{opacity:.8;scale:1}100%{opacity:0;scale:1.12}}
+footer{animation:m-fade 3s ease both}
+@keyframes m-fade{from{opacity:0}to{opacity:1}}
+@media (max-width:640px){.m-orbit{width:min(240px,66vw)}.card:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .m-word,.m-reveal{opacity:1!important;transform:none!important}
+ #m-stars{display:none}
+}
