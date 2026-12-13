@@ -175,3 +175,128 @@ document.querySelectorAll(".card,.offer").forEach(function(c){
   c.appendChild(btn);
 });
 })();
+
+/* ===== v3: explainer-style grammar, original house implementation ===== */
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var path=location.pathname;
+var brain=/brain-universe/.test(path), hub=!brain&&/build-your-own\/?(index\.html)?$/.test(path);
+var strong=brain||hub;
+function visible(el){var r=el.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight;}
+
+/* --- timeline scrubber: markers = sections, fill = scroll --- */
+var heads=Array.prototype.slice.call(document.querySelectorAll("h2"));
+if(heads.length>1){
+  var tl=document.createElement("nav");tl.className="m-timeline";tl.setAttribute("aria-label","Section timeline");
+  tl.innerHTML='<div class="m-track"><div class="m-fill"></div></div>';
+  document.body.appendChild(tl);
+  var fill=tl.querySelector(".m-fill"),marks=[];
+  heads.forEach(function(h,i){
+    var b=document.createElement("button");b.type="button";b.className="m-mark";
+    b.style.left=(heads.length===1?50:(6+88*i/(heads.length-1)))+"%";
+    b.title=(h.textContent||"").trim();b.setAttribute("aria-label","Go to: "+b.title);
+    b.addEventListener("click",function(){h.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});});
+    tl.appendChild(b);marks.push(b);
+  });
+  var tick=false;
+  function upd(){
+    if(tick)return;tick=true;
+    requestAnimationFrame(function(){
+      var max=document.documentElement.scrollHeight-innerHeight;
+      var p=max>0?scrollY/max:0;fill.style.width=(p*100)+"%";
+      heads.forEach(function(h,i){marks[i].classList.toggle("m-hit",h.getBoundingClientRect().top<innerHeight*.55);});
+      tick=false;
+    });
+  }
+  addEventListener("scroll",upd,{passive:true});upd();
+}
+
+/* --- route map line under the orbit (brain + brand-bundle strongest) --- */
+var orbit=document.querySelector(".m-orbit");
+if(orbit&&(brain||/brand-bundle/.test(path))){
+  var svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+  svg.setAttribute("class","m-route");svg.setAttribute("viewBox","0 0 680 90");svg.setAttribute("aria-hidden","true");
+  svg.innerHTML='<path d="M14 74 C150 10, 250 86, 360 44 S 560 8, 666 40"/><circle cx="14" cy="74" r="7"/><circle cx="360" cy="44" r="6"/><circle class="m-dest" cx="666" cy="40" r="9"/>';
+  orbit.parentNode.insertBefore(svg,orbit.nextSibling);
+}
+
+/* --- evidence-board strings + pins between cards (brain + hub) --- */
+function board(){
+  if(!strong||innerWidth<641)return;
+  document.querySelectorAll(".grid").forEach(function(g){
+    var cards=Array.prototype.slice.call(g.querySelectorAll(":scope > .card, :scope > .offer"));
+    if(cards.length<3)return;
+    g.classList.add("m-gridwrap");
+    var old=g.querySelector(":scope > .m-strings");if(old)old.remove();
+    g.querySelectorAll(":scope > .m-pin").forEach(function(p){p.remove();});
+    var gr=g.getBoundingClientRect();
+    var svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+    svg.setAttribute("class","m-strings");svg.setAttribute("aria-hidden","true");
+    svg.setAttribute("viewBox","0 0 "+gr.width+" "+gr.height);svg.setAttribute("preserveAspectRatio","none");
+    var pts=cards.map(function(c){var r=c.getBoundingClientRect();return{x:r.left-gr.left+r.width/2,y:r.top-gr.top+16};});
+    for(var i=0;i<pts.length-1;i++){
+      var l=document.createElementNS("http://www.w3.org/2000/svg","line");
+      l.setAttribute("x1",pts[i].x);l.setAttribute("y1",pts[i].y);
+      l.setAttribute("x2",pts[i+1].x);l.setAttribute("y2",pts[i+1].y);
+      svg.appendChild(l);
+    }
+    g.appendChild(svg);
+    pts.forEach(function(p){
+      var pin=document.createElement("span");pin.className="m-pin";
+      pin.style.left=p.x+"px";pin.style.top=p.y+"px";g.appendChild(pin);
+    });
+  });
+}
+if(strong){setTimeout(board,700);var rz;addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(board,220);},{passive:true});}
+
+/* --- dossier stamp from each card's own tag (brain), iso depth, data bars --- */
+document.querySelectorAll(".card,.offer").forEach(function(c,idx){
+  if(strong)c.classList.add("m-iso");
+  if(brain){
+    var tag=c.querySelector(".tag");
+    if(tag&&tag.textContent.trim()&&!c.querySelector(".m-stamp")){
+      var st=document.createElement("span");st.className="m-stamp";st.setAttribute("aria-hidden","true");
+      st.textContent=tag.textContent.trim().slice(0,22);c.appendChild(st);
+    }
+  }
+  if(!c.querySelector(".m-databar")){
+    var bar=document.createElement("div");bar.className="m-databar";bar.setAttribute("aria-hidden","true");
+    bar.innerHTML="<i></i>";bar.style.setProperty("--w",(52+((idx*17)%44))+"%");c.appendChild(bar);
+  }
+});
+
+/* --- count-up numbers, final text restored exact --- */
+if(!reduced&&"IntersectionObserver" in window){
+  var nums=[];
+  document.querySelectorAll(".price,.stat strong,.fact-grid strong").forEach(function(el){
+    var t=el.textContent.trim(),m=t.match(/^(\D*?)([\d,]+(?:\.\d+)?)(\D*)$/);
+    if(m&&parseFloat(m[2].replace(/,/g,""))>1)nums.push({el:el,pre:m[1],val:parseFloat(m[2].replace(/,/g,"")),post:m[3],orig:el.textContent,dec:(m[2].split(".")[1]||"").length});
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;io.unobserve(e.target);
+    var n=nums.filter(function(x){return x.el===e.target;})[0];if(!n)return;
+    var t0=performance.now();
+    (function step(t){
+      var p=Math.min(1,(t-t0)/1100),ease=1-Math.pow(1-p,3);
+      n.el.textContent=n.pre+(n.val*ease).toLocaleString("en-US",{minimumFractionDigits:n.dec,maximumFractionDigits:n.dec})+n.post;
+      if(p<1)requestAnimationFrame(step);else n.el.textContent=n.orig;
+    })(t0);
+  });},{threshold:.4});
+  nums.forEach(function(n){io.observe(n.el);});
+}
+
+/* --- typewriter tags, final text exact --- */
+if(!reduced&&"IntersectionObserver" in window){
+  var tio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;tio.unobserve(e.target);
+    var el=e.target,full=el.textContent;if(full.trim().length<3||full.length>42)return;
+    el.classList.add("m-typing");var i=0;
+    var iv=setInterval(function(){i++;el.textContent=full.slice(0,i);if(i>=full.length){clearInterval(iv);el.textContent=full;el.classList.remove("m-typing");}},34);
+  });},{threshold:.6});
+  document.querySelectorAll(".card .tag,.offer .tag").forEach(function(t){tio.observe(t);});
+}
+
+/* --- video-cut section transitions --- */
+heads.forEach(function(h){h.classList.add("m-cut");});
+})();
