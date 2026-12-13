@@ -103,3 +103,75 @@ function tick(t){
 }
 requestAnimationFrame(tick);
 })();
+
+/* ===== v2: neon kinetic actions + expand-to-study ===== */
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var fine=window.matchMedia("(pointer: fine)").matches;
+
+/* eye-capture burst on arrival, once */
+if(!reduced){var b=document.createElement("div");b.className="m-burst";b.setAttribute("aria-hidden","true");document.body.appendChild(b);setTimeout(function(){b.remove();},1600);}
+
+/* cursor spark trail, capped */
+if(fine&&!reduced){
+  var last=0,live=0;
+  addEventListener("pointermove",function(e){
+    var now=performance.now();if(now-last<55||live>26)return;last=now;live++;
+    var s=document.createElement("span");s.className="m-spark";
+    var sz=5+Math.random()*7;s.style.width=s.style.height=sz+"px";
+    s.style.left=(e.clientX-sz/2)+"px";s.style.top=(e.clientY-sz/2)+"px";
+    s.style.setProperty("--dx",((Math.random()-.5)*70)+"px");
+    s.style.setProperty("--dy",(-24-Math.random()*46)+"px");
+    document.body.appendChild(s);setTimeout(function(){s.remove();live--;},820);
+  },{passive:true});
+}
+
+/* card spotlight follows pointer */
+document.querySelectorAll(".card,.offer").forEach(function(c){
+  c.addEventListener("pointermove",function(e){
+    var r=c.getBoundingClientRect();
+    c.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");
+    c.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%");
+  },{passive:true});
+});
+
+/* expand-to-study modal + own window */
+var modal=document.createElement("div");modal.className="m-modal";modal.setAttribute("role","dialog");modal.setAttribute("aria-modal","true");modal.setAttribute("aria-label","Expanded view");
+modal.innerHTML='<div class="m-modal-box"><div class="m-modal-bar"><button type="button" class="m-modal-btn m-own">Open in own window</button><button type="button" class="m-modal-btn m-close" aria-label="Close expanded view">Close ✕</button></div><div class="m-modal-body"></div></div>';
+document.body.appendChild(modal);
+var bodyEl=modal.querySelector(".m-modal-body"),closeBtn=modal.querySelector(".m-close"),ownBtn=modal.querySelector(".m-own"),lastFocus=null,current=null;
+function openModal(src){
+  lastFocus=document.activeElement;current=src;
+  var clone=src.cloneNode(true);
+  clone.classList.remove("m-reveal");clone.style.transform="";clone.style.opacity="1";
+  clone.querySelectorAll(".m-expand").forEach(function(x){x.remove();});
+  bodyEl.innerHTML="";bodyEl.appendChild(clone);
+  modal.classList.add("m-open");document.body.classList.add("m-lock");closeBtn.focus();
+}
+function closeModal(){
+  modal.classList.remove("m-open");document.body.classList.remove("m-lock");bodyEl.innerHTML="";current=null;
+  if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+closeBtn.addEventListener("click",closeModal);
+modal.addEventListener("click",function(e){if(e.target===modal)closeModal();});
+addEventListener("keydown",function(e){if(e.key==="Escape"&&modal.classList.contains("m-open"))closeModal();});
+ownBtn.addEventListener("click",function(){
+  if(!current)return;
+  var clone=current.cloneNode(true);
+  clone.querySelectorAll(".m-expand").forEach(function(x){x.remove();});
+  var title=(current.querySelector("h1,h2,h3")||{}).textContent||document.title;
+  var css=Array.prototype.map.call(document.querySelectorAll('link[rel="stylesheet"]'),function(l){return '<link rel="stylesheet" href="'+l.href+'">';}).join("");
+  var html='<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title.replace(/</g,"&lt;")+'</title>'+css+'<style>body{background:#0d0a07;color:#f3ead8;font-family:Georgia,serif;margin:0;padding:clamp(18px,4vw,48px)}img{max-width:100%;height:auto}</style></head><body>'+clone.outerHTML+'</body></html>';
+  var url=URL.createObjectURL(new Blob([html],{type:"text/html"}));
+  window.open(url,"_blank","noopener");
+});
+document.querySelectorAll(".card,.offer").forEach(function(c){
+  if(c.querySelector(":scope > .m-expand"))return;
+  var btn=document.createElement("button");btn.type="button";btn.className="m-expand";btn.textContent="⤢ Expand";
+  var label=(c.querySelector("h1,h2,h3")||{}).textContent;
+  btn.setAttribute("aria-label","Expand"+(label?": "+label.trim():"")+" to study");
+  btn.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();openModal(c);});
+  c.appendChild(btn);
+});
+})();
