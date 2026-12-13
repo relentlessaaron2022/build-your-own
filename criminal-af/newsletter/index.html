@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="The Relentless Aaron's Criminal AF newsletter. Issue 4: the bonus file on Charlie Javice and the four million students who never existed. Where Criminal Activity Fails." />
+    <meta name="description" content="The Relentless Aaron's Criminal AF newsletter. Issue 19: Episodes 101 to 106, plus a fresh Crime Crossword every week. Where Criminal Activity Fails." />
     <link rel="icon" href="data:," />
     <title>Relentless Aaron's Criminal AF Newsletter</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -500,7 +500,7 @@
       <p class="brand">Relentless Aaron's Criminal <span class="af">AF</span></p>
       <p class="newsletter-word">Newsletter</p>
       <p class="tagline">Where Criminal Activity Fails.</p>
-      <p class="issue-line">Issue 4 <span class="gold">/</span> Saturday, November 28, 2026 <span class="gold">/</span> Bonus File</p>
+      <p class="issue-line">Issue 19 <span class="gold">/</span> Sunday, December 13, 2026 <span class="gold">/</span> Episodes 101-106 + Weekly Game</p>
     </header>
 
     <div class="hero">
@@ -535,7 +535,14 @@
 
       <!-- Newest issue first. Later issues are added above this one. -->
 <article class="issue" id="issue-4">
-  <div class="issue-head">
+  <section class="issue-head"><h2><span class="no">Issue 19</span> &middot; Latest Files</h2><p class="date">Sunday, December 13, 2026</p><div class="intro"><p>Your newest case files, Episodes 101 through 106, in one place. Plus a fresh Crime Crossword loaded every week. Work the clues, check the case, close it.</p></div><ol class="episodes"><li class="episode"><div class="num">106</div><div class="body"><h3>Two Life Terms in Ascension Parish</h3><p>A jury convicted Kalvin Forcell on two counts of first-degree murder. Judge John Smith sentenced him to life on each count, remaining terms concurrent.</p><p><a href="https://open.spotify.com/episode/2re43E1VlcdjF2JOS9HWX5">Listen on Spotify</a> &middot; <a href="https://youtu.be/Eg3SbixnW80">Watch on YouTube</a></p></div></li>
+<li class="episode"><div class="num">105</div><div class="body"><h3>Four Point Eight Million Meals</h3><p>Feeding Our Future: claimed meals, real money, and sentences that followed the paperwork.</p><p><a href="https://open.spotify.com/episode/0lq8osM2iX1SoJDt3QC8vE">Listen on Spotify</a></p></div></li>
+<li class="episode"><div class="num">104</div><div class="body"><h3>Time on Top of Time</h3><p>A cell phone, a sentence, and time stacked on time.</p><p><a href="https://open.spotify.com/episode/2KCQLDWEDLVdK4sfaYarbn">Listen on Spotify</a></p></div></li>
+<li class="episode"><div class="num">103</div><div class="body"><h3>Twelve Years Behind the Greenhouse Door</h3><p>Twelve years, one door, and the record that finally opened it.</p><p><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf">Listen on Spotify</a></p></div></li>
+<li class="episode"><div class="num">102</div><div class="body"><h3>The Voice He Silenced</h3><p>A radio voice, a silencing, and the case that answered.</p><p><a href="https://podcasters.spotify.com/pod/show/relentless-aaron-caf">Listen on Spotify</a></p></div></li>
+<li class="episode"><div class="num">101</div><div class="body"><h3>Safe, Secure, and Collateralized</h3><p>The pitch sounded safe. The paperwork told another story.</p><p><a href="https://open.spotify.com/episode/3vKSjCC720KyMBxVBfJAmL">Listen on Spotify</a></p></div></li>
+</ol></section>
+<div class="issue-head">
     <h2><span class="no">Issue 4</span> &middot; Bonus File</h2>
     <p class="date">Saturday, November 28, 2026</p>
   </div>
@@ -1256,7 +1263,7 @@
       <div class="crossword-box">
         <p class="crossword-eyebrow">Criminal AF &middot; Weekly</p>
         <h2>The Crime Crossword</h2>
-        <p>Five case files, five grids, and every answer comes from the record. Work the clues the way you work a story, one square at a time, until the whole picture holds.</p>
+        <p id="caf-xw-week">A fresh case file loads every Monday.</p><p>Eight case files in the bank, a fresh grid featured every week, and every answer comes from the record. Work the clues the way you work a story, one square at a time, until the whole picture holds.</p>
 <div id="caf-xw" style="margin-top:18px;text-align:left;">
           <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px;" id="caf-xw-picker"></div>
           <div style="display:flex;flex-wrap:wrap;gap:22px;justify-content:center;align-items:flex-start;">
@@ -1280,6 +1287,9 @@
         <script>
         (function () {
           var PUZZLES = [
+            { name: "The Safe", rows: ["SAFE","AREA","FEAR","EARS"], clues: ["Where the money was supposed to stay","Turf, in police shorthand","What a threat is built to create","What a wiretap is listening with"] },
+            { name: "The Dark", rows: ["DARK","AREA","REAL","KALE"], clues: ["Where the deal went down","Zone the lookout circles","Not a prop, not a story","Green in the evidence photo, the leafy kind"] },
+            { name: "The Ball", rows: ["BALL","AREA","LEAD","LADY"], clues: ["Posted so he could walk until trial","Turf, in police shorthand","Tip a detective follows","She kept the books, in the old stories"] },
             { name: "The Gang", rows: ["GANG","AREA","NEST","GATE"], clues: ["Crew that runs the corner together","Turf, in police shorthand","Hideout where the crew lays low","What swings shut at the county jail"] },
             { name: "The Ring", rows: ["RING","IDEA","NEST","GATE"], clues: ["Crime circle the feds love to bust","The plan before the job goes down","Safe house for the operation","Entrance a lookout watches"] },
             { name: "The Lead", rows: ["KILL","IDEA","LEAD","LADY"], clues: ["What a contract pays for","First spark of the scheme","Tip a detective follows","She set the whole thing up, in the old stories"] },
@@ -1293,7 +1303,11 @@
           var audio = document.getElementById("caf-xw-audio");
           var jazzBtn = document.getElementById("caf-xw-jazz");
           var jazzOn = true, jazzStarted = false;
-          var current = 0, inputs = [];
+          var weekMs = 7*24*60*60*1000;
+          var weekIdx = Math.floor((Date.now() - Date.UTC(2026,11,14)) / weekMs);
+          var current = ((weekIdx % PUZZLES.length) + PUZZLES.length) % PUZZLES.length, inputs = [];
+          var wk = document.getElementById("caf-xw-week");
+          if (wk) { var d = new Date(Date.UTC(2026,11,14) + weekIdx*weekMs); wk.textContent = "Fresh game for the week of " + d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}) + ": " + PUZZLES[current].name + ". A new case file loads every Monday."; }
 
           function startJazz() {
             if (jazzOn && !jazzStarted) { audio.volume = 0.35; audio.play().catch(function(){}); jazzStarted = true; }
@@ -1406,7 +1420,7 @@
       <div style="border:1px solid #262626;border-top:3px solid #c9a227;background:#111111;padding:20px 22px;text-align:center;">
         <p style="font-family:Oswald,sans-serif;font-weight:600;font-size:22px;letter-spacing:0.18em;text-transform:uppercase;color:#c9a227;margin:0;">The Honorarium</p>
         <p style="margin:8px 0 12px;">A living document to our fallen icons. The newly lost, the never forgotten, and the work they left behind. Growing every day.</p>
-        <a href="/build-your-own/criminal-af/honorarium/" style="display:inline-block;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;font-size:13px;color:#c9a227;text-decoration:none;border-bottom:2px solid #c1272d;padding-bottom:3px;">Enter the Honorarium</a>
+        <a href="/build-your-own/honorarium/" style="display:inline-block;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;font-size:13px;color:#c9a227;text-decoration:none;border-bottom:2px solid #c1272d;padding-bottom:3px;">Enter the Honorarium</a>
       </div>
     </section>
 
