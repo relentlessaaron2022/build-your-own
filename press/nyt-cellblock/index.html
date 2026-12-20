@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="The Press Stories, No. 1: how the New York Times found Relentless Aaron selling books on 59th Street in Manhattan, and put him on the front of Arts and Leisure in February 2006." />
+    <link rel="icon" href="data:," />
+    <title>The Corner Where the Times Found Me | The Press Stories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --black: #000000;
+        --ink: #0a0a0a;
+        --panel: #111111;
+        --line: #262626;
+        --bone: #f2ede3;
+        --bone-dim: #b9b2a4;
+        --crimson: #c1272d;
+        --crimson-bright: #e0323a;
+        --gold: #c9a227;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--black);
+        color: var(--bone);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+      a { color: var(--bone); }
+
+      .masthead {
+        background: var(--black);
+        border-bottom: 3px solid var(--crimson);
+        text-align: center;
+        padding: 34px 20px 26px;
+      }
+      .masthead .brand {
+        font-family: "Oswald", sans-serif;
+        font-weight: 700;
+        font-size: clamp(44px, 11vw, 76px);
+        letter-spacing: 0.01em;
+        line-height: 1;
+        margin: 0;
+        text-transform: uppercase;
+      }
+      .masthead .brand .af { color: var(--crimson-bright); }
+      .masthead .section-word {
+        font-family: "Oswald", sans-serif;
+        font-weight: 600;
+        font-size: clamp(19px, 5vw, 28px);
+        letter-spacing: 0.55em;
+        text-indent: 0.55em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin: 10px 0 0;
+      }
+      .masthead .tagline {
+        margin: 16px 0 0;
+        font-size: 16px;
+        font-style: italic;
+        color: var(--bone);
+      }
+      .masthead .issue-line {
+        margin: 18px auto 0;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        max-width: 560px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--bone-dim);
+      }
+      .masthead .issue-line .gold { color: var(--gold); }
+
+      main { max-width: 1080px; margin: 0 auto; padding: 0 16px 8px; }
+
+      /* ---------- Typographic plate ---------- */
+      .plate {
+        position: relative;
+        background: linear-gradient(160deg, #171717 0%, #0a0a0a 70%);
+        border: 1px solid var(--line);
+        outline: 1px solid rgba(201,162,39,0.35);
+        outline-offset: -7px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+      }
+      .plate .motif { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0.16; }
+      .plate .motif svg { width: 78%; height: 78%; }
+      .plate .mono {
+        font-family: "Oswald", sans-serif;
+        font-weight: 700;
+        color: var(--gold);
+        line-height: 1;
+        position: relative;
+      }
+      .plate .pname {
+        font-family: "Oswald", sans-serif;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        position: relative;
+        margin-top: 10px;
+        padding: 0 10px;
+      }
+      .plate .pyears { color: var(--bone-dim); font-weight: 600; letter-spacing: 0.14em; position: relative; margin-top: 4px; }
+
+      .read-link {
+        display: inline-block; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+        font-size: 13px; color: var(--gold); text-decoration: none;
+        border-bottom: 2px solid var(--crimson); padding-bottom: 3px;
+      }
+      .read-link:hover { color: var(--bone); }
+
+      /* ---------- Micro page ---------- */
+      .micro { max-width: 760px; margin: 0 auto; }
+      .micro .plate { aspect-ratio: 16 / 9; margin-top: 26px; }
+      .micro .plate .mono { font-size: clamp(64px, 12vw, 110px); }
+      .micro .plate .pname { font-size: clamp(22px, 5vw, 34px); }
+      .micro .plate .pyears { font-size: 14px; }
+      .micro h1 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 38px;
+        text-transform: uppercase; margin: 22px 0 4px; line-height: 1.1;
+      }
+      .micro .meta { color: var(--gold); font-weight: 600; font-size: 14px; letter-spacing: 0.08em; margin: 0 0 16px; }
+      .micro p { margin: 0 0 14px; }
+      .micro h2 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 24px;
+        text-transform: uppercase; margin: 30px 0 10px;
+      }
+      .micro h2 .no { color: var(--crimson-bright); }
+      .micro ul { margin: 0 0 14px; padding-left: 20px; }
+      .micro li { margin-bottom: 6px; }
+      .micro .sources { font-size: 14px; color: var(--bone-dim); }
+      .micro .sources a { color: var(--bone-dim); }
+      .back-link { display: inline-block; margin-top: 26px; }
+
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 44px;
+        padding: 26px 20px 40px;
+        text-align: center;
+      }
+      footer .show-link { font-weight: 700; color: var(--gold); text-decoration: none; }
+      footer .credit { max-width: 620px; margin: 14px auto 0; color: var(--bone-dim); font-size: 15px; }
+      footer .daily-line { margin: 12px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bone-dim); }
+    </style>
+  </head>
+  <body>
+
+    <header class="masthead">
+      <p class="brand">Relentless <span class="af">Aaron</span></p>
+      <p class="section-word">The Press Stories</p>
+      <p class="tagline">How the world found the books.</p>
+      <p class="issue-line">Entry No. 1 &middot; The New York Times &middot; <span class="gold">February 2006</span></p>
+    </header>
+
+    <main>
+      <article class="micro">
+        <div class="plate" aria-hidden="true"><div class="motif"><svg viewBox="0 0 100 100" fill="none" stroke="#c9a227" stroke-width="2.4" stroke-linecap="round"><path d="M12 78 L88 78"/><path d="M18 78 L18 46 Q18 38 26 38 L74 38 Q82 38 82 46 L82 78"/><path d="M18 56 L82 56"/><circle cx="30" cy="84" r="5"/><circle cx="70" cy="84" r="5"/><path d="M30 38 L30 56 M50 38 L50 56 M70 38 L70 56"/></svg></div><div class="mono">NYT</div><div class="pname">No Writer's Block in the Cellblock</div><div class="pyears">February 14-15, 2006</div></div>
+        <h1>The Corner Where the Times Found Me</h1>
+        <p class="meta">The Press Stories &middot; No. 1 &middot; 59th Street, New York City</p>
+
+        <p>I did not call the New York Times. Start there, because the Times is the biggest paper that ever came after me, and they found me on a corner.</p>
+        <p>Fifty-ninth Street, Manhattan. On Friday and Saturday nights, families gathered there to catch buses to the prisons upstate, to visit their sons, their fathers, their uncles, their brothers, their nephews. People came from all over the world to stand in that line. And you could bring books inside. So I was out there with my books, the only author on that corner, signing copies that families carried in as gifts. It was a holiday season. The line was long.</p>
+
+        <h2>The <span class="no">Reporter</span></h2>
+        <p>Corey Kilgannon of the Times was on 59th Street on another story. He saw the line of people waiting for my autograph, walked up, and asked if he could talk to me. That was a Friday night. The following week, the Times came back with a photographer, and he caught me at work on the corner and riding the bus upstate with the families.</p>
+        <p>About a month later, the story ran. It opened on the front of Arts and Leisure on February 14, 2006, and continued the next day with a second piece, &ldquo;No writer's block in the cellblock.&rdquo; A friend called to congratulate me. That is how I learned I was on the front page. I ran to the local store and grabbed every copy I could get my hands on, about fifty copies. I still have a bunch of them.</p>
+
+        <h2>The <span class="no">Deal</span></h2>
+        <p>By the time the Times found me, I had already closed my own deal. Four books with St. Martin's Press, in the low six figures, and no agent in the room. Monique Patterson, a senior editor there, said it on the record. That deal grew to fourteen books.</p>
+        <p>Understand what stood behind it. In 2003 I walked out of prison with thirty finished manuscripts. I had written them in notebooks from the commissary, every spare moment, in the television room, in the yard, on my bunk. <em>Push</em> and <em>Platinum Dolls</em> were written in solitary confinement. I told the Times the truth of it: &ldquo;For me, jail was like spending seven years in a writer's studio.&rdquo;</p>
+
+        <h2>The <span class="no">Grind</span></h2>
+        <p>You have to know how the books moved before any of this. I sold them hand to hand. Mount Vernon. The Bronx. Harlem. Thirty-fourth Street and Broadway until midnight, mornings, afternoons, evenings, people working with me when I was not there. <em>Push</em> started at fifty printed copies. They sold in a day on 125th Street. Three hundred more went in less than a week. Then I ordered twenty thousand. By the time the Times wrote about me, I had sold two hundred thousand books, and the copies kept moving, hand to hand, especially inside the prisons.</p>
+        <p>The grind had stages. Backpack. Shopping cart. Then I stepped up from a shopping cart to a van. All progress. On the bus to Groveland, the Times watched me pull a credit card machine out of my jacket. That was the business by then. The corner had a cash register.</p>
+
+        <h2>The <span class="no">Legacy</span></h2>
+        <p>It did not bake in at the time. The Times was part of a bigger promotion, a bigger marketing, a bigger longevity. I am in this for the long game, and I understand now, more than ever, how much that front page mattered. The New York Times is part of my legacy, and that is all there is, and that is all there will be.</p>
+        <p>You do not chase the rocket. You stand on your corner, you do the work, and one day the rocket lands next to you.</p>
+
+        <h2>The <span class="no">Series</span></h2>
+        <p>This page opens a series. The Press Stories will tell how I got on each platform, one moment at a time. The Times came first. Still to come: the New York Daily News, who found me on 34th Street. NPR Radio. Good Day New York. The Hollywood Reporter. Ebony. Vibe. ABC World News. Publishers Weekly. Library Journal. And a Canadian news team that came from Canada to interview me.</p>
+        <p>One moment at a time. Each one earned the same way this one was. By being there when the door opened.</p>
+
+        <h2>The <span class="no">Record</span></h2>
+        <p class="sources">Read the originals: <a href="https://www.nytimes.com/2006/02/15/arts/no-writers-block-in-the-cellblock.html" target="_blank" rel="noopener">The New York Times, February 15, 2006</a> &middot; <a href="https://www.nytimes.com/2006/02/14/books/street-lit-with-publishing-cred-from-prison-to-a-fourbook-deal.html" target="_blank" rel="noopener">The New York Times, February 14, 2006</a> &middot; <a href="https://www.encyclopedia.com/arts/educational-magazines/relentless-aaron-1964-dewitt-gilmore" target="_blank" rel="noopener">Encyclopedia.com citation</a> &middot; <a href="/build-your-own/relentless-legacy/press/the-new-york-times-street-lit-with-publishing-cred-from-prison-to-a-fo.html">The Legacy press archive</a></p>
+        <a class="read-link back-link" href="/build-your-own/press/">Back to The Press Stories</a>
+      </article>
+    </main>
+
+    <footer>
+      <a class="show-link" href="/build-your-own/portfolio/">The Relentless Portal</a>
+      <p class="credit">This production is brought to you by <strong>Relentless Aaron</strong>, journalist and novelist of urban fiction. Three decades of stories that move the nation. That move the world.</p>
+      <p class="daily-line">One moment at a time.</p>
+    </footer>
+  </body>
+</html>
