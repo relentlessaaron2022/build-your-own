@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- HELD for Relentless approval, Fri 18 Dec 2026. Do not publish or push without his yes. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Git Hub Report — Friday, Dec 18, 2026</title>
+<meta name="description" content="Friday’s Git Hub Report: seven verified tools, running total 325 to 332, twelve newsletter runner-ups, and one caution.">
+<link rel="canonical" href="https://relentlessaaron2022.github.io/build-your-own/git-hub-report/2026-12-18.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Git Hub Report — Friday, Dec 18, 2026">
+<meta property="og:description" content="Friday’s Git Hub Report: seven verified tools, running total 325 to 332, twelve newsletter runner-ups, and one caution.">
+<meta property="og:url" content="https://relentlessaaron2022.github.io/build-your-own/git-hub-report/2026-12-18.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Git Hub Report — Friday, Dec 18, 2026">
+<meta name="twitter:description" content="Friday’s Git Hub Report: seven verified tools, running total 325 to 332, twelve newsletter runner-ups, and one caution.">
+<meta property="og:image" content="https://relentlessaaron2022.github.io/build-your-own/assets/git-hub-report-avatar.svg">
+<meta name="twitter:image" content="https://relentlessaaron2022.github.io/build-your-own/assets/git-hub-report-avatar.svg">
+<style>
+:root{--bg:#0a0706;--ink:#f3ead6;--muted:#c4b8a4;--gold:#f5c542;--crimson:#8b2232;--panel:#140e0c;--line:#3a241c;--lime:#39FF14}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.45}
+a{color:var(--gold)}a:hover{color:#fff}
+img{max-width:100%;height:auto;display:block}
+.top{background:#000;border-bottom:3px solid var(--gold);padding:10px 16px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.top a{color:var(--gold);text-decoration:none;font-weight:800}
+.top nav{display:flex;flex-wrap:wrap;gap:14px}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 16px 48px}
+.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--gold);font-weight:800;margin:0}
+h1{font-size:clamp(36px,8vw,84px);line-height:.92;margin:10px 0 14px;font-weight:900;letter-spacing:-.03em}
+h2{font-size:clamp(22px,3.4vw,36px);margin:0 0 10px;color:var(--gold);letter-spacing:-.02em}
+.lede{font-size:clamp(18px,2.2vw,24px);color:var(--muted);max-width:34ch;margin:0 0 22px;font-weight:600}
+.note,.source{font-size:14px;color:var(--muted);max-width:62ch;margin:18px 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 28px}
+.stat{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);padding:16px 14px;min-height:110px}
+.stat b{display:block;font-size:clamp(28px,5vw,48px);line-height:.9;font-weight:900;color:var(--ink);letter-spacing:-.03em}
+.stat span{display:block;margin-top:8px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);font-weight:800}
+.board{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:16px}
+.board th,.board td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.board th{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+.board td.num,.board th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.board .lane{font-weight:800;font-size:clamp(16px,2.4vw,20px)}
+.tag{display:inline-block;background:var(--gold);color:#111;font-weight:900;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:999px}
+.tag.warn{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.pace{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 28px}
+.pace div{background:var(--panel);border:1px solid var(--line);padding:18px 16px}
+.pace strong{display:block;font-size:clamp(26px,4vw,40px);font-weight:900;letter-spacing:-.03em;margin-top:4px}
+.hero{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:28px;align-items:center;margin:10px 0 28px}
+.hero img,.poster{width:100%;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--crimson);background:#111}
+.tools{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tools a{display:block;background:var(--panel);border:1px solid var(--line);padding:14px 16px;text-decoration:none;color:var(--ink);font-weight:800}
+.tools a:hover{border-color:var(--gold);color:var(--gold)}
+.tools small{display:block;font-weight:500;color:var(--muted);margin-top:4px}
+.caution{border:1px solid var(--crimson);background:#1a0a0c;padding:16px 18px;margin:18px 0 24px}
+.caution h2{color:#f3ead6;font-size:18px;margin:0 0 8px}
+.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 28px}
+.weeks a{display:block;background:var(--panel);border:1px solid var(--line);padding:20px 16px;text-decoration:none;color:var(--ink);min-height:160px}
+.weeks a:hover,.weeks a.latest{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.weeks b{display:block;font-size:clamp(28px,4vw,40px);font-weight:900;letter-spacing:-.03em}
+.weeks span{display:block;color:var(--gold);font-weight:800;margin:6px 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;padding:0;list-style:none;margin:22px 0 8px}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:14px 20px;text-decoration:none;font-weight:900;font-size:16px;box-shadow:4px 4px 0 var(--crimson)}
+.btn:hover{background:#fff;color:#111}
+.btn.ghost{background:transparent;color:var(--gold);border:2px solid var(--gold);box-shadow:none}
+.btn.ghost:hover{background:var(--gold);color:#111}
+.next{margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+.next h2{margin-bottom:6px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer.site .wrap{padding-top:22px;padding-bottom:36px}
+footer.site a{color:var(--gold);font-weight:700}
+#fms-banner{box-sizing:border-box;margin:0;padding:14px 16px 16px;background:#1a100c;color:#f3ead6;border-top:3px solid #f5c542;border-bottom:4px solid #6a1f28;font-size:14px;line-height:1.4}
+#fms-banner *{box-sizing:border-box}
+#fms-banner .fms-inner{max-width:1120px;margin:0 auto}
+#fms-banner .fms-head{margin:0 0 8px;font-size:clamp(18px,2.6vw,26px);font-weight:800;letter-spacing:.01em;color:#f3ead6;line-height:1.15}
+#fms-banner .fms-name{color:#39FF14;text-shadow:0 0 8px rgba(57,255,20,.55)}
+#fms-banner ul{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:2px 0}
+#fms-banner li{margin:0;padding:0 12px 0 0;color:#f3ead6}
+#fms-banner li:not(:last-child)::after{content:"·";color:#f5c542;margin-left:12px;font-weight:700}
+#fms-banner .fms-timing{margin:0 0 6px;color:#f5c542;font-weight:700}
+#fms-banner .fms-cta{margin:0;color:#f3ead6}
+#fms-banner a{color:#f5c542;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+#fms-banner a:hover{color:#39FF14}
+@media (max-width:800px){
+.stats{grid-template-columns:1fr 1fr}
+.pace,.hero,.weeks{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+#fms-banner{padding:14px 14px 16px}
+#fms-banner ul{display:block}
+#fms-banner li{display:block;padding:2px 0 2px 12px;position:relative}
+#fms-banner li::before{content:"•";color:#f5c542;position:absolute;left:0}
+#fms-banner li:not(:last-child)::after{content:none}
+.board th:nth-child(3),.board td:nth-child(3){display:none}
+.stat{min-height:0}
+}
+</style>
+</head>
+<body>
+<header class="top">
+<a href="/build-your-own/git-hub-report/">The Git Hub Report</a>
+<nav>
+<a href="/build-your-own/">Home</a><a href="/build-your-own/git-hub-report/" aria-current="page">The Git Hub Report</a><a href="/build-your-own/rewind/">Rewind</a><a href="/build-your-own/criminal-af/">Criminal AF</a><a href="/build-your-own/articles/newsletters.html">Newsletters</a><a href="tel:+14043142100">404-314-2100</a>
+</nav>
+</header>
+
+<main class="wrap">
+
+<div class="hero">
+<img class="poster" src="/build-your-own/assets/git-hub-report-avatar.svg?v=20261117a" width="338" height="600" alt="The Git Hub Report">
+<div>
+<p class="kicker">The Git Hub Report · Friday</p>
+<h1>Dec 18, 2026.</h1>
+<p class="lede">Seven tools. Running total: 325 in, 332 out. $0 spent. Nothing installed without your word.</p>
+</div>
+</div>
+<h2>Friday’s seven</h2>
+<ol class="tools">
+<li><a href="https://github.com/Leonxlnx/cinetic" rel="noopener"><strong>Cinetic — Leonxlnx/cinetic</strong><small>3,288 stars · MIT · "Cinetic v3 is a motion design skill for coding agents." Give your agent a brief for a launch, a feature demo, a product update or an explainer; Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. "You get the film and the code to change it."</small></a></li>
+<li><a href="https://github.com/azakhary/humanoit" rel="noopener"><strong>Humanoit — azakhary/humanoit</strong><small>1,908 stars · MIT · "Shape, dress and animate 3D characters in your browser." Sculpt body and face, groom and tint strand hair, design clothes from 2D patterns and simulate fabric drape, pose and animate. Export a rigged GLB, an OBJ, a measurements CSV or a PNG.</small></a></li>
+<li><a href="https://github.com/storyreel/storyreel" rel="noopener"><strong>Storyreel — storyreel/storyreel</strong><small>5 stars · AGPL-3.0 · "A storyboard for the rough stage. Fast iterations with the help of AI: sketch a shot, rough details get added, time it to music." Export as video, to After Effects or as PDF. You can draw without any AI.</small></a></li>
+<li><a href="https://github.com/massigent/PubCraft" rel="noopener"><strong>PubCraft — massigent/PubCraft</strong><small>4 stars · MIT · "Write your book in Markdown. Keep your files local. Export EPUB and print interiors from one project." Imports Vellum, Scrivener, DOCX, ODT, Markdown and PDF. macOS Universal (Intel + Apple Silicon) and Windows x64.</small></a></li>
+<li><a href="https://github.com/nik1t7n/overtone" rel="noopener"><strong>Overtone — nik1t7n/overtone</strong><small>17 stars · MIT · "Like vibe coding, but for music." A browser music studio: shape real instruments layer by layer, lock the parts you love, point the AI Producer at one track or section, then Keep or Discard the change. Exports MP3, video, stems ZIP or Ableton Live (.als).</small></a></li>
+<li><a href="https://github.com/lightstudio-hq/light-studio" rel="noopener"><strong>Light Studio — lightstudio-hq/light-studio</strong><small>57 stars · AGPL-3.0 · "A local-first, Git-backed, zero-dependency static photography portfolio builder": manage photo originals on your own disk, compose editorial galleries visually in Studio or with an AI coding agent, and export static websites you can host anywhere.</small></a></li>
+<li><a href="https://github.com/wesbos/freshbos" rel="noopener"><strong>Freshbos — wesbos/freshbos</strong><small>323 stars · MIT · "Open-source, self-hosted invoicing and accounting for freelancers and small businesses." Runs on your own Cloudflare account. Invoices, estimates, recurring billing, expenses, time tracking, projects, retainers, reports and bank reconciliation.</small></a></li>
+</ol>
+<section class="next">
+<h2>Newsletter extras — runner-up tools</h2>
+<p>Runner-up tools that did not make the show's cut, plus the caution item. None of these is counted in the running total.</p>
+<ul>
+<li><a href="https://github.com/naklecha/caramel-2" rel="noopener"><strong>naklecha/caramel-2</strong></a> — 716 stars · Apache-2.0 (LICENSE file read): Caramel-2, a 1.1B-parameter text-to-speech voice model with two English voices (one female, one male) that can laugh, hesitate and stutter. It sat out of the show because the README says it runs offline on a Mac with Apple Silicon, which is not Relentless&#x27;s Intel Mac.</li>
+<li><a href="https://github.com/facebookincubator/origami-oss" rel="noopener"><strong>facebookincubator/origami-oss</strong></a> — 300 stars · Apache-2.0 (LICENSE file read): the source code of Origami Studio, Meta&#x27;s macOS design and prototyping tool for interactive interface prototypes. It sat out because it requires a Mac with Apple silicon. Stars read 299 at 6:43 AM and 300 afterwards.</li>
+<li><a href="https://github.com/facebookresearch/DeFormer" rel="noopener"><strong>facebookresearch/DeFormer</strong></a> — 198 stars · CC BY-NC 4.0 (LICENSE file read): music source separation that splits a stereo mix into 12 instrument-family stems, including vocals, drums, bass, piano and guitars. It sat out because the license is noncommercial and the published evaluation used NVIDIA H100 GPUs.</li>
+<li><a href="https://github.com/Atharvsinh-codez/REA-Web" rel="noopener"><strong>Atharvsinh-codez/REA-Web</strong></a> — 142 stars · MIT (LICENSE file read): agent skills that reverse engineer a website: capture a live page, rebuild it as code with its animations, and compare it side by side with the original. It sat out because capture asks for a Context.dev API key.</li>
+<li><a href="https://github.com/GameFXAI/reverse-animate-anything" rel="noopener"><strong>GameFXAI/reverse-animate-anything</strong></a> — 103 stars · MIT (LICENSE file read): engine and CLI tools that retarget animation from a rigged 3D character or creature onto AI-generated 3D models, with GLB export. Node.js. It sat out because it ships no character assets and expects a rigged source and clips.</li>
+<li><a href="https://github.com/AustinAWay/Darian-Voice" rel="noopener"><strong>AustinAWay/Darian-Voice</strong></a> — 99 stars · MIT (LICENSE file read): Darian, a family of ultra-lightweight offline English text-to-speech models for edge devices. It sat out because the README&#x27;s commands use a Linux or macOS shell and Windows is not described.</li>
+<li><a href="https://github.com/ethanplusai/tempu" rel="noopener"><strong>ethanplusai/tempu</strong></a> — 91 stars · MIT (LICENSE file read): TEMPU for Mac, a multitrack music studio you drive with Codex or Claude Code and can take into Logic. It sat out because the official Mac download is a $29 lifetime purchase (the source is MIT) and it was tested on Apple silicon.</li>
+<li><a href="https://github.com/zooperfun/turtleneck" rel="noopener"><strong>zooperfun/turtleneck</strong></a> — 66 stars · MIT (LICENSE file read): design-review skills for Codex and Claude Code that check usability, visual polish and generic "slop" in a design before you build or ship it. Useful for client web design; it sat out because it reviews designs rather than building them.</li>
+<li><a href="https://github.com/kamal20122012/paper-explainer" rel="noopener"><strong>kamal20122012/paper-explainer</strong></a> — 42 stars · PolyForm Noncommercial 1.0.0 (LICENSE file read): a Claude Code plugin that turns a research paper into a narrated, animated explainer video, with local rendering and a local Kokoro voice and no API keys. It sat out because the license is noncommercial.</li>
+<li><a href="https://github.com/selimagirel/OpenSprite" rel="noopener"><strong>selimagirel/OpenSprite</strong></a> — 39 stars · MIT (LICENSE file read): browser-based 2D motion capture for games: rig a character, animate it from a webcam or video, and export transparent sprite sheets. Node.js 22.12+. It sat out as a game-sprite tool rather than a production pick.</li>
+<li><a href="https://github.com/SunneV/Eteru-ThreeJS-VFX" rel="noopener"><strong>SunneV/Eteru-ThreeJS-VFX</strong></a> — 19 stars · Apache-2.0 (LICENSE file read): a browser generator of procedural Three.js effects, with thousands of presets, exportable as live 3D modules, shader atlases, images or video. It sat out for its smaller star count and narrower use.</li>
+<li><a href="https://github.com/PDykun/fbc-gui" rel="noopener"><strong>PDykun/fbc-gui</strong></a> — 5 stars · GPL-3.0 (LICENSE file read): a lightweight desktop e-book, comic/manga and reader-sync studio for macOS (Apple Silicon and Intel) and Windows, with conversion to EPUB, KEPUB, AZW3 and PDF. It sat out for its small star count, and the repo was created 2026-11-23, older than this week&#x27;s window.</li>
+</ul>
+</section>
+<div class="caution">
+<h2>Caution — NOT COUNTED (not a recommendation)</h2>
+<p><a href="https://github.com/PartUrchinTug/Photoshop-Premium-Suite-2026" rel="noopener"><strong>PartUrchinTug/Photoshop-Premium-Suite-2026</strong></a> — 40 stars · no LICENSE file: a "Photoshop Premium Suite 2026" page promising the full Photoshop feature set unlocked permanently, no subscription. The repo holds only a README and one Windows program, Photoshop-Premium-Suite-2026.exe (285,696 bytes), with no source code; the README says run the tool and restart Photoshop, and its search tags include "photoshop pc cracked". GitHub&#x27;s file listing shows that .exe has the same size and the same Git blob ID (42da1472e5d6e9152fb3781813c3fd2607584d08) as the .exe in yesterday&#x27;s caution, BoatwrightPonder/CapCut-Premium-Suite-2026. 40 stars, 0 forks, 2 commits; owner account created 2026-12-05. Do not download or run the .exe. Not proven malware: nothing was run.</p>
+</div>
+<p class="source">Source: The GitHub Report Friday package, dated Dec 18, 2026. Star counts were read from each repo's GitHub page on the morning of Friday, December 18, 2026 (America/New_York), at about 6:43–6:46 AM; licenses were checked against each repo's LICENSE file. Nothing was installed or run, and the caution .exe was not downloaded or run.</p>
+<section class="next">
+<h2>Next step</h2>
+<p class="lede">Read the letter. Then apply if you want the same hands on your brand.</p>
+<ul class="btns">
+<li><a class="btn" href="/build-your-own/articles/newsletters.html">Get The Git Hub Report</a></li>
+<li><a class="btn ghost" href="https://t.me/gorelentless">Apply on Telegram</a></li>
+<li><a class="btn ghost" href="/build-your-own/brand-bundle/">See the bundle</a></li>
+</ul>
+</section>
+
+</main>
+<footer class="site"><div class="wrap">
+<p> · <a href="/build-your-own/git-hub-report/">The Git Hub Report</a> · <a href="/build-your-own/rewind/">Rewind</a> · <a href="/build-your-own/criminal-af/">Criminal AF</a> · <a href="/build-your-own/articles/newsletters.html">Free newsletters</a> · <a href="/build-your-own/">Everything Relentless</a></p>
+<p>Questions? Call <a href="tel:+14043142100">404-314-2100</a> · Telegram <a href="https://t.me/gorelentless">@gorelentless</a></p>
+<p>WebFilmBooks is Relentless Aaron’s umbrella brand across books, music, and film.</p>
+</div></footer>
+</body>
+</html>
