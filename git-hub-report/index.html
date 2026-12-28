@@ -114,6 +114,25 @@ footer.site a{color:var(--gold);font-weight:700}
 <p class="lede">What’s published, what’s in progress, and the tools behind the work.</p>
 </div>
 </div>
+
+<style>
+.glossary{margin:36px 0 8px}
+.glossary .ghead{background:#f3ead6;color:#17100c;padding:22px 20px 18px;transform:rotate(-.6deg);box-shadow:8px 8px 0 var(--crimson);border:3px solid #17100c}
+.glossary .ghead .kicker{color:#8b2232}
+.glossary .ghead h2{color:#17100c;font-size:clamp(28px,5vw,48px);margin:6px 0 8px}
+.glossary .ghead p{margin:0;font-size:clamp(16px,2.2vw,20px);font-weight:600;max-width:62ch}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:26px 0 6px}
+.gcard{background:#f7efdb;color:#1c130d;padding:20px 18px 16px;transform:rotate(var(--r));box-shadow:5px 6px 0 rgba(0,0,0,.55);border-top:14px solid var(--gold);position:relative}
+.gcard:nth-child(3n){border-top-color:#c94f5e}
+.gcard:nth-child(4n){border-top-color:#39FF14}
+.gcard h3{margin:0 0 8px;font-size:21px;letter-spacing:-.01em}
+.gcard p{margin:0 0 10px;font-size:15px;line-height:1.5}
+.gcard .gmoney{margin:0;padding-top:10px;border-top:2px dashed #b8a888;font-size:14px}
+.gnote{color:var(--muted);font-size:14px;margin:14px 0 0}
+.reassure{background:#f3ead6;color:#17100c;border:3px solid #17100c;box-shadow:6px 6px 0 var(--crimson);padding:16px 18px;margin:22px 0 26px;transform:rotate(.4deg);font-size:clamp(16px,2.2vw,20px);font-weight:700}
+.reassure a{color:#8b2232}
+</style>
+<div class="reassure">A Relentless Aaron production. If the technical terms feel overwhelming, breathe. This newsletter breaks every one of them down in plain language. <a href="#glossary">Start with the glossary below</a> — repository, MIT, agent, token, all of it, with what it means for your money.</div>
 <p>The board stands at <strong>394 tools</strong> through <strong>Episode 47, “A Guard Dog for Your Agents,”</strong> published Sunday, 27 December 2026. Board count: <strong>387 in, 394 out, $0 spent.</strong> Nothing installed without your word. The caution items were not counted. I did not install any of them.</p>
 <div class="stats">
 <div class="stat"><b>394</b><span>Tools on the board</span></div>
@@ -123,6 +142,50 @@ footer.site a{color:var(--gold);font-weight:700}
 </div>
 <p><a class="btn" href="https://open.spotify.com/episode/0TrwjKeoALIxXwQoUb85ZL">Listen to Ep. 47 on Spotify</a> <a class="btn ghost" href="https://youtu.be/wFtrnUYSjB0">Watch Ep. 47 on YouTube</a> <a class="btn ghost" href="/build-your-own/git-hub-report/2026-12-27.html">Read the Dec 27 edition</a></p>
 <p class="note">Ep. 47 elsewhere: <a href="https://facebook.com/reel/1506993604729444/">Facebook, GitHub Report Page</a> · <a href="https://facebook.com/reel/1692400908994505/">Facebook, Relentless Aaron Page</a> · <a href="https://facebook.com/reel/1710306640786621/">Facebook, RELENTLESS AARON Page</a> · <a href="https://facebook.com/reel/1563737188904652/">Facebook profile Reel</a> · <a href="https://www.threads.com/@relentlessaaron/post/DhcUNbuOU1b">Threads</a> · <a href="https://x.com/relentlessaaron/status/2137049573780857327">X</a> · <a href="https://www.pinterest.com/pin/200128777188068583/">Pinterest</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7542815743831207936/">LinkedIn</a> · <a href="https://youtube.com/shorts/o38SvTuFp6A">YouTube Short</a></p>
+
+<section class="glossary" id="glossary" aria-label="Plain-language glossary">
+<div class="ghead">
+<p class="kicker">Start here · No jargon left standing</p>
+<h2>The Glossary. Every term, broken down.</h2>
+<p>Technical terms might feel overwhelming. Not here. This newsletter breaks down the lingo behind AI and GitHub in plain language, term by term, with what each one means for your money and your risk. New words join the board as the board grows.</p>
+</div>
+<div class="ggrid">
+<article class="gcard" style="--r:-1.2deg"><h3>Repository (repo)</h3><p>The folder where a tool&#x27;s code lives on GitHub, with its instructions and history. When Stormi names a repo, that is the address of the tool.</p><p class="gmoney"><strong>Your money / risk:</strong> Free to look. Nothing costs you until you choose to run it.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>Open source</h3><p>The code is public. You can read it, use it, and check who made it before you trust it.</p><p class="gmoney"><strong>Your money / risk:</strong> No license fee, but read the license: free to use is not always free to sell.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>MIT license</h3><p>The most business-friendly permission slip. Use it, change it, sell what you build with it, keep the copyright notice in.</p><p class="gmoney"><strong>Your money / risk:</strong> Lowest legal risk on the board. MIT usually means green light for your business.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>Apache license</h3><p>Like MIT, with extra patent protection written in. Big companies prefer it.</p><p class="gmoney"><strong>Your money / risk:</strong> Also business-safe. Keep the notices, keep moving.</p></article>
+<article class="gcard" style="--r:-1.2deg"><h3>GPL license</h3><p>Free to use, but if you hand out a changed version, you must share your changes under the same terms.</p><p class="gmoney"><strong>Your money / risk:</strong> Fine inside your own shop. Risky if you plan to sell the tool itself. We flag it.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>Fork</h3><p>Your own copy of somebody else&#x27;s repo, so you can change it without touching theirs.</p><p class="gmoney"><strong>Your money / risk:</strong> Free copy. Your changes are yours; the original keeps improving without you.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>Star</h3><p>A bookmark and a vote of confidence. People star repos they trust or want to find again.</p><p class="gmoney"><strong>Your money / risk:</strong> Stars are a trust signal, not proof. We check the work behind the stars.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>Commit</h3><p>One saved change to the code, with a note saying what changed and why.</p><p class="gmoney"><strong>Your money / risk:</strong> A steady trail of commits means somebody is home. Silence for a year is a warning.</p></article>
+<article class="gcard" style="--r:-1.2deg"><h3>Pull request</h3><p>A proposed change, offered up for review before it becomes part of the tool.</p><p class="gmoney"><strong>Your money / risk:</strong> Healthy projects review before they merge. That review protects your business.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>Issue</h3><p>A public note saying something is broken or wanted. The complaint desk, out in the open.</p><p class="gmoney"><strong>Your money / risk:</strong> Read the issues before you adopt. Unanswered complaints tell you the support story.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>README</h3><p>The instruction sheet at the front of the repo. What it does, how to start, what it needs.</p><p class="gmoney"><strong>Your money / risk:</strong> No clear README, no easy start. We read it so you hear the plain version.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>API</h3><p>A doorway that lets two programs talk. Your website asks, the tool answers.</p><p class="gmoney"><strong>Your money / risk:</strong> APIs can carry per-use fees. We name the cost before you lean on one.</p></article>
+<article class="gcard" style="--r:-1.2deg"><h3>Agent</h3><p>Software that does steps on its own: reads, decides, acts, reports back. Not just a chatbot answering.</p><p class="gmoney"><strong>Your money / risk:</strong> An agent saves hours, and an unsupervised agent can spend money. We keep a human gate.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>LLM</h3><p>Large language model. The AI brain behind chatbots, trained on mountains of text.</p><p class="gmoney"><strong>Your money / risk:</strong> Powerful and fallible. It can sound certain and be wrong, so facts get checked.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>Prompt</h3><p>The instruction you give the AI. Clear prompt, clear result. Vague prompt, vague result.</p><p class="gmoney"><strong>Your money / risk:</strong> Prompt skill is free leverage. It is the cheapest upgrade in your whole stack.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>Token</h3><p>The small chunks AI reads and writes in, roughly pieces of words. Usage is billed by the token.</p><p class="gmoney"><strong>Your money / risk:</strong> Tokens are the meter. Long documents and long answers cost more. We watch the meter.</p></article>
+<article class="gcard" style="--r:-1.2deg"><h3>Inference</h3><p>The moment the AI actually runs and produces an answer. Thinking, billed by the use.</p><p class="gmoney"><strong>Your money / risk:</strong> Every inference can cost a fraction of a cent or more. Volume decides the bill.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>Fine-tune</h3><p>Extra training that teaches a general AI your voice, your products, your way of working.</p><p class="gmoney"><strong>Your money / risk:</strong> Costs time and data up front, then every answer sounds like your house.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>RAG</h3><p>Retrieval-augmented generation. The AI looks up your documents first, then answers from them.</p><p class="gmoney"><strong>Your money / risk:</strong> This is how an AI answers from your price list instead of guessing. Accuracy money.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>Vector / embedding</h3><p>A way to turn words into numbers so a computer can find things by meaning, not spelling.</p><p class="gmoney"><strong>Your money / risk:</strong> Powers smart search over your own files. Cheap to run, big time saver.</p></article>
+<article class="gcard" style="--r:-1.2deg"><h3>MCP</h3><p>Model Context Protocol. A standard plug that lets AI tools connect to your apps and data.</p><p class="gmoney"><strong>Your money / risk:</strong> One plug, many tools. It is how agents reach your calendar, files, and store.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>CLI</h3><p>Command-line interface. You type short commands instead of clicking buttons.</p><p class="gmoney"><strong>Your money / risk:</strong> Ugly to look at, fast to automate. Agents love a CLI; owners rarely need to touch it.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>Dependency</h3><p>Another piece of code a tool needs in order to run. Tools stand on other tools.</p><p class="gmoney"><strong>Your money / risk:</strong> Every dependency is a link in the chain. One weak link can break or expose you.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>Deploy</h3><p>Putting a tool live where people can use it, not just sitting on a laptop.</p><p class="gmoney"><strong>Your money / risk:</strong> Deploying is where free code meets hosting bills. We name the monthly cost first.</p></article>
+<article class="gcard" style="--r:-1.2deg"><h3>Self-host</h3><p>Running the tool on a computer you control instead of renting it from a company.</p><p class="gmoney"><strong>Your money / risk:</strong> You own the data and skip the subscription. You also own the maintenance.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>Local</h3><p>Runs on your own machine. Your files stay in your building.</p><p class="gmoney"><strong>Your money / risk:</strong> Privacy and no per-use fees. The trade is your machine does the heavy lifting.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>Cloud</h3><p>Runs on somebody else&#x27;s computers, reached over the internet.</p><p class="gmoney"><strong>Your money / risk:</strong> Easy start, monthly rent, and your data lives in their house. Read the terms.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>Docker / container</h3><p>A sealed box that carries a tool with everything it needs, so it runs the same anywhere.</p><p class="gmoney"><strong>Your money / risk:</strong> Fewer setup headaches, easier to move or remove. A clean box is a safer box.</p></article>
+<article class="gcard" style="--r:-1.2deg"><h3>Webhook</h3><p>An automatic doorbell. One app pings another the second something happens.</p><p class="gmoney"><strong>Your money / risk:</strong> Free automation glue: a sale rings the bell, your follow-up starts itself.</p></article>
+<article class="gcard" style="--r:0.8deg"><h3>Caution item</h3><p>A tool we report but do not count and do not install, because something about it smells wrong.</p><p class="gmoney"><strong>Your money / risk:</strong> This is your risk shield. Curiosity never gets your passwords or your payment card.</p></article>
+<article class="gcard" style="--r:-0.6deg"><h3>Not counted</h3><p>The board number only rises for tools that pass our checks. Cautions never inflate it.</p><p class="gmoney"><strong>Your money / risk:</strong> An honest count you can trust when you decide where your time goes.</p></article>
+<article class="gcard" style="--r:1.1deg"><h3>License check</h3><p>Before any tool touches your business, we read its permission slip: MIT, Apache, GPL, or other.</p><p class="gmoney"><strong>Your money / risk:</strong> This one habit keeps a free tool from becoming an expensive legal letter.</p></article>
+</div>
+<p class="gnote">A Relentless Aaron production. Stormi reports the tools. This glossary makes sure the words never lock you out of your own future.</p>
+</section>
+
 <section>
 <h2>BAD ACTORS. 166 instructions. 120,000 actions.</h2>
 <p>The special report is live on Threads and Facebook. The YouTube upload to @GitHubReport is not live yet, so there is no YouTube episode link yet. No substitute channel was used.</p>
