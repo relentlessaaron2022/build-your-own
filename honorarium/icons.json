@@ -1,6 +1,43 @@
 {
  "icons": [
   {
+   "name": "Dave Pensado",
+   "slug": "dave-pensado",
+   "initials": "DP",
+   "motif": "microphone",
+   "field": "Mix Engineer",
+   "years": "1947 - 2026",
+   "age": 79,
+   "hero_lead": true,
+   "born": "March 18, 1947",
+   "died": "December 28, 2026",
+   "blurb": "The man behind the board who taught your favorite records how to breathe, then opened the studio door and taught you how he did it. Pensado's Place turned secret craft into public knowledge.",
+   "life": [
+    "Frank David Pensado was born March 18, 1947. He began his career in Atlanta in the 1970s and 1980s, working live and studio sound, and moved to Los Angeles in 1990.",
+    "His mixes shaped records by Beyonce, Mariah Carey, Christina Aguilera, Shakira, Justin Bieber, and the Black Eyed Peas. He shared a Grammy for Mary J. Blige's Growing Pains, named Best Contemporary R and B Album.",
+    "In 2011 he and Herb Trawick launched Pensado's Place, a weekly show that broke down mixing on camera for a generation of producers working from bedrooms. The pair entered the TEC Hall of Fame in 2020.",
+    "His family confirmed his passing on December 28, 2026, at 79. He had been living with Alzheimer's disease. The board is quiet. The lessons keep playing."
+   ],
+   "works": [
+    "Mixes for Beyonce, Mariah Carey, and Mary J. Blige",
+    "Grammy Award, Growing Pains, Best Contemporary R and B Album",
+    "Pensado's Place with Herb Trawick (2011)",
+    "TEC Hall of Fame (2020)"
+   ],
+   "sources": [
+    {
+     "label": "We Rave You, Dave Pensado dies at 79, family confirmed December 28, 2026",
+     "url": "https://weraveyou.com/2026/12/dave-pensado-dies-79/"
+    },
+    {
+     "label": "Grammy.com, Dave Pensado and Herb Trawick on Pensado's Place and the TEC Hall of Fame",
+     "url": "https://www.grammy.com/news/dave-pensado-herb-trawick-pensados-place-expanding-audios-scope-being-inducted-tec-hall/"
+    }
+   ],
+   "photo_credit": "Photo: Racingline81, cropped to Pensado at right, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Rhett_Lawrence_and_Dave_Pensado.jpg"
+  },
+  {
    "name": "Mitch Murray",
    "slug": "mitch-murray",
    "initials": "MM",
@@ -129,8 +166,7 @@
     }
    ],
    "photo_credit": "Photo: Lance Cpl. Melissa I. Ugalde, U.S. Marine Corps, public domain, via Wikimedia Commons",
-   "photo_source": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
-   "hero_lead": true
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg"
   },
   {
    "name": "Frankie Valli",
@@ -612,6 +648,73 @@
    "photo_source": "https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg"
   },
   {
+   "name": "Prince",
+   "slug": "prince",
+   "initials": "PR",
+   "motif": "microphone",
+   "field": "Singer and Musician",
+   "years": "1958 - 2016",
+   "age": 57,
+   "born": "June 7, 1958, Minneapolis, Minnesota",
+   "died": "April 21, 2016, Chanhassen, Minnesota",
+   "blurb": "One man, every instrument, a sound nobody else could build. Purple Rain put your album, your film, and your single at number one at the same time. The vault is still speaking.",
+   "life": [
+    "Prince Rogers Nelson was born June 7, 1958, in Minneapolis, to two musicians, and signed with Warner Bros. while still a teenager, playing the instruments himself.",
+    "1999 and Little Red Corvette crossed him over. In 1984 Purple Rain made him the first artist with the number one film, album, and single in America at once, and won the Academy Award for its score. Kiss, Sign o' the Times, and Diamonds and Pearls followed, along with songs he gave away that became other people's signatures.",
+    "He built Paisley Park outside Minneapolis as home, studio, and fortress for his independence, and fought in public for ownership of his own work.",
+    "He died April 21, 2016, at Paisley Park in Chanhassen, at 57. The purple light came on in cities around the world that night, and it has never fully gone out."
+   ],
+   "works": [
+    "Purple Rain, film and album (1984)",
+    "When Doves Cry; Kiss; Little Red Corvette",
+    "Sign o' the Times (1987)",
+    "Academy Award for Purple Rain; Rock and Roll Hall of Fame (2004)"
+   ],
+   "sources": [
+    {
+     "label": "Prince, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Prince_(artist)"
+    },
+    {
+     "label": "Smithsonian National Museum of African American History and Culture, Prince",
+     "url": "https://nmaahc.si.edu/object/nmaahc_2011.78"
+    }
+   ],
+   "photo_credit": "Photo: Nicolas Genin, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Prince.jpg"
+  },
+  {
+   "name": "Whitney Houston",
+   "slug": "whitney-houston",
+   "initials": "WH",
+   "motif": "microphone",
+   "field": "Singer and Actress",
+   "years": "1963 - 2012",
+   "age": 48,
+   "born": "August 9, 1963, Newark, New Jersey",
+   "died": "February 11, 2012, Beverly Hills, California",
+   "blurb": "The Voice. Greatest Love of All was a promise, How Will I Know was joy, and I Will Always Love You stopped time for fourteen weeks. Your singers still measure themselves against her.",
+   "life": [
+    "Whitney Elizabeth Houston was born August 9, 1963, in Newark, New Jersey, daughter of gospel singer Cissy Houston, and raised in the church and in studios where her mother sang behind the greats.",
+    "Her 1985 debut album landed three number one singles, a first for a female artist, and Whitney followed with four more. In 1992 she starred in The Bodyguard, and her I Will Always Love You held number one for 14 weeks while the soundtrack swept the Grammy Awards.",
+    "She died February 11, 2012, in Beverly Hills, at 48, on the eve of the Grammy Awards. The room went quiet, then her voice filled it, the way it always had."
+   ],
+   "works": [
+    "Whitney Houston (1985); Whitney (1987)",
+    "Greatest Love of All; How Will I Know; I Wanna Dance with Somebody",
+    "The Bodyguard and I Will Always Love You (1992)",
+    "Six Grammy Awards; Rock and Roll Hall of Fame (2020)"
+   ],
+   "sources": [
+    {
+     "label": "Encyclopaedia Britannica, Whitney Houston",
+     "url": "https://britannica.com/biography/Whitney-Houston"
+    }
+   ],
+   "photo_credit": "Photo: Asterio Tecson (asterix611), CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Flickr_Whitney_Houston_performing_on_GMA_2009_1.jpg"
+  },
+  {
    "name": "James Brown",
    "slug": "james-brown",
    "initials": "JB",
@@ -740,6 +843,37 @@
    ],
    "photo_credit": "Photo: Billboard, 1974, public domain, via Wikimedia Commons",
    "photo_source": "https://commons.wikimedia.org/wiki/File:Marvin_Gaye_in_1973.jpg"
+  },
+  {
+   "name": "Sam Cooke",
+   "slug": "sam-cooke",
+   "initials": "SC",
+   "motif": "microphone",
+   "field": "Singer and Songwriter",
+   "years": "1931 - 1964",
+   "age": 33,
+   "born": "January 22, 1931, Clarksdale, Mississippi",
+   "died": "December 11, 1964, Los Angeles, California",
+   "blurb": "The King of Soul. He carried gospel fire into pop with You Send Me, owned his publishing when that was rare for a Black artist, and left you A Change Is Gonna Come as a promise still coming due.",
+   "life": [
+    "Samuel Cook was born January 22, 1931, in Clarksdale, Mississippi, and raised in Chicago, where he became lead singer of the Soul Stirrers while still in his teens.",
+    "You Send Me in 1957 crossed him from gospel to pop stardom. Chain Gang, Cupid, Wonderful World, and Bring It On Home to Me followed, and he built his own publishing and record companies, among the first Black performers to work the business side of his own career.",
+    "He was shot and killed on December 11, 1964, in Los Angeles, at 33. Days later A Change Is Gonna Come reached the public, and it has carried the movement, and your hope, ever since."
+   ],
+   "works": [
+    "You Send Me (1957)",
+    "Chain Gang; Cupid; Wonderful World",
+    "Bring It On Home to Me",
+    "A Change Is Gonna Come (1964)"
+   ],
+   "sources": [
+    {
+     "label": "Encyclopaedia Britannica, Sam Cooke",
+     "url": "https://www.britannica.com/biography/Sam-Cooke"
+    }
+   ],
+   "photo_credit": "Photo: Macfadden Publications, TV-Radio Mirror, 1961, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Sam_Cooke_1961.jpg"
   }
  ],
  "note": "Newest loss first. To add an icon: copy one entry, change the fields, put it at the top of the list, then run the generator (see README.md). Facts are verified against the sources listed in each entry before publishing.",
