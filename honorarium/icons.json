@@ -612,6 +612,42 @@
    "photo_source": "https://commons.wikimedia.org/wiki/File:Angela_Bofill.jpg"
   },
   {
+   "name": "Tina Turner",
+   "slug": "tina-turner",
+   "initials": "TT",
+   "motif": "microphone",
+   "field": "Singer",
+   "years": "1939 - 2023",
+   "age": 83,
+   "born": "November 26, 1939, Nutbush, Tennessee",
+   "died": "May 24, 2023, Kusnacht, Switzerland",
+   "blurb": "She walked out with nothing but her name, then built a second career bigger than the first. Simply the Best was not a slogan for Tina Turner. It was the record, and you can check it.",
+   "life": [
+    "Anna Mae Bullock was born November 26, 1939, in Nutbush, Tennessee, and sang in church before she ever saw a stage. As Tina Turner, with Ike Turner, she cut River Deep, Mountain High and Proud Mary, a voice that could outrun the band behind her.",
+    "She left that marriage in 1976 and fought to keep her stage name when little else was hers. Private Dancer in 1984, led by What's Love Got to Do with It, made her a solo star in her forties, when the business had written her off.",
+    "Twelve Grammy Awards, a Kennedy Center Honor, and two inductions into the Rock and Roll Hall of Fame followed. Her life became a film and a stage musical while she was still here to see it.",
+    "She died May 24, 2023, at her home in Kusnacht, Switzerland, at 83. The legs, the hair, the voice. Nobody has replaced any of it."
+   ],
+   "works": [
+    "Proud Mary; River Deep, Mountain High",
+    "Private Dancer (1984); What's Love Got to Do with It",
+    "Simply the Best; The Best",
+    "12 Grammy Awards; Rock and Roll Hall of Fame, twice"
+   ],
+   "sources": [
+    {
+     "label": "Tina Turner, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Tina_Turner"
+    },
+    {
+     "label": "Britannica, Tina Turner",
+     "url": "https://www.britannica.com/biography/Tina-Turner"
+    }
+   ],
+   "photo_credit": "Photo: Iris Schneider, Los Angeles Times, CC BY 4.0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Tina_Turner_1985_(cropped).jpg"
+  },
+  {
    "name": "Aretha Franklin",
    "slug": "aretha-franklin",
    "initials": "AF",
@@ -713,6 +749,42 @@
    ],
    "photo_credit": "Photo: Asterio Tecson (asterix611), CC BY-SA 2.0, via Wikimedia Commons",
    "photo_source": "https://commons.wikimedia.org/wiki/File:Flickr_Whitney_Houston_performing_on_GMA_2009_1.jpg"
+  },
+  {
+   "name": "Michael Jackson",
+   "slug": "michael-jackson",
+   "initials": "MJ",
+   "motif": "microphone",
+   "field": "Singer and Dancer",
+   "years": "1958 - 2009",
+   "age": 50,
+   "born": "August 29, 1958, Gary, Indiana",
+   "died": "June 25, 2009, Los Angeles, California",
+   "blurb": "A child from Gary who studied the greats until he became the measure. Thriller is still the best-selling album ever made, and every dancer since has borrowed from your steps.",
+   "life": [
+    "Michael Joseph Jackson was born August 29, 1958, in Gary, Indiana, the eighth of ten children. With his brothers in the Jackson 5 he topped the charts as a boy, I Want You Back and ABC in 1970.",
+    "Off the Wall in 1979 set up Thriller in 1982, the best-selling album of all time, with Billie Jean, Beat It, and the moonwalk on Motown 25. Bad, Dangerous, and HIStory kept the run going across three decades.",
+    "He bought publishing, built Neverland, and turned the music video into a short film the whole world waited on. The influence runs through every pop star working today, named or not.",
+    "He died June 25, 2009, in Los Angeles, at 50, weeks before a planned London residency. The glove is still. The music never stopped."
+   ],
+   "works": [
+    "Thriller (1982), best-selling album of all time",
+    "Billie Jean; Beat It; Smooth Criminal",
+    "Off the Wall; Bad; Dangerous",
+    "13 Grammy Awards; Rock and Roll Hall of Fame, twice"
+   ],
+   "sources": [
+    {
+     "label": "Michael Jackson, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+     "label": "Britannica, Michael Jackson",
+     "url": "https://www.britannica.com/biography/Michael-Jackson"
+    }
+   ],
+   "photo_credit": "Photo: Zoran Veselinovic, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_in_1988.jpg"
   },
   {
    "name": "James Brown",
@@ -874,6 +946,42 @@
    ],
    "photo_credit": "Photo: Macfadden Publications, TV-Radio Mirror, 1961, public domain, via Wikimedia Commons",
    "photo_source": "https://commons.wikimedia.org/wiki/File:Sam_Cooke_1961.jpg"
+  },
+  {
+   "name": "Billie Holiday",
+   "slug": "billie-holiday",
+   "initials": "BH",
+   "motif": "microphone",
+   "field": "Jazz Singer",
+   "years": "1915 - 1959",
+   "age": 44,
+   "born": "April 7, 1915, Philadelphia, Pennsylvania",
+   "died": "July 17, 1959, New York City, New York",
+   "blurb": "Lady Day sang behind the beat and made the delay feel like truth. Strange Fruit named what America would not, and your voice still carries it further than any speech.",
+   "life": [
+    "Eleanora Fagan was born April 7, 1915, in Philadelphia, and raised in Baltimore. She was singing in Harlem clubs as a teenager when John Hammond heard her and put her on record in 1933.",
+    "With Teddy Wilson, Lester Young, and Count Basie she remade what a jazz singer could do, phrasing like a horn. God Bless the Child, which she co-wrote, and Lover Man became signatures.",
+    "In 1939 she recorded Strange Fruit, Abel Meeropol's song about lynching, after her label refused it. It became her best-selling record and a landmark of American protest.",
+    "She died July 17, 1959, in New York City, at 44, under guard in a hospital bed. The gardenia, the voice, the timing. Every singer since is in her debt."
+   ],
+   "works": [
+    "Strange Fruit (1939)",
+    "God Bless the Child; Lover Man; Don't Explain",
+    "Lady in Satin (1958)",
+    "Rock and Roll Hall of Fame (2000); Grammy Hall of Fame"
+   ],
+   "sources": [
+    {
+     "label": "Billie Holiday, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Billie_Holiday"
+    },
+    {
+     "label": "Britannica, Billie Holiday",
+     "url": "https://www.britannica.com/biography/Billie-Holiday"
+    }
+   ],
+   "photo_credit": "Photo: William P. Gottlieb, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Billie_Holiday,_Downbeat,_New_York,_N.Y.,_ca._Feb._1947_(William_P._Gottlieb_04251).jpg"
   }
  ],
  "note": "Newest loss first. To add an icon: copy one entry, change the fields, put it at the top of the list, then run the generator (see README.md). Facts are verified against the sources listed in each entry before publishing.",
