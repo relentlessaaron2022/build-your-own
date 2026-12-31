@@ -92,7 +92,7 @@
   .hero-stage{position:absolute;inset:0}
   .hero-slide{position:absolute;inset:0;opacity:0;visibility:hidden}
   .hero-slide.is-active{opacity:1;visibility:visible}
-  .hero-slide img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 24%}
+  .hero-slide img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
   .hero-shade{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(90deg,rgba(10,11,15,.82),rgba(10,11,15,.56) 42%,rgba(10,11,15,.12) 62%,rgba(10,11,15,0) 78%),linear-gradient(to top,rgba(10,11,15,.5),rgba(10,11,15,0) 34%)}
   .blinds{position:absolute;inset:0;z-index:2;pointer-events:none}
   .blinds .slat{position:absolute;left:0;right:0;overflow:hidden;transform:scaleY(0);transform-origin:top center;box-shadow:0 1px 0 rgba(232,220,192,.55)}
@@ -201,7 +201,7 @@
   .portrait{position:relative}
   .portrait-frame{border:1px solid var(--gold);padding:14px}
   .portrait-box{aspect-ratio:4/5;overflow:hidden;background:#23252d}
-  .portrait-box img{width:100%;height:100%;object-fit:cover;object-position:center 16%}
+  .portrait-box img{width:100%;height:100%;object-fit:cover;object-position:center top}
   .about-copy h2{font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:.12em;text-transform:uppercase;line-height:1.35}
   .about-copy .italic{font-size:1.24rem;color:var(--muted);margin:22px 0 0}
   .sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2rem;color:var(--gold);margin:28px 0 6px}
@@ -374,16 +374,16 @@
 <section class="hero" id="top" aria-roledescription="carousel" aria-label="Lisa Wells and Atlanta homes">
   <div class="hero-stage" id="heroStage">
     <div class="hero-slide is-active" data-caption="Lisa Wells · Metro Atlanta">
-      <img class="bg" src="" data-asset="110105c97d" style="object-position:78% 20%" alt="Lisa Wells in a black blazer with her arms folded in front of a brick Atlanta home with white columns" fetchpriority="high" />
+      <img class="bg" src="" data-asset="110105c97d" style="object-position:78% 0%" alt="Lisa Wells in a black blazer with her arms folded in front of a brick Atlanta home with white columns" fetchpriority="high" />
     </div>
     <div class="hero-slide" data-caption="Welcome home" aria-hidden="true">
-      <img class="bg" src="" data-asset="0907c7d545" style="object-position:100% 24%" alt="Lisa Wells in a cream suit at the front door of a modern stone home" loading="lazy" />
+      <img class="bg" src="" data-asset="0907c7d545" style="object-position:100% 0%" alt="Lisa Wells in a cream suit at the front door of a modern stone home" loading="lazy" />
     </div>
     <div class="hero-slide" data-caption="Rooted in the neighborhood" aria-hidden="true">
-      <img class="bg" src="" data-asset="0e572379c0" style="object-position:79% 22%" alt="Lisa Wells in a crimson suit in front of a white colonial home with columns" loading="lazy" />
+      <img class="bg" src="" data-asset="0e572379c0" style="object-position:79% 0%" alt="Lisa Wells in a crimson suit in front of a white colonial home with columns" loading="lazy" />
     </div>
     <div class="hero-slide" data-caption="Homes with presence" aria-hidden="true">
-      <img class="bg" src="" data-asset="9d8e116da0" style="object-position:100% 24%" alt="Lisa Wells in a black suit with gold accents in front of a craftsman-style home" loading="lazy" />
+      <img class="bg" src="" data-asset="9d8e116da0" style="object-position:100% 0%" alt="Lisa Wells in a black suit with gold accents in front of a craftsman-style home" loading="lazy" />
     </div>
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
