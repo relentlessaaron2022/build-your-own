@@ -648,6 +648,78 @@
    "photo_source": "https://commons.wikimedia.org/wiki/File:Tina_Turner_1985_(cropped).jpg"
   },
   {
+   "name": "Sidney Poitier",
+   "slug": "sidney-poitier",
+   "initials": "SP",
+   "motif": "film",
+   "field": "Actor",
+   "years": "1927 - 2022",
+   "age": 94,
+   "born": "February 20, 1927, Miami, Florida",
+   "died": "January 6, 2022, Los Angeles, California",
+   "blurb": "He carried dignity into rooms that were built to deny it, and he never once handed it back. Every Black actor who leads a picture walks through a door Sidney Poitier opened with his bare hands.",
+   "life": [
+    "Sidney Poitier was born February 20, 1927, in Miami, Florida, and raised in the Bahamas. He came to New York as a teenager, taught himself to read with real fluency, and worked his way from the American Negro Theatre to Broadway and then to film.",
+    "In 1964 he won the Academy Award for Best Actor for Lilies of the Field, the first Black man to win that award. He did not treat it as a finish line. He treated it as a standard.",
+    "In 1967 alone he starred in To Sir, with Love, In the Heat of the Night, and Guess Who's Coming to Dinner, three films that put a Black man's authority, intellect, and love on screen without apology. A Raisin in the Sun and The Defiant Ones had already shown the range.",
+    "He received the Presidential Medal of Freedom in 2009 and died January 6, 2022, in Los Angeles, at 94. The posture. The diction. The refusal to shrink. Your standard was set by him."
+   ],
+   "works": [
+    "Lilies of the Field (1963), Academy Award for Best Actor",
+    "In the Heat of the Night; Guess Who's Coming to Dinner; To Sir, with Love (1967)",
+    "A Raisin in the Sun (1961); The Defiant Ones (1958)",
+    "Presidential Medal of Freedom (2009)"
+   ],
+   "sources": [
+    {
+     "label": "Sidney Poitier, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Sidney_Poitier"
+    },
+    {
+     "label": "Britannica, Sidney Poitier",
+     "url": "https://www.britannica.com/biography/Sidney-Poitier"
+    }
+   ],
+   "photo_credit": "Photo: unknown photographer, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Sidney_Poitier_1968.jpg"
+  },
+  {
+   "name": "Cicely Tyson",
+   "slug": "cicely-tyson",
+   "initials": "CT",
+   "motif": "film",
+   "field": "Actress",
+   "years": "1924 - 2021",
+   "age": 96,
+   "born": "December 19, 1924, New York City, New York",
+   "died": "January 28, 2021, New York City, New York",
+   "blurb": "She would not play a role that diminished her people, and she built a seventy-year career on that refusal. When Cicely Tyson appeared, your grandmother sat up straighter.",
+   "life": [
+    "Cicely Tyson was born December 19, 1924, in New York City, to parents from Nevis. She modeled, then acted, and decided early that the parts she accepted had to carry truth about Black life.",
+    "Sounder in 1972 brought her an Academy Award nomination. The Autobiography of Miss Jane Pittman in 1974, playing a woman from slavery to the civil rights era in one performance, won her Emmy Awards and fixed her place in American acting.",
+    "She played Binta in Roots, carried The Trip to Bountiful to a Tony Award in her late eighties, and won another Emmy in 2018 for How to Get Away with Murder. She received the Presidential Medal of Freedom in 2016.",
+    "She died January 28, 2021, in New York City, at 96, days after her memoir reached shelves. Grace was not her costume. It was her discipline."
+   ],
+   "works": [
+    "Sounder (1972), Academy Award nomination",
+    "The Autobiography of Miss Jane Pittman (1974)",
+    "Roots (1977); The Trip to Bountiful, Tony Award",
+    "Presidential Medal of Freedom (2016)"
+   ],
+   "sources": [
+    {
+     "label": "Cicely Tyson, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Cicely_Tyson"
+    },
+    {
+     "label": "Britannica, Cicely Tyson",
+     "url": "https://www.britannica.com/biography/Cicely-Tyson"
+    }
+   ],
+   "photo_credit": "Photo: Hans Peters for Anefo, CC0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Cicely_Tyson_1973_(cropped).jpg"
+  },
+  {
    "name": "Aretha Franklin",
    "slug": "aretha-franklin",
    "initials": "AF",
@@ -816,6 +888,42 @@
    ],
    "photo_credit": "Photo: John Mathew Smith / celebrity-photos.com, CC BY-SA 2.0, via Wikimedia Commons",
    "photo_source": "https://commons.wikimedia.org/wiki/File:James_Brown_1996_(HQ).jpg"
+  },
+  {
+   "name": "Luther Vandross",
+   "slug": "luther-vandross",
+   "initials": "LV",
+   "motif": "microphone",
+   "field": "Singer",
+   "years": "1951 - 2005",
+   "age": 54,
+   "born": "April 20, 1951, New York City, New York",
+   "died": "July 1, 2005, Edison, New Jersey",
+   "blurb": "The voice your family played when love was the subject and nobody wanted the song to end. Luther Vandross sang romance like a man who had studied it, lived it, and refused to cheapen it.",
+   "life": [
+    "Luther Vandross was born April 20, 1951, in New York City, and raised in the Bronx. He sang background, wrote jingles, and arranged vocals for other artists, including David Bowie's Young Americans, before the world knew his name.",
+    "Never Too Much in 1981 announced him. Here and Now, Power of Love, and his duets with Mariah Carey and Beyonce made him the measure of the modern love song, eight Grammy Awards deep.",
+    "Dance with My Father, written with Richard Marx after a stroke had taken his strength, won the Grammy for Song of the Year in 2004. He accepted by video, still fighting.",
+    "He died July 1, 2005, in Edison, New Jersey, at 54. Put his record on at a wedding, a reunion, or a quiet kitchen, and watch the room change. That is not nostalgia. That is power."
+   ],
+   "works": [
+    "Never Too Much (1981); Here and Now",
+    "Power of Love / Love Power; Endless Love with Mariah Carey",
+    "Dance with My Father (2003), Grammy Song of the Year",
+    "8 Grammy Awards"
+   ],
+   "sources": [
+    {
+     "label": "Luther Vandross, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Luther_Vandross"
+    },
+    {
+     "label": "Britannica, Luther Vandross",
+     "url": "https://www.britannica.com/biography/Luther-Vandross"
+    }
+   ],
+   "photo_credit": "Photo: unknown photographer, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Luther_Vandross_1985b.jpg"
   },
   {
    "name": "Nina Simone",
