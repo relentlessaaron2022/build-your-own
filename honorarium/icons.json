@@ -1,6 +1,43 @@
 {
  "icons": [
   {
+   "name": "Louie Pérez",
+   "slug": "louie-perez",
+   "initials": "LP",
+   "motif": "microphone",
+   "field": "Songwriter and Musician",
+   "years": "1953 - 2026",
+   "age": 73,
+   "hero_lead": true,
+   "born": "January 29, 1953, Los Angeles, California",
+   "died": "December 31, 2026",
+   "blurb": "East Los Angeles wrote its own story in his hand. Louie Pérez gave Los Lobos their words, and those words carried a neighborhood to the whole world without sanding off a single edge.",
+   "life": [
+    "Louis Frausto Pérez Jr. was born January 29, 1953, in Los Angeles, California. In 1973, at Garfield High School in East Los Angeles, he co-founded the band that became Los Lobos with David Hidalgo, Cesar Rosas, and Conrad Lozano.",
+    "He started as the band's drummer and became its primary lyricist, later moving to guitar and other instruments. Albums like How Will the Wolf Survive? and Kiko put working-class Mexican American life into American rock with poetry and grit in equal measure.",
+    "In 1987 Los Lobos took La Bamba to number one, and a Spanish-language song from East L.A. sat on top of the American charts. The band went on to win four Grammy Awards across a run of more than five decades.",
+    "Los Lobos announced on December 31, 2026, that Pérez had died that afternoon at 73. Variety reported he died following a stroke, after surviving a heart attack earlier in 2026. The words remain. Your people are in them."
+   ],
+   "works": [
+    "Co-founder of Los Lobos (1973), primary lyricist",
+    "La Bamba (1987), number one hit",
+    "How Will the Wolf Survive? (1984); Kiko (1992)",
+    "Four Grammy Awards with Los Lobos"
+   ],
+   "sources": [
+    {
+     "label": "Los Lobos announced his passing December 31, 2026; Variety reported a stroke",
+     "url": "https://v103.iheart.com/content/2027-01-01-co-founder-of-los-lobos-louie-perez-dies-at-73/"
+    },
+    {
+     "label": "Louie Pérez, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Louie_P%C3%A9rez"
+    }
+   ],
+   "photo_credit": "Photo: Joe Mabel, CC BY 2.5, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Louie_Perez_05.jpg"
+  },
+  {
    "name": "Dave Pensado",
    "slug": "dave-pensado",
    "initials": "DP",
@@ -8,7 +45,6 @@
    "field": "Mix Engineer",
    "years": "1947 - 2026",
    "age": 79,
-   "hero_lead": true,
    "born": "March 18, 1947",
    "died": "December 28, 2026",
    "blurb": "The man behind the board who taught your favorite records how to breathe, then opened the studio door and taught you how he did it. Pensado's Place turned secret craft into public knowledge.",
@@ -756,6 +792,42 @@
    "photo_source": "https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg"
   },
   {
+   "name": "Muhammad Ali",
+   "slug": "muhammad-ali",
+   "initials": "MA",
+   "motif": "badge",
+   "field": "Boxer and Activist",
+   "years": "1942 - 2016",
+   "age": 74,
+   "born": "January 17, 1942, Louisville, Kentucky",
+   "died": "June 3, 2016, Scottsdale, Arizona",
+   "blurb": "He told you he was the greatest before the world agreed, then he paid full price for his convictions. Muhammad Ali was not only a champion in the ring. He was a standard for what a man owes his own conscience.",
+   "life": [
+    "Muhammad Ali was born Cassius Marcellus Clay Jr. on January 17, 1942, in Louisville, Kentucky. He won Olympic gold at Rome in 1960 and took the heavyweight title from Sonny Liston in 1964, announcing his new name to a country that was not ready to hear it.",
+    "In 1967 he refused induction into the Vietnam War on religious grounds. He was stripped of his title and his license and lost the prime years of his career. In 1971 the Supreme Court overturned his conviction, and he came back.",
+    "The Rumble in the Jungle against George Foreman in 1974 and the Thrilla in Manila against Joe Frazier in 1975 made him a three-time heavyweight champion and a global figure who belonged to everybody watching.",
+    "He received the Presidential Medal of Freedom in 2005 and died June 3, 2016, in Scottsdale, Arizona, at 74. Float like a butterfly was the poetry. Standing on principle when it cost him everything was the proof."
+   ],
+   "works": [
+    "Olympic gold medal, Rome (1960)",
+    "Three-time heavyweight champion of the world",
+    "Rumble in the Jungle (1974); Thrilla in Manila (1975)",
+    "Presidential Medal of Freedom (2005)"
+   ],
+   "sources": [
+    {
+     "label": "Muhammad Ali, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+    },
+    {
+     "label": "Britannica, Muhammad Ali",
+     "url": "https://www.britannica.com/biography/Muhammad-Ali-boxer"
+    }
+   ],
+   "photo_credit": "Photo: Ira Rosenberg, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"
+  },
+  {
    "name": "Prince",
    "slug": "prince",
    "initials": "PR",
@@ -790,6 +862,42 @@
    ],
    "photo_credit": "Photo: Nicolas Genin, CC BY-SA 2.0, via Wikimedia Commons",
    "photo_source": "https://commons.wikimedia.org/wiki/File:Prince.jpg"
+  },
+  {
+   "name": "Maya Angelou",
+   "slug": "maya-angelou",
+   "initials": "MA",
+   "motif": "badge",
+   "field": "Poet and Author",
+   "years": "1928 - 2014",
+   "age": 86,
+   "born": "April 4, 1928, St. Louis, Missouri",
+   "died": "May 28, 2014, Winston-Salem, North Carolina",
+   "blurb": "She turned a silenced childhood into a voice your whole family could stand inside. Maya Angelou wrote survival like scripture and spoke it like a mother who refused to let you stay down.",
+   "life": [
+    "Maya Angelou was born Marguerite Annie Johnson on April 4, 1928, in St. Louis, Missouri, and raised largely in Stamps, Arkansas. After childhood trauma left her mute for years, books and a teacher who insisted she speak poetry aloud brought her voice back.",
+    "I Know Why the Caged Bird Sings, published in 1969, changed American autobiography and put a Black girl's inner life at the center of the page. Six more volumes of memoir followed, alongside poetry, plays, and film work.",
+    "In 1993 she read On the Pulse of Morning at President Bill Clinton's inauguration, the first poet to do so since Robert Frost. She received the Presidential Medal of Freedom in 2010.",
+    "She died May 28, 2014, in Winston-Salem, North Carolina, at 86. Still I Rise is not a slogan. In her hands it was a record of evidence, and your name belongs in the next verse."
+   ],
+   "works": [
+    "I Know Why the Caged Bird Sings (1969)",
+    "Still I Rise; Phenomenal Woman",
+    "On the Pulse of Morning, Clinton inauguration (1993)",
+    "Presidential Medal of Freedom (2010)"
+   ],
+   "sources": [
+    {
+     "label": "Maya Angelou, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Maya_Angelou"
+    },
+    {
+     "label": "Britannica, Maya Angelou",
+     "url": "https://www.britannica.com/biography/Maya-Angelou"
+    }
+   ],
+   "photo_credit": "Photo: Clinton Library, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Angelou_at_Clinton_inauguration_(cropped_2).jpg"
   },
   {
    "name": "Whitney Houston",
@@ -960,6 +1068,42 @@
    ],
    "photo_credit": "Photo: Gerrit de Bruin, CC BY 4.0, via Wikimedia Commons",
    "photo_source": "https://commons.wikimedia.org/wiki/File:Nina_Simone_-1969.jpg"
+  },
+  {
+   "name": "Ella Fitzgerald",
+   "slug": "ella-fitzgerald",
+   "initials": "EF",
+   "motif": "microphone",
+   "field": "Jazz Singer",
+   "years": "1917 - 1996",
+   "age": 79,
+   "born": "April 25, 1917, Newport News, Virginia",
+   "died": "June 15, 1996, Beverly Hills, California",
+   "blurb": "The First Lady of Song made joy sound effortless and precision sound like play. Ella Fitzgerald could take any melody apart and hand it back to you shining.",
+   "life": [
+    "Ella Fitzgerald was born April 25, 1917, in Newport News, Virginia, and raised in Yonkers, New York. A teenage talent-show win at the Apollo Theater in 1934 led her to Chick Webb's band and a career that reset what a singer could do.",
+    "A-Tisket, A-Tasket in 1938 made her a star. Her scat singing turned her voice into a horn in the band, and her Songbook albums for Verve in the 1950s and 1960s set the standard for interpreting the great American songwriters.",
+    "She won 13 Grammy Awards, including a lifetime achievement honor, and sang with everyone from Louis Armstrong and Duke Ellington to Count Basie across six decades on stage.",
+    "She died June 15, 1996, in Beverly Hills, California, at 79. Put her record on and the room gets lighter. That lightness was mastery, earned one note at a time."
+   ],
+   "works": [
+    "A-Tisket, A-Tasket (1938)",
+    "The Songbook series on Verve",
+    "Ella and Louis with Louis Armstrong (1956)",
+    "13 Grammy Awards"
+   ],
+   "sources": [
+    {
+     "label": "Ella Fitzgerald, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Ella_Fitzgerald"
+    },
+    {
+     "label": "Britannica, Ella Fitzgerald",
+     "url": "https://www.britannica.com/biography/Ella-Fitzgerald"
+    }
+   ],
+   "photo_credit": "Photo: Carl Van Vechten, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Ella_Fitzgerald_6_(cropped).jpg"
   },
   {
    "name": "Phyllis Hyman",
