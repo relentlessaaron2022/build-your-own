@@ -1,6 +1,79 @@
 {
  "icons": [
   {
+   "name": "Stewart Brand",
+   "slug": "stewart-brand",
+   "initials": "SB",
+   "motif": "badge",
+   "field": "Writer and Publisher",
+   "years": "1938 - 2027",
+   "age": 88,
+   "hero_lead": true,
+   "born": "December 14, 1938, Rockford, Illinois",
+   "died": "January 1, 2027, Petaluma, California",
+   "blurb": "He handed a generation the tools and trusted you to build your own life with them. Stewart Brand put the whole earth in a catalog and told you to stay hungry.",
+   "life": [
+    "Stewart Burrows Brand was born December 14, 1938, in Rockford, Illinois. After Stanford and Army service, he moved through the counterculture with a camera, a printing press, and a question that never left him: how do people get access to the tools that shape their lives?",
+    "In 1968 he created the Whole Earth Catalog, a do-it-yourself bible of books, tools, and ideas for people building their own way. The Last Whole Earth Catalog won the National Book Award in 1972. Its closing words, stay hungry, stay foolish, later reached a new generation through Steve Jobs.",
+    "He helped carry that spirit into the computer age, co-founding The WELL, one of the first online communities, in 1985, and the Long Now Foundation in 1996, built to make you think past your own lifetime.",
+    "The New York Times reported he died January 1, 2027, at his home in Petaluma, California, at 88. His wife, Ryan Phelan, said the cause was idiopathic pulmonary fibrosis. The catalog is closed. The assignment stands: build it yourself, and build it to last."
+   ],
+   "works": [
+    "Whole Earth Catalog (1968); Last Whole Earth Catalog, National Book Award (1972)",
+    "Co-founder of The WELL online community (1985)",
+    "Co-founder of the Long Now Foundation (1996)",
+    "Stay hungry, stay foolish"
+   ],
+   "sources": [
+    {
+     "label": "New York Times obituary, January 2, 2027; his wife Ryan Phelan confirmed the cause",
+     "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    },
+    {
+     "label": "Stewart Brand, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Stewart_Brand"
+    }
+   ],
+   "photo_credit": "Photo: Christopher Michel, CC BY 2.0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Stewart_Brand_(49624953803).jpg"
+  },
+  {
+   "name": "Johnny Moynihan",
+   "slug": "johnny-moynihan",
+   "initials": "JM",
+   "motif": "microphone",
+   "field": "Folk Singer and Musician",
+   "years": "1939 - 2027",
+   "age": 87,
+   "born": "March 25, 1939, Dublin, Ireland",
+   "died": "January 1, 2027, Kinvara, County Galway, Ireland",
+   "blurb": "He brought a Greek instrument home to Irish music and changed the sound of a nation. Johnny Moynihan heard a place for the bouzouki where nobody else had, and your ear still lives in what he built.",
+   "life": [
+    "John Moynihan was born March 25, 1939, in Dublin, Ireland, and grew up in Phibsborough. He came up through the Dublin folk scene singing and playing, hungry for a sound the old songs had not carried yet.",
+    "In 1966 he co-founded Sweeney's Men with Andy Irvine and Joe Dolan. It was Moynihan who brought the Greek bouzouki into the group and retuned it to GDAD, so it could carry Irish dance tunes. That one decision reshaped the sound of Irish folk music for good.",
+    "He went on to play with Planxty and De Dannan, two of the defining groups of the Irish folk revival, and his singing and playing stayed a touchstone for the musicians who came after him.",
+    "RTÉ reported he died in the early hours of January 1, 2027, at his home in Kinvara, County Galway, at 87, with his family around him. He is survived by his wife, Marian Coady. The bouzouki still rings in every session. That ring is his."
+   ],
+   "works": [
+    "Co-founder of Sweeney's Men (1966)",
+    "Brought the bouzouki into Irish music, retuned to GDAD",
+    "Planxty; De Dannan",
+    "A pillar of the Irish folk revival"
+   ],
+   "sources": [
+    {
+     "label": "RTÉ reported his death January 1, 2027; family death notice",
+     "url": "https://www.thesun.ie/tvandshowbiz/18146268/irish-music-johnny-moynihan-dies-sweeneys-men-tributes-funeral/"
+    },
+    {
+     "label": "Johnny Moynihan, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Johnny_Moynihan"
+    }
+   ],
+   "photo_credit": "Photo: Bogman, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Johnny_Moynihan.jpg"
+  },
+  {
    "name": "Louie Pérez",
    "slug": "louie-perez",
    "initials": "LP",
@@ -8,7 +81,6 @@
    "field": "Songwriter and Musician",
    "years": "1953 - 2026",
    "age": 73,
-   "hero_lead": true,
    "born": "January 29, 1953, Los Angeles, California",
    "died": "December 31, 2026",
    "blurb": "East Los Angeles wrote its own story in his hand. Louie Pérez gave Los Lobos their words, and those words carried a neighborhood to the whole world without sanding off a single edge.",
@@ -1034,6 +1106,42 @@
    "photo_source": "https://commons.wikimedia.org/wiki/File:Luther_Vandross_1985b.jpg"
   },
   {
+   "name": "Ray Charles",
+   "slug": "ray-charles",
+   "initials": "RC",
+   "motif": "piano",
+   "field": "Singer and Pianist",
+   "years": "1930 - 2004",
+   "age": 73,
+   "born": "September 23, 1930, Albany, Georgia",
+   "died": "June 10, 2004, Beverly Hills, California",
+   "blurb": "The Genius took gospel, blues, country, and jazz and made them answer to one voice: yours, at your lowest and your highest. Ray Charles sang like the truth had a piano.",
+   "life": [
+    "Ray Charles Robinson was born September 23, 1930, in Albany, Georgia, and raised in Greenville, Florida. Glaucoma took his sight by age seven. Music gave him a way through, and he learned piano, composition, and arranging at a school for the deaf and blind in St. Augustine.",
+    "In the 1950s he fused gospel feeling with rhythm and blues and caught fire for it. What'd I Say in 1959 broke through every wall they put in front of it, and Georgia on My Mind in 1960 became a standard the whole country knows by heart.",
+    "He crossed into country, big band, and pop without asking permission, built his own label and studio, and kept his masters when the business told artists like him to be grateful. Hit the Road Jack, I Can't Stop Loving You, and Unchain My Heart all carry his fingerprints.",
+    "He died June 10, 2004, in Beverly Hills, California, at 73. His final album, Genius Loves Company, won the Grammy for Album of the Year after his passing. Put his record on and the room tells the truth. He built it that way."
+   ],
+   "works": [
+    "What'd I Say (1959); Georgia on My Mind (1960)",
+    "Hit the Road Jack; I Can't Stop Loving You; Unchain My Heart",
+    "Genius Loves Company, Grammy Album of the Year (2005)",
+    "Grammy Lifetime Achievement Award"
+   ],
+   "sources": [
+    {
+     "label": "Ray Charles, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Ray_Charles"
+    },
+    {
+     "label": "Britannica, Ray Charles",
+     "url": "https://www.britannica.com/biography/Ray-Charles"
+    }
+   ],
+   "photo_credit": "Photo: Maurice Seymour, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Ray_Charles_classic_piano_pose.jpg"
+  },
+  {
    "name": "Nina Simone",
    "slug": "nina-simone",
    "initials": "NS",
@@ -1167,6 +1275,78 @@
    ],
    "photo_credit": "Photo: Billboard, 1974, public domain, via Wikimedia Commons",
    "photo_source": "https://commons.wikimedia.org/wiki/File:Marvin_Gaye_in_1973.jpg"
+  },
+  {
+   "name": "Duke Ellington",
+   "slug": "duke-ellington",
+   "initials": "DE",
+   "motif": "piano",
+   "field": "Composer and Bandleader",
+   "years": "1899 - 1974",
+   "age": 75,
+   "born": "April 29, 1899, Washington, D.C.",
+   "died": "May 24, 1974, New York City, New York",
+   "blurb": "He dressed Black music in its finest clothes and seated it at the head of the table. Duke Ellington composed a nation's elegance and made sure your name was on the program.",
+   "life": [
+    "Edward Kennedy Ellington was born April 29, 1899, in Washington, D.C. A childhood nickname, Duke, stuck because he carried himself like royalty before the world agreed. Piano lessons at seven turned into a band, and the band turned into an institution.",
+    "At the Cotton Club in Harlem in the late 1920s, his orchestra reached the country by radio. Mood Indigo, Sophisticated Lady, and Take the A Train, written by his collaborator Billy Strayhorn, became part of the American songbook.",
+    "Across five decades he wrote more than a thousand compositions, from three-minute dance numbers to sacred concerts, always writing for the specific musicians in his band. He called it American music, and he was right.",
+    "He received the Presidential Medal of Freedom in 1969 and died May 24, 1974, in New York City, at 75. Beyond category was his phrase for the best. He earned it first."
+   ],
+   "works": [
+    "Mood Indigo (1930); Sophisticated Lady (1932)",
+    "Take the A Train, his orchestra's theme",
+    "More than 1,000 compositions across five decades",
+    "Presidential Medal of Freedom (1969)"
+   ],
+   "sources": [
+    {
+     "label": "Duke Ellington, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Duke_Ellington"
+    },
+    {
+     "label": "Britannica, Duke Ellington",
+     "url": "https://www.britannica.com/biography/Duke-Ellington"
+    }
+   ],
+   "photo_credit": "Photo: unknown photographer, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Duke_Ellington_-_publicity.JPG"
+  },
+  {
+   "name": "Louis Armstrong",
+   "slug": "louis-armstrong",
+   "initials": "LA",
+   "motif": "trumpet",
+   "field": "Trumpeter and Singer",
+   "years": "1901 - 1971",
+   "age": 69,
+   "born": "August 4, 1901, New Orleans, Louisiana",
+   "died": "July 6, 1971, New York City, New York",
+   "blurb": "Satchmo taught the trumpet to sing and taught America to swing. Louis Armstrong came out of New Orleans with a horn and a grin and rearranged your whole century.",
+   "life": [
+    "Louis Armstrong was born August 4, 1901, in New Orleans, Louisiana. Sent to a home for boys after firing a pistol on New Year's Eve, he learned cornet there and found the instrument that would carry him out.",
+    "In Chicago in the 1920s, his Hot Five and Hot Seven recordings changed jazz from ensemble music into a soloist's art. Heebie Jeebies helped popularize scat singing, and West End Blues in 1928 still stops trumpet players in their tracks.",
+    "His gravel voice became as famous as his horn. Hello, Dolly! knocked the Beatles off the top of the charts in 1964, and What a Wonderful World, recorded in 1967, became one of the most beloved songs on earth.",
+    "He died July 6, 1971, in Queens, New York City, at 69. Every horn that swings and every singer who bends a note for joy is spending currency he minted."
+   ],
+   "works": [
+    "Hot Five and Hot Seven recordings (1925-1928)",
+    "West End Blues (1928); Heebie Jeebies (1926)",
+    "Hello, Dolly! (1964), number one hit",
+    "What a Wonderful World (1967)"
+   ],
+   "sources": [
+    {
+     "label": "Louis Armstrong, life and works, checked against the record",
+     "url": "https://en.wikipedia.org/wiki/Louis_Armstrong"
+    },
+    {
+     "label": "Britannica, Louis Armstrong",
+     "url": "https://www.britannica.com/biography/Louis-Armstrong"
+    }
+   ],
+   "photo_credit": "Photo: Harry Warnecke and Gus Schoenbaechler, public domain, via Wikimedia Commons",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_in_Color_(restored).jpg"
   },
   {
    "name": "Sam Cooke",

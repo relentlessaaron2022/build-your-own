@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Ray Charles (1930 - 2004). The Genius took gospel, blues, country, and jazz and made them answer to one voice: yours, at your lowest and your highest. Ray Charles sang like the truth had a piano." />
+    <link rel="icon" href="data:," />
+    <title>Ray Charles | The Honorarium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --black: #000000;
+        --ink: #0a0a0a;
+        --panel: #111111;
+        --line: #262626;
+        --bone: #f2ede3;
+        --bone-dim: #b9b2a4;
+        --crimson: #c1272d;
+        --crimson-bright: #e0323a;
+        --gold: #c9a227;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--black);
+        color: var(--bone);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+      a { color: var(--bone); }
+
+      .masthead {
+        background: var(--black);
+        border-bottom: 3px solid var(--crimson);
+        text-align: center;
+        padding: 34px 20px 26px;
+      }
+      .masthead .brand {
+        font-family: "Oswald", sans-serif;
+        font-weight: 700;
+        font-size: clamp(44px, 11vw, 76px);
+        letter-spacing: 0.01em;
+        line-height: 1;
+        margin: 0;
+        text-transform: uppercase;
+      }
+      .masthead .brand .af { color: var(--crimson-bright); }
+      .masthead .section-word {
+        font-family: "Oswald", sans-serif;
+        font-weight: 600;
+        font-size: clamp(19px, 5vw, 28px);
+        letter-spacing: 0.55em;
+        text-indent: 0.55em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin: 10px 0 0;
+      }
+      .masthead .tagline {
+        margin: 16px 0 0;
+        font-size: 16px;
+        font-style: italic;
+        color: var(--bone);
+      }
+      .masthead .issue-line {
+        margin: 18px auto 0;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        max-width: 560px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--bone-dim);
+      }
+      .masthead .issue-line .gold { color: var(--gold); }
+
+      main { max-width: 1080px; margin: 0 auto; padding: 0 16px 8px; }
+      .intro { max-width: 760px; margin: 30px auto 0; }
+      .intro p { margin: 0 0 14px; }
+
+      /* ---------- Portrait plate ---------- */
+      .plate {
+        position: relative;
+        background: linear-gradient(160deg, #171717 0%, #0a0a0a 70%);
+        border: 1px solid var(--line);
+        outline: 1px solid rgba(201,162,39,0.35);
+        outline-offset: -7px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+      }
+      .plate .motif { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0.16; }
+      .plate .motif svg { width: 78%; height: 78%; }
+      .plate .mono {
+        font-family: "Oswald", sans-serif;
+        font-weight: 700;
+        color: var(--gold);
+        line-height: 1;
+        position: relative;
+      }
+      .plate .pname {
+        font-family: "Oswald", sans-serif;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        position: relative;
+        margin-top: 10px;
+        padding: 0 10px;
+      }
+      .plate.photo { background-size: cover; background-position: center 18%; justify-content: flex-end; padding-bottom: 12px; }
+      .plate.photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.82) 100%); }
+      .plate.photo .mono, .plate.photo .motif { display: none; }
+      .plate.photo .pname, .plate.photo .pyears { z-index: 1; text-shadow: 0 1px 6px #000; }
+      .photo-credits { max-width: 760px; margin: 34px auto 0; font-size: 12.5px; color: var(--bone-dim); line-height: 1.7; }
+      .photo-credits a { color: var(--bone-dim); }
+      .plate .pyears { color: var(--bone-dim); font-weight: 600; letter-spacing: 0.14em; position: relative; margin-top: 4px; }
+
+      /* ---------- Hero + three-up ---------- */
+      .front {
+        display: grid;
+        grid-template-columns: 1.9fr 1fr;
+        gap: 18px;
+        margin-top: 34px;
+        align-items: stretch;
+      }
+      @media (max-width: 820px) { .front { grid-template-columns: 1fr; } }
+      .hero-panel { border: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; }
+      .hero-panel .eyebrow, .three-up .eyebrow {
+        font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+        color: var(--crimson-bright); padding: 14px 18px 0;
+      }
+      .three-up .eyebrow { color: var(--gold); padding: 14px 0 10px; }
+      .hero-slide { display: none; padding: 14px 18px 18px; }
+      .hero-slide.active { display: block; }
+      .hero-slide .plate { aspect-ratio: 16 / 10; }
+      .hero-slide .plate .mono { font-size: clamp(72px, 14vw, 128px); }
+      .hero-slide .plate .pname { font-size: clamp(24px, 5vw, 38px); }
+      .hero-slide .plate .pyears { font-size: 14px; }
+      .hero-slide h2 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 30px;
+        text-transform: uppercase; margin: 16px 0 4px; line-height: 1.15;
+      }
+      .hero-slide .meta { color: var(--gold); font-weight: 600; font-size: 14px; letter-spacing: 0.08em; margin: 0 0 10px; }
+      .hero-slide .bio { margin: 0 0 14px; }
+      .hero-dots { display: flex; gap: 8px; padding: 0 18px 16px; }
+      .hero-dots button {
+        width: 34px; height: 5px; border: 0; background: var(--line); cursor: pointer; padding: 0;
+      }
+      .hero-dots button.on { background: var(--gold); }
+      .read-link {
+        display: inline-block; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+        font-size: 13px; color: var(--gold); text-decoration: none;
+        border-bottom: 2px solid var(--crimson); padding-bottom: 3px;
+      }
+      .read-link:hover { color: var(--bone); }
+
+      .three-up { display: flex; flex-direction: column; }
+      .three-up .stack { display: flex; flex-direction: column; gap: 14px; flex: 1; }
+      .stack-card {
+        border: 1px solid var(--line); background: var(--panel);
+        display: grid; grid-template-columns: 96px 1fr; gap: 14px; padding: 12px;
+        align-items: center; flex: 1;
+      }
+      .stack-card .plate { aspect-ratio: 1 / 1; }
+      .stack-card .plate .mono { font-size: 34px; }
+      .stack-card .plate .pname { display: none; }
+      .stack-card .plate .pyears { display: none; }
+      .stack-card h3 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 19px;
+        text-transform: uppercase; margin: 0 0 2px; line-height: 1.2;
+      }
+      .stack-card .meta { color: var(--gold); font-weight: 600; font-size: 12px; letter-spacing: 0.08em; margin: 0 0 6px; }
+      .stack-card .blurb { font-size: 14px; margin: 0 0 8px; color: var(--bone); }
+
+      /* ---------- Archive ---------- */
+      .archive { margin-top: 44px; }
+      .archive h2 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 30px;
+        text-transform: uppercase; margin: 0; line-height: 1.15;
+      }
+      .archive h2 .no { color: var(--crimson-bright); }
+      .archive .date { margin: 6px 0 0; color: var(--gold); font-weight: 600; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; }
+      .archive-list { list-style: none; margin: 22px 0 0; padding: 0; }
+      .archive-list li {
+        border-top: 1px solid var(--line); padding: 18px 0;
+        display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: start;
+      }
+      .archive-list .plate { aspect-ratio: 1 / 1; }
+      .archive-list .plate .mono { font-size: 26px; }
+      .archive-list .plate .pname, .archive-list .plate .pyears { display: none; }
+      .archive-list h3 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 21px;
+        text-transform: uppercase; margin: 0 0 2px;
+      }
+      .archive-list .meta { color: var(--gold); font-weight: 600; font-size: 13px; letter-spacing: 0.08em; margin: 0 0 6px; }
+      .archive-list .blurb { margin: 0 0 8px; }
+
+      /* ---------- Micro page ---------- */
+      .micro { max-width: 760px; margin: 0 auto; }
+      .micro .plate { aspect-ratio: 16 / 9; margin-top: 26px; }
+      .micro .plate .mono { font-size: clamp(64px, 12vw, 110px); }
+      .micro .plate .pname { font-size: clamp(22px, 5vw, 34px); }
+      .micro .plate .pyears { font-size: 14px; }
+      .micro h1 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 38px;
+        text-transform: uppercase; margin: 22px 0 4px; line-height: 1.1;
+      }
+      .micro .meta { color: var(--gold); font-weight: 600; font-size: 14px; letter-spacing: 0.08em; margin: 0 0 16px; }
+      .micro p { margin: 0 0 14px; }
+      .micro h2 {
+        font-family: "Oswald", sans-serif; font-weight: 600; font-size: 24px;
+        text-transform: uppercase; margin: 30px 0 10px;
+      }
+      .micro h2 .no { color: var(--crimson-bright); }
+      .micro ul { margin: 0 0 14px; padding-left: 20px; }
+      .micro li { margin-bottom: 6px; }
+      .micro .sources { font-size: 14px; color: var(--bone-dim); }
+      .micro .sources a { color: var(--bone-dim); }
+      .back-link { display: inline-block; margin-top: 26px; }
+
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 44px;
+        padding: 26px 20px 40px;
+        text-align: center;
+      }
+      footer .show-link { font-weight: 700; color: var(--gold); text-decoration: none; }
+      footer .credit { max-width: 620px; margin: 14px auto 0; color: var(--bone-dim); font-size: 15px; }
+      footer .daily-line { margin: 12px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bone-dim); }
+    </style>
+  </head>
+  <body>
+
+    <header class="masthead">
+      <p class="brand">The <span class="af">Honorarium</span></p>
+      <p class="section-word">A Relentless Aaron Series</p>
+      <p class="tagline">A living document to our fallen icons.</p>
+      <p class="issue-line">Kept, Not Buried &middot; <span class="gold">Relentless Aaron</span></p>
+    </header>
+
+    <main>
+      <article class="micro">
+        <div class="plate photo " role="img" aria-label="Portrait of Ray Charles" style="background-image:url(data:image/webp;base64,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)"><div class="pname">Ray Charles</div><div class="pyears">1930 - 2004</div></div>
+        <h1>Ray Charles</h1>
+        <p class="meta">Singer and Pianist &middot; 1930 - 2004 &middot; Age 73</p>
+        <p><strong>Born:</strong> September 23, 1930, Albany, Georgia<br /><strong>Died:</strong> June 10, 2004, Beverly Hills, California</p>
+        <p>Ray Charles Robinson was born September 23, 1930, in Albany, Georgia, and raised in Greenville, Florida. Glaucoma took his sight by age seven. Music gave him a way through, and he learned piano, composition, and arranging at a school for the deaf and blind in St. Augustine.</p><p>In the 1950s he fused gospel feeling with rhythm and blues and caught fire for it. What'd I Say in 1959 broke through every wall they put in front of it, and Georgia on My Mind in 1960 became a standard the whole country knows by heart.</p><p>He crossed into country, big band, and pop without asking permission, built his own label and studio, and kept his masters when the business told artists like him to be grateful. Hit the Road Jack, I Can't Stop Loving You, and Unchain My Heart all carry his fingerprints.</p><p>He died June 10, 2004, in Beverly Hills, California, at 73. His final album, Genius Loves Company, won the Grammy for Album of the Year after his passing. Put his record on and the room tells the truth. He built it that way.</p>
+        <h2>The Work <span class="no">They Left Us</span></h2>
+        <ul><li>What'd I Say (1959); Georgia on My Mind (1960)</li><li>Hit the Road Jack; I Can't Stop Loving You; Unchain My Heart</li><li>Genius Loves Company, Grammy Album of the Year (2005)</li><li>Grammy Lifetime Achievement Award</li></ul>
+        <h2>The <span class="no">Record</span></h2>
+        <p class="sources">Facts on this page were checked against the record: <a href="https://en.wikipedia.org/wiki/Ray_Charles" target="_blank" rel="noopener">Ray Charles, life and works, checked against the record</a> &middot; <a href="https://www.britannica.com/biography/Ray-Charles" target="_blank" rel="noopener">Britannica, Ray Charles</a></p>
+        <p class="sources">Photo: Maurice Seymour, public domain, via Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Ray_Charles_classic_piano_pose.jpg" target="_blank" rel="noopener">source</a>)</p>
+        <a class="read-link back-link" href="/build-your-own/honorarium/">Back to The Honorarium</a>
+      </article>
+    </main>
+
+    <footer>
+      <a class="show-link" href="/build-your-own/honorarium/">The Honorarium</a>
+      <p class="credit">This production is brought to you by <strong>Relentless Aaron</strong>, journalist and novelist of urban fiction. Three decades of stories that move the nation. That move the world.</p>
+      <p class="daily-line">New names kept here, every day.</p>
+    </footer>
+  </body>
+</html>
